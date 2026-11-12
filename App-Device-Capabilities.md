@@ -8,6 +8,24 @@ and offers **Set field to BLL Expression** and AVD Reflection. An Advanced
 Virtual Device (AVD) is provided by Device Capabilities; it is not a
 separate BLL app.
 
+## Choose the right input
+
+| Where you enter code | Syntax |
+| --- | --- |
+| Supported Set Text / Set Status text argument | Text containing `{[ ... ]}`. |
+| Set field to BLL Expression | A bare expression, without `{[ ]}`. |
+| Reflection's BLL expression | A bare expression using the reflected context. |
+| Calculation BLL expression for several reflected devices | A bare expression using `$values`. |
+
+Reflection can update a field when its selected source changes, instead of
+requiring a separate Flow for every update. Configure the AVD through its
+maintenance/repair screen; labels depend on the app version.
+
+The examples below link to their original community posts. Screenshots belong
+to those posts and show the versions and languages used by their authors.
+Code explicitly marked **adaptation** is a wiki recipe, not a quotation from
+the post.
+
 ## Show a date on an AVD
 
 1. Install BLL and Device Capabilities and create an AVD.
@@ -19,12 +37,219 @@ separate BLL app.
 Another supported text field can display `Last update: {[ date("HH:mm") ]}`.
 The output is updated when the Flow runs, not continuously by itself.
 
-## Expression fields and reflection
+## Show a shutter's position as a percentage
 
-For an expression-only field use the expression itself, for example
-`math.round(3.14159, 2)`, not `{[ math.round(3.14159, 2) ]}`. Reflection is
-an AVD feature; check the field's instructions and use the syntax appropriate
-to that field. Test the result and its expected type in your app version.
+In [chrb's Shelly example](https://community.homey.app/t/anzeigen-shelly-2-5/82708/9),
+the reflected position ranges from 0 (closed) to 1 (open). The AVD presents
+it as a percentage:
+
+1. Add a status indicator field.
+2. Set **Reflect** to **Devices**, select the Shelly and its **Position**
+   number property.
+3. Enter `$value * 100` in **BLL expression**.
+4. Choose zero decimals and set the percentage unit.
+5. Select this field as the device's status indicator.
+
+For example, `0.35` becomes `35`. In a **BLL expression (Unit)** field,
+use the JavaScript string expression `"%"`, including the quotes. A literal
+percent sign alone is not a valid JavaScript expression. The post mentions
+the percent unit, but the screenshot leaves that field unfilled.
+
+[![Shelly position reflection with the expression $value * 100](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/5/1/512d5de9f47eba80e4365d5d246fcefe1eec9c34_2_231x500.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/5/1/512d5de9f47eba80e4365d5d246fcefe1eec9c34.jpeg)
+
+The post also explains adding push buttons and Flows to control the shutter.
+Displaying the position and controlling the shutter are separate steps.
+
+## Display a lock state as readable text
+
+[Peter_Kawa's dashboard example](https://community.homey.app/t/homey-dashboards-megathread/116963/1271)
+uses a reflected boolean to select between locked and unlocked status text.
+The demonstration uses a contact sensor to simulate the state.
+
+An ASCII adaptation of the post's expression is:
+
+```javascript
+$value === true ? "Locked" : "Unlocked"
+```
+
+The original uses icons as well as text. Reflect the appropriate source
+capability and place the expression in the status field's **BLL expression**.
+Check the meaning of `true` for your actual device; a contact alarm does not
+necessarily mean that a physical lock is secured.
+
+[![Community example of a custom lock status on Homey tiles](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/4/2/42352632efbf0e5c813fdbda5440d2d94c96590e_2_305x250.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/4/2/42352632efbf0e5c813fdbda5440d2d94c96590e.jpeg)
+
+[![Reflection configuration for the lock status example](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/b/2/b2b6f4fdbb28930544db0228875c87685c6ec906_2_306x500.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/b/2/b2b6f4fdbb28930544db0228875c87685c6ec906.jpeg)
+
+The author reports increased resource use with many such reflected statuses
+and shows a Flow-based alternative. Treat this as their experience, not a
+fixed limit on how many expressions you can use.
+
+## Show a Chronograph countdown or stopwatch
+
+[Arie's Chronograph example](https://community.homey.app/t/app-pro-chronograph-adds-precise-timer-stopwatch-and-transition-functionality-to-homey/18214/872)
+shows an AVD text field reflecting **Chronograph → Remaining duration**.
+Install Chronograph and BLL, select your chronograph, and use:
+
+```javascript
+time("M:ss")
+```
+
+This displays total minutes and the remaining seconds component. For an
+hours/minutes/seconds display, use `time("H:mm:ss")`.
+
+[![AVD text field reflecting Chronograph remaining duration with time('M:ss')](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/f/5/f5bfacf1e79470ff450a9c94bda2182d16d6f6c1_2_230x500.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/f/5/f5bfacf1e79470ff450a9c94bda2182d16d6f6c1.jpeg)
+
+Here Device Capabilities supplies the reflected duration to BLL, so the
+expression can omit the duration argument. In an ordinary BLL expression
+card there is no reflected duration: supply it explicitly, for example
+`time("H:mm:ss", 3723000)`, which produces `1:02:03`.
+To show elapsed time, select the corresponding Chronograph property.
+See [time](BLL-Time) for total-versus-component format codes and zero-value
+caveats.
+
+## Show stopwatch seconds and formatted text side by side
+
+The [Fantross walkthrough](https://community.homey.app/t/app-pro-advanced-virtual-device-device-capabilities-app-with-unique-text-status-indicator/68198/259)
+demonstrates two AVD fields reflecting the same Chronograph stopwatch:
+
+- A **number field** reflects its elapsed duration without a BLL expression.
+  Device Capabilities converts the duration to seconds. The example uses zero
+  decimals and the unit `seconds`.
+- A **text field** uses a BLL expression to format the elapsed duration as
+  readable time, rather than a plain number of seconds.
+
+![Fantross example: numeric elapsed-time field configuration](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/e/b/eb70f18248fd1aac9706166a7c27b51eda06569b.png)
+
+![Fantross example: text field using BLL to format the same stopwatch](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/7/0/705c9a6b3940196acb8e2237a26ab1a83e1fdbce.png)
+
+![Fantross example: stopwatch shown as seconds and formatted text](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/3/1/310eee0439acfe3ed728422c72ca9b904277ba7a.png)
+
+The post demonstrates updates after pausing or resuming without an extra
+Flow. Numeric duration display is a Device Capabilities feature; BLL adds
+the formatting for the text field.
+
+## Show days, hours and minutes
+
+In [this AVD forum answer](https://community.homey.app/t/app-pro-advanced-virtual-device-device-capabilities-app-with-unique-text-status-indicator/68198/397),
+Arie gives this expression for a reflected duration:
+
+```javascript
+time("DD:hh:mm", $value)
+```
+
+For `90061000` milliseconds, the result is `01:01:01`: one day, one hour
+and one minute. Uppercase `DD` is total days; lowercase `hh` and `mm`
+are the hour and minute components. This is useful for longer running
+activities where a total-seconds display is difficult to read.
+
+## Reflect a variable or a chronograph's running state
+
+The [original reflection announcement](https://community.homey.app/t/app-pro-advanced-virtual-device-device-capabilities-app-with-unique-text-status-indicator/68198/253)
+shows both BLL variable reflection and a button reflecting a Chronograph's
+running state.
+
+Select **Better Logic Library** as the source, then the variable and
+property. You can mirror the value directly; a BLL expression is only needed
+when you want to transform or format it:
+
+![Selecting a Better Logic Library variable for AVD reflection](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/e/1/e15a639aa5364d077669b4852180d6851a22f534.png)
+
+For a running-state indicator, select Chronograph and its **Running**
+property. The announcement shows a reflected button:
+
+![AVD button reflecting the running state of a Chronograph](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/9/3/931a649fd3505ddc07fd4e4978541ba0f9179348.png)
+
+This state reflection does not itself require a formatting expression.
+Use BLL when transforming the value or formatting a duration; do not assume
+every reflection feature requires custom code.
+
+## Make a slider for a BLL variable
+
+In the [BLL users discussion](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/120),
+Arie recommends an AVD number field when a percentage slider is inconvenient
+for entering a duration. You can choose a meaningful minimum, maximum, step
+and title instead.
+
+1. Create a BLL number variable, for example `FanMinutes`.
+2. Create an AVD number field displayed as a slider, with a suitable range
+   and step.
+3. Reflect the BLL variable's **Value** into the field.
+4. Add a Flow: when this AVD number field changes, set the BLL variable to
+   the card's numeric value tag.
+
+Reflection handles variable-to-AVD updates; the Flow handles slider-to-variable
+updates. The name `FanMinutes` is an adaptation for this guide. Test changes
+from both sides, and use a change trigger rather than repeatedly writing the
+same value through a set trigger.
+
+## Simulate power values while testing Flows
+
+[Peter_Kawa's virtual power example](https://community.homey.app/t/virtual-power-meter-and-other-devices-for-flow-testing/128839/2)
+uses a BLL number variable called `test_power_value` and an AVD slider.
+The field reflects that variable and provides a convenient test input.
+
+The screenshot configures a range of `-500` to `3500` with step `5`;
+choose values appropriate to your own test. It enables a real field and
+Flow cards, and creates a tag.
+
+[![AVD test-power slider reflecting a BLL number variable](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/8/1/8167725da1961f362d8019a3bd5b08ed93b6eb01_2_190x375.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/8/1/8167725da1961f362d8019a3bd5b08ed93b6eb01.jpeg)
+
+The illustrated Flow sends a notification containing the changed slider
+value, letting the author check the test output:
+
+[![Flow sending the changed test-power value in a message](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/1/0/10db0047c664f128897679c3e4984053d482c3cb_2_257x250.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/1/0/10db0047c664f128897679c3e4984053d482c3cb.jpeg)
+
+To also write slider changes back into BLL, add the variable-setting Flow
+described above. Keep these simulated values separate from real power
+measurements, especially if your Flows control equipment or calculate costs.
+
+## Combine hour and minute pickers for Timey
+
+In [Peter_Kawa's picker example](https://community.homey.app/t/request-custom-picker-for-advanced-virtual-devices-from-the-device-capabilities-app/79440/121),
+an AVD text field combines two reflected picker values using
+**Calculation BLL expression**:
+
+```javascript
+$values.join(":")
+```
+
+Select the hour and minute sources in that order. The post demonstrates
+`22` and `10` producing `22:10`; the resulting AVD text tag is then used
+in a Timey trigger, and the author reports the Flow triggering at 22:10.
+
+[![AVD text field combining two picker values using a BLL calculation](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/a/b/ab8a228187653100af226fcbfaab47b208b8cfdc_2_282x500.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/a/b/ab8a228187653100af226fcbfaab47b208b8cfdc.jpeg)
+
+[![Using the AVD text tag as the timestamp in a Timey Flow](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/0/5/053b7fd6fa4d059cef2d8564352d43fae2a68d69_2_517x210.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/0/5/053b7fd6fa4d059cef2d8564352d43fae2a68d69.jpeg)
+
+The same text can be selected as the tile's status indicator:
+
+[![AVD tile displaying the selected time](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/d/d/dd58ea7988c80796da67fb303ac473cd5b024e21_2_275x249.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/d/d/dd58ea7988c80796da67fb303ac473cd5b024e21.jpeg)
+
+Ensure minute picker values have two digits, including `00` through `09`.
+Joining `7` and `5` would produce `7:5`, not the required `7:05`. See
+[Timey](App-Timey) for accepted time formats.
+
+## Adaptations: round a value or show a variable's last-set time
+
+These are additional recipes based on the reflection inputs supported by
+Device Capabilities, rather than quotations from a forum post:
+
+| Reflection setup | Bare BLL expression | Purpose |
+| --- | --- | --- |
+| Reflect a numeric device capability | `math.round($value, 1)` | Keep a numeric result rounded to one decimal. |
+| Reflect a numeric capability into a text field | `number($value, 1, "en-US")` | Display localized text with one decimal. |
+| Reflect a BLL variable into a text field | `date("HH:mm", $variable.lastChanged)` | Show its last-set time, using the configured time zone. |
+| Calculate from multiple numeric device properties | `math.mean($values)` | Calculate an average. |
+
+`$value` is the reflected value; `$values` contains selected device values
+for a multi-source calculation. BLL variable reflection also supplies
+`$variable`, while Chronograph reflection supplies `$chronograph`.
+These names are provided by Device Capabilities: they are not automatically
+available in an ordinary BLL expression card. Match the result to the target
+field's type; `number(...)` and `date(...)` return text.
+
+## More help
 
 See the [BLL supported-app list](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/4),
 [Device Capabilities topic](https://community.homey.app/t/app-pro-device-capabilities-enhance-the-capabilities-of-devices/43287)
