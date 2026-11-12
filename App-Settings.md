@@ -5,6 +5,12 @@
 Open Better Logic Library's settings in Homey. The navigation groups related
 features:
 
+The following screenshots are from the
+[BLL users topic, post 2](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/2).
+They illustrate an earlier app version; the current layout may differ.
+
+![BLL Variables settings](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/5/a/5a210d000681608a58fd1aebff2aaece8f168276_2_263x500.png)
+
 | Section | Purpose |
 | --- | --- |
 | Variables | Add, inspect, edit, import, export and remove variables. See [Variables](Variables). |
@@ -18,6 +24,17 @@ features:
 Save changes where a **Save** button is shown. Shared functions and formats
 can affect multiple Flows or supporting apps, so test changes before relying
 on them.
+
+The Coding page includes examples and an eye control for viewing the
+format-code reference:
+
+![BLL Coding settings and examples](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/a/5/a5eaef999de43d08c376830a8a6628cef42af2ae_2_248x500.png)
+
+![BLL coding example reference opened in settings](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/0/4/048321b08a47e9c6438718867efea27c0bc60f64_2_238x500.png)
+
+![BLL locale and date-format preview](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/f/7/f79d65b8d5e0d74fd780e0a57763da47f4535b25_2_276x500.png)
+
+![BLL shared format settings](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/6/0/6027e7b97f1f6d60b96d6c22ab97e71ba4e15b5d_2_250x500.png)
 
 ## File server
 

@@ -1,0 +1,92 @@
+# `number`: format numbers
+
+[Method reference](BLL-Methods) · [date](BLL-Date) · [time](BLL-Time) · [Examples](BLL-Examples)
+
+`number` turns a number into **localized text**. Use it to display decimals,
+percentages, prices or measurements. Calculate first, then format the result.
+For example, in a supported text field:
+
+```text
+Price: {[ number(12.5, "currency", "EUR", "code", 2, "en-US") ]}
+```
+
+In an expression-only card, omit `{[ ]}`. Formatted text can contain
+locale-specific separators, symbols and spaces; do not assume it is suitable
+for further arithmetic.
+
+## Arguments
+
+The [community guide](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/5)
+describes these forms:
+
+```javascript
+number(value, decimals?, locale?)
+number(value, style?, decimals?, locale?)
+number(value, style?, styleOption1?, decimals?, locale?)
+number(value, style?, styleOption1?, styleOption2?, locale?)
+number(value, style?, styleOption1?, styleOption2?, decimals?, locale?)
+```
+
+Supply a number, not a string containing a localized number. The default
+style is decimal; locale defaults to BLL's configured locale. Specified
+`decimals` sets both minimum and maximum fraction digits. The 4.2.3 source
+selects overloads based on argument types: combinations with omitted options,
+`null`, decimals and locale can behave differently from what you expect.
+Prefer the examples below and test the actual output. The **Format number**
+Flow action exposes these options separately.
+
+## Decimal
+
+| Expression | Example output | Use |
+| --- | --- | --- |
+| `number(1234.567, 2, "en-US")` | `1,234.57` | Two decimals in US English. |
+| `number(1234.567, 2, "nl-NL")` | `1.234,57` | The same value using Dutch separators. |
+| `number(9, 2, "en-US")` | `9.00` | Pad to two decimals. |
+| `number(3.14159, 3, "en-US")` | `3.142` | Round for display. |
+| `number(1234567, "decimal", "compact_short")` | Locale-dependent | Compact notation. |
+| `number(1234.5, "decimal", "scientific")` | Locale-dependent | Scientific notation. |
+
+Decimal notation options include `standard`, `scientific`, `engineering`,
+`compact_short` and `compact_long`. The community guide also mentions
+`noGrouping` as the second style option. In the 4.2.3 expression implementation
+the string `"noGrouping"` is not recognized in the same way as the Flow
+card's option object; do not assume it suppresses separators in an expression.
+
+## Percent
+
+| Expression | Example output | Use |
+| --- | --- | --- |
+| `number(0.125, "percent", 1, "en-US")` | `12.5%` | Display a fraction as a percentage. |
+| `number(1.45, "percent")` | Locale-dependent, representing 145% | A value of `1` means 100%. |
+| `number(0.145, "percent", null, "nl")` | Locale-dependent | Dutch percentage formatting from app settings. |
+
+The percent style has no currency or unit options. If your source value is
+already `12.5` for 12.5%, divide by 100 before formatting.
+
+## Currency
+
+| Expression | Use |
+| --- | --- |
+| `number(12.5, "currency", "EUR", "code", 2, "en-US")` | Euro amount using a currency code and two decimals. |
+| `number(12.5, "currency", "USD", "symbol", 2, "en-US")` | US dollar amount with a symbol. |
+| `number(1.45, "currency", "EUR", "name", "nl")` | Localized currency name. |
+| `number(1.45, "currency", "EUR", null, "nl")` | Euro amount using Dutch formatting; shown in app settings. |
+
+Use a valid currency code such as `EUR` or `USD`. Display options include
+`symbol`, `narrowSymbol`, `code` and `name`. Symbols and spacing are
+locale-dependent. Formatting does not convert exchange rates.
+
+## Units
+
+| Expression | Use |
+| --- | --- |
+| `number(21, "unit", "celsius", "long", 1, "en-US")` | Temperature, such as `21.0 degrees Celsius`. |
+| `number(1.45, "unit", "kilometer", "narrow", "nl")` | Distance with a narrow Dutch label. |
+| `number(5, "unit", "liter", "short", 0, "en-US")` | Volume with a short unit label. |
+| `number(30, "unit", "minute", "long", 0, "en-US")` | Duration expressed as a number of minutes. |
+
+The unit is a label, not a unit conversion. Options include `long`, `short`
+and `narrow`; supported units depend on the runtime. See the
+[community list](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/5)
+for more units. For a duration broken down into hours, minutes and seconds,
+use [time](BLL-Time).

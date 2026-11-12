@@ -16,6 +16,11 @@ In app settings, **Variables** lets you add, search, inspect, edit and delete
 variables. The list includes the name, value, type, last-set time and whether
 the variable was automatically created. Number variables can have Insights.
 
+The [community settings guide](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/2)
+illustrates adding a variable. This screenshot is from an earlier version:
+
+![Adding a variable in BLL settings](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/3/e/3e26d589acbddfbbfeed9c8e1c600dd3925b173e.png)
+
 ## Manual and automatic variables
 
 A variable created in settings is managed manually. In compatible typed Flow

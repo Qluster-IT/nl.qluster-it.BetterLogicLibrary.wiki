@@ -2,7 +2,8 @@
 
 [Home](Home) · [Flow cards](Flow-Cards) · [Formatting](Formatting) · [Supported apps](Supported-Apps)
 
-For a larger collection of practical recipes, see [BLL coding examples](BLL-Examples).
+For practical recipes, see [BLL coding examples](BLL-Examples). For syntax,
+format codes and more examples by method, see the [method reference](BLL-Methods).
 
 ## Text containing BLL coding
 
@@ -39,7 +40,9 @@ two forms.
 BLL coding provides `date`, `time`, `number`, `now`, `_`, `math` and
 functions defined in settings. `now` is the current time in milliseconds,
 captured at the start of an evaluation. Formatting examples are in
-[Formatting](Formatting).
+[Formatting](Formatting). `now` is a value, not a function: use `now`, not
+`now()`. See [date](BLL-Date), [time](BLL-Time), [number](BLL-Number),
+[Math.js and Lodash](BLL-Math-Lodash) and [custom functions](BLL-Functions).
 
 ## Custom functions
 

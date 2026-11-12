@@ -11,6 +11,9 @@ The examples below include adaptations of the app settings and
 [community coding guide](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/3),
 plus additional recipes. Results depend on input, locale, time zone and app
 versions. Try them in BLL's Coding settings or **Execute Text (as Tag)**.
+For detailed examples by method, see [date](BLL-Date), [time](BLL-Time),
+[number](BLL-Number), [Math.js and Lodash](BLL-Math-Lodash), and
+[custom functions](BLL-Functions).
 
 ## Text and calculations
 
@@ -94,10 +97,11 @@ For a numeric difference between two known instants, enter this in
 **Execute BLL-expression (as Tag)**:
 
 ```javascript
-parseInt(time("M", new Date("2023-07-03T16:45:12+01:00") - new Date("2023-07-03T15:15:12+00:00")))
+time("M", new Date("2023-07-03T16:45:12+01:00") - new Date("2023-07-03T15:15:12+00:00"))
 ```
 
-The first instant is 30 minutes after the second, so the result is `30`.
+The first instant is 30 minutes after the second. `time` returns text; the
+card converts it to `30` in the number tag, so `parseInt` is unnecessary.
 Replace one instant with `now` to compare with the current time; use explicit
 time-zone offsets to avoid ambiguity. This is adapted from the
 [community time-difference example](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/70).
