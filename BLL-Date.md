@@ -37,55 +37,70 @@ interact; preview the result in your installed version.
 
 The format argument accepts the built-in names and tokens below. Codes are
 case-sensitive; the differently-cased aliases listed here are separate
-supported codes. Locale and time zone can change the resulting text.
+supported codes. Locale and time zone can change the resulting text. Unless
+noted, the example outputs use locale `en-US`, the instant
+`2026-11-12T13:08:09.123Z` and time zone `Europe/Amsterdam`.
 
 ### Named date, time and date-time formats
 
 These names select locale-aware `Intl` styles. Both the codes listed in
-**App settings → Formats** and the aliases shown here are accepted:
+**App settings → Formats** and the aliases shown here are accepted. Results
+show the built-in formats before any settings override.
 
-| Output | Full | Long | Medium | Short |
-| --- | --- | --- | --- | --- |
-| Date and time | `DATETIMELONG`, `datetimelong`, `LONGDATETIME`, `longdatetime` | `DATETIME` | `datetime` | `datetimeshort`, `shortdatetime` |
-| Date | `DATELONG`, `datelong`, `LONGDATE`, `longdate` | `DATE` | `date` | `dateshort`, `shortdate` |
-| Time | `TIMELONG`, `timelong`, `LONGTIME`, `longtime` | `TIME` | `time` | `timeshort`, `shorttime` |
+| Output | Style | Accepted format codes | Example result (`en-US`) |
+| --- | --- | --- | --- |
+| Date and time | Full | `DATETIMELONG`, `datetimelong`, `LONGDATETIME`, `longdatetime` | `Thursday, November 12, 2026 at 2:08:09 PM Central European Standard Time` |
+| Date and time | Long | `DATETIME` | `November 12, 2026 at 2:08:09 PM GMT+1` |
+| Date and time | Medium | `datetime` | `Nov 12, 2026, 2:08:09 PM` |
+| Date and time | Short | `datetimeshort`, `shortdatetime` | `11/12/26, 2:08 PM` |
+| Date | Full | `DATELONG`, `datelong`, `LONGDATE`, `longdate` | `Thursday, November 12, 2026` |
+| Date | Long | `DATE` | `November 12, 2026` |
+| Date | Medium | `date` | `Nov 12, 2026` |
+| Date | Short | `dateshort`, `shortdate` | `11/12/26` |
+| Time | Full | `TIMELONG`, `timelong`, `LONGTIME`, `longtime` | `2:08:09 PM Central European Standard Time` |
+| Time | Long | `TIME` | `2:08:09 PM GMT+1` |
+| Time | Medium | `time` | `2:08:09 PM` |
+| Time | Short | `timeshort`, `shorttime` | `2:08 PM` |
 
 ### Date and clock-time tokens
 
 Use the longer tokens where one token starts with another, such as `MMMM`
 before `MM` or `HH24` before `HH`.
 
-| Tokens | Meaning |
-| --- | --- |
-| `yyyy`, `yy` | Four-digit or two-digit year |
-| `MMMM`, `MMM`, `MM`, `M` | Full month name, abbreviated month name, two-digit month, numeric month |
-| `dddd`, `ddd` | Full or abbreviated weekday name |
-| `dd`, `d` | Two-digit or numeric day of month |
-| `HH`, `H` | 24-hour clock, with leading zero or without |
-| `HH24`, `H24` | 24-hour-cycle clock using the 1–24 cycle (midnight can be 24) |
-| `hh`, `h` | 12-hour clock, with leading zero or without |
-| `tt` | Locale-specific AM/PM marker |
-| `mm`, `m` | Two-digit or numeric minute |
-| `ss`, `s` | Two-digit or numeric second |
-| `fff`, `ff`, `f` | Millisecond fraction with three, two or one digits |
+| Tokens | Meaning | Example result (`en-US`) |
+| --- | --- | --- |
+| `yyyy`, `yy` | Four-digit or two-digit year | `2026`, `26` |
+| `MMMM`, `MMM`, `MM`, `M` | Full month name, abbreviated month name, two-digit month, numeric month | `November`, `Nov`, `11`, `11` |
+| `dddd`, `ddd` | Full or abbreviated weekday name | `Thursday`, `Thu` |
+| `dd`, `d` | Two-digit or numeric day of month | `12`, `12` |
+| `HH`, `H` | 24-hour clock, with leading zero or without | `14`, `14` |
+| `HH24`, `H24` | 24-hour-cycle clock using the 1–24 cycle (midnight can be 24) | `14`, `14` |
+| `hh`, `h` | 12-hour clock, with leading zero or without | `02`, `2` |
+| `tt` | Locale-specific AM/PM marker | `PM` |
+| `mm`, `m` | Two-digit or numeric minute | `08`, `8` |
+| `ss`, `s` | Two-digit or numeric second | `09`, `9` |
+| `fff`, `ff`, `f` | Millisecond fraction with three, two or one digits | `123`, `12`, `1` |
 
 ### Additional date/time tokens
 
-| Tokens | Meaning |
-| --- | --- |
-| `PERIOD`, `period` | Locale-specific day-period text, in long or short form (for example, morning or afternoon) |
-| `ERA`, `era` | Locale-specific era name, in long or short form |
-| `KK`, `kk` | Long or short localized time-zone name |
-| `z`, `zz` | Numeric time-zone offset, with one- or two-character hour width |
-| `Z`, `ZZ` | Numeric time-zone offset prefixed with `GMT`, with one- or two-character hour width |
-| `ISO` | UTC ISO timestamp, for example `2026-11-12T13:08:09.123Z` |
-| `ISOZ` | ISO-like date and time with the configured time-zone offset |
+| Tokens | Meaning | Example result (`en-US`) |
+| --- | --- | --- |
+| `PERIOD`, `period` | Locale-specific day-period text, in long or short form (for example, morning or afternoon) | `in the afternoon` |
+| `ERA`, `era` | Locale-specific era name, in long or short form | `Anno Domini`, `AD` |
+| `KK`, `kk` | Long or short localized time-zone name | `Central European Standard Time`, `GMT+1` |
+| `z`, `zz` | Numeric time-zone offset, with one- or two-character hour width | `+1`, `+01` |
+| `Z`, `ZZ` | Numeric time-zone offset prefixed with `GMT`, with one- or two-character hour width | `GMT+1`, `GMT+01` |
+| `ISO` | UTC ISO timestamp | `2026-11-12T13:08:09.123Z` |
+| `ISOZ` | ISO-like date and time with the configured time-zone offset | `2026-11-12T14:08:09.123+01:00` |
 
 `PERIOD` and `period` are distinct from `tt`: the former return a localized
 day-period phrase, while `tt` returns the locale's AM/PM marker. Day-period
 and era text depend on locale and date. The numeric `z`, `zz`, `Z` and `ZZ`
 forms are legacy offset formats; check their output in the settings preview,
 especially for time zones whose offsets include minutes.
+In the 4.2.3 implementation, `ERA` removes the host's current UTC year from
+the formatted result; the `Anno Domini` example assumes the host year is
+2026. A different year may remain in the output.
 
 For example, these expressions return the current localized day period in
 long and short styles:

@@ -65,12 +65,14 @@ already `12.5` for 12.5%, divide by 100 before formatting.
 
 ## Currency
 
-| Expression | Use |
-| --- | --- |
-| `number(12.5, "currency", "EUR", "code", 2, "en-US")` | Euro amount using a currency code and two decimals. |
-| `number(12.5, "currency", "USD", "symbol", 2, "en-US")` | US dollar amount with a symbol. |
-| `number(1.45, "currency", "EUR", "name", "nl")` | Localized currency name. |
-| `number(1.45, "currency", "EUR", null, "nl")` | Euro amount using Dutch formatting; shown in app settings. |
+These example results use locale `en-US`:
+
+| Expression | Example result (`en-US`) | Use |
+| --- | --- | --- |
+| `number(12.5, "currency", "EUR", "code", 2, "en-US")` | `EUR 12.50` | Euro amount using a currency code and two decimals. |
+| `number(12.5, "currency", "USD", "symbol", 2, "en-US")` | `$12.50` | US dollar amount with a symbol. |
+| `number(1.45, "currency", "EUR", "name", "en-US")` | `1.45 euros` | Localized currency name. |
+| `number(1.45, "currency", "EUR", null, "en-US")` | `€1.45` | Euro amount using the locale's default currency display. |
 
 Use a valid currency code such as `EUR` or `USD`. Display options include
 `symbol`, `narrowSymbol`, `code` and `name`. Symbols and spacing are
@@ -78,12 +80,14 @@ locale-dependent. Formatting does not convert exchange rates.
 
 ## Units
 
-| Expression | Use |
-| --- | --- |
-| `number(21, "unit", "celsius", "long", 1, "en-US")` | Temperature, such as `21.0 degrees Celsius`. |
-| `number(1.45, "unit", "kilometer", "narrow", "nl")` | Distance with a narrow Dutch label. |
-| `number(5, "unit", "liter", "short", 0, "en-US")` | Volume with a short unit label. |
-| `number(30, "unit", "minute", "long", 0, "en-US")` | Duration expressed as a number of minutes. |
+These example results use locale `en-US`:
+
+| Expression | Example result (`en-US`) | Use |
+| --- | --- | --- |
+| `number(21, "unit", "celsius", "long", 1, "en-US")` | `21.0 degrees Celsius` | Temperature with a long unit label. |
+| `number(1.45, "unit", "kilometer", "narrow", "en-US")` | `1.45km` | Distance with a narrow unit label. |
+| `number(5, "unit", "liter", "short", 0, "en-US")` | `5 L` | Volume with a short unit label. |
+| `number(30, "unit", "minute", "long", 0, "en-US")` | `30 minutes` | Duration expressed as a number of minutes. |
 
 The unit is a label, not a unit conversion. Options include `long`, `short`
 and `narrow`; the **Format number** card's 4.2.3 unit picker offers the
