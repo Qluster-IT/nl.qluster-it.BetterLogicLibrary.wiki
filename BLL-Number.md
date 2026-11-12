@@ -86,10 +86,24 @@ locale-dependent. Formatting does not convert exchange rates.
 | `number(30, "unit", "minute", "long", 0, "en-US")` | Duration expressed as a number of minutes. |
 
 The unit is a label, not a unit conversion. Options include `long`, `short`
-and `narrow`; supported units depend on the runtime. See the
-[community list](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/5)
-for more units. For a duration broken down into hours, minutes and seconds,
-use [time](BLL-Time).
+and `narrow`; the **Format number** card's 4.2.3 unit picker offers the
+following identifiers:
+
+- Area: `acre`, `hectare`
+- Digital information: `bit`, `byte`, `gigabit`, `gigabyte`, `kilobit`,
+  `kilobyte`, `megabit`, `megabyte`, `petabyte`, `terabit`, `terabyte`
+- Length: `centimeter`, `foot`, `inch`, `kilometer`, `meter`, `mile`,
+  `mile-scandinavian`, `millimeter`, `yard`
+- Volume: `fluid-ounce`, `gallon`, `liter`, `milliliter`
+- Mass: `gram`, `kilogram`, `ounce`, `pound`, `stone`
+- Temperature: `celsius`, `fahrenheit`
+- Time: `day`, `hour`, `millisecond`, `minute`, `month`, `second`, `week`,
+  `year`
+- Other: `degree`, `percent`
+
+The locale/runtime determines the displayed name and whether a combination
+is valid. Check the autocomplete choices in your installed version. For a
+duration broken down into hours, minutes and seconds, use [time](BLL-Time).
 
 ## Fixed decimals for HTTP and spreadsheets
 

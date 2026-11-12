@@ -20,10 +20,16 @@ They illustrate an earlier app version; the current layout may differ.
 | Functions | Create and edit reusable JavaScript functions. See [BLL coding](BLL-Coding#custom-functions). |
 | File Server | Configure temporary downloads for BLL and apps that use its file server. |
 | Exports | Configure Excel date format, UTC inclusion, variable export filenames and an example Excel schema. |
+| Options | Toggle live updates in the settings variable list, or export variables as Excel, CSV or JSON. |
 
 Save changes where a **Save** button is shown. Shared functions and formats
 can affect multiple Flows or supporting apps, so test changes before relying
 on them.
+
+The **Auto update** option only controls whether the open settings list follows
+live variable-change events; it does not pause variables, Flows or other app
+behavior. Turning it back on refreshes the list. The quick exports in this
+menu are separate from the import/export controls in the Variables section.
 
 The Coding page includes examples and an eye control for viewing the
 format-code reference:

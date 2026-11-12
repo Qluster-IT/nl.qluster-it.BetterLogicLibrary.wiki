@@ -77,6 +77,7 @@ Codes are case-sensitive: `MM` is month, `mm` is minutes.
 | `Today is {[ date("dddd") ]}.` | Full weekday name, localized. |
 | `Date: {[ date("yyyy-MM-dd") ]}` | Year, month and day. |
 | `Time: {[ date("HH:mm") ]}` | 24-hour time. |
+| `Part of day: {[ date("PERIOD") ]}` | Long, locale-specific day-period text. |
 | `Updated: {[ date("dd-MM-yyyy HH:mm") ]}` | Date and time in one text. |
 | `{[ date("yyyy-MM-dd", "2026-11-12T13:08:00Z", "en-US", "UTC") ]}` | `2026-11-12`, using a fixed instant and UTC. |
 | `{[ date("dddd", "2026-11-12T13:08:00Z", "en-US", "UTC") ]}` | `Thursday`, using the explicit locale. |

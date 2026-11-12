@@ -24,20 +24,22 @@ With a duration of `90061023` milliseconds (1 day, 1 hour, 1 minute,
 
 | Code | Meaning | Output |
 | --- | --- | --- |
-| `D`, `DD` | Total whole days, optionally padded | `1`, `01` |
-| `H`, `HH` | Total whole hours | `25`, `25` |
+| `D`, `DD`, `DDD`, `DDDD`, `DDDDD` | Total whole days, padded to at least 1–5 characters | `1`, `01`, `001`, `0001`, `00001` |
+| `H`, `HH`, `HHH`, `HHHH`, `HHHHH` | Total whole hours, padded to at least 1–5 characters | `25`, `25`, `025`, `0025`, `00025` |
 | `h`, `hh` | Hour component modulo 24 | `1`, `01` |
-| `M`, `MM` | Total whole minutes | `1501`, `1501` |
+| `M`, `MM`, `MMM`, `MMMM`, `MMMMM` | Total whole minutes, padded to at least 1–5 characters | `1501`, `1501`, `1501`, `1501`, `01501` |
 | `m`, `mm` | Minute component modulo 60 | `1`, `01` |
-| `S`, `SS` | Total whole seconds | `90061`, `90061` |
+| `S`, `SS`, `SSS`, `SSSS`, `SSSSS` | Total whole seconds, padded to at least 1–5 characters | `90061` for each |
 | `s`, `ss` | Second component modulo 60 | `1`, `01` |
-| `F`, `FFF` | Total milliseconds, padded to the requested minimum width | `90061023`, `90061023` |
-| `f`, `ff`, `fff` | Millisecond component, padded to the requested minimum width | `23`, `23`, `023` |
+| `F`, `FF`, `FFF`, `FFFF`, `FFFFF` | Total milliseconds, padded to at least 1–5 characters | `90061023` for each |
+| `f`, `ff`, `fff` | Millisecond component, padded to at least 1–3 characters | `23`, `23`, `023` |
 
-Uppercase and lowercase matter: `M` is total minutes, `mm` is the remaining
-minute component. Padding is a minimum width, not a maximum. More repeated
-uppercase letters provide wider padding. Unlike date's `f` codes, duration
-`f` codes pad the millisecond component rather than truncating it.
+Uppercase and lowercase matter: `H`, `M` and `S` are totals, while `h`, `m`
+and `s` are the remaining components. Uppercase `F` is total milliseconds;
+lowercase `f` is the millisecond component. Padding is a minimum width, not a
+maximum, so a value wider than the token is not truncated. Unlike date's `f`
+codes, duration `f` codes pad the millisecond component rather than truncating
+it.
 
 ## Examples
 
@@ -68,10 +70,13 @@ The number tag is `30`: the card converts the text result, so `parseInt` is
 not needed. Use the text tag when you need the formatted string. This is
 adapted from a [community example](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/70).
 
-> In the 4.2.3 source the expression wrapper treats zero arguments as
-> absent, and negative durations can produce unintuitive components.
-> Test zero and negative inputs in your installed version. For countdowns,
-> consider checking whether the difference is positive before formatting it.
+> In the 4.2.3 source, the expression helper and **Format time** card use
+> truthiness checks when forwarding duration inputs, so an explicit zero
+> milliseconds or seconds value can be treated as missing. If no other
+> nonzero duration is supplied, this can cause a missing-input error.
+> Negative durations can also produce unintuitive components. Test zero and
+> negative inputs in your installed version. For countdowns, consider
+> checking whether the difference is positive before formatting it.
 
 For event timestamps, stale readings, time differences and the current-hour
 fraction, see [time calculations](BLL-Time-Recipes). For live reflected
