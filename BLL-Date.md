@@ -35,26 +35,78 @@ interact; preview the result in your installed version.
 
 ## Format codes
 
-Codes are case-sensitive. The following examples use
-`2026-11-12T13:08:09.123Z`, English and UTC.
+The format argument accepts the built-in names and tokens below. Codes are
+case-sensitive; the differently-cased aliases listed here are separate
+supported codes. Locale and time zone can change the resulting text.
 
-| Code | Meaning | Example |
-| --- | --- | --- |
-| `yyyy`, `yy` | Four- or two-digit year | `2026`, `26` |
-| `MMMM`, `MMM`, `MM`, `M` | Month name or month number | `November`, `Nov`, `11`, `11` |
-| `dddd`, `ddd`, `dd`, `d` | Weekday name or day of month | `Thursday`, `Thu`, `12`, `12` |
-| `HH`, `H` | 24-hour clock | `13`, `13` |
-| `hh`, `h`, `tt` | 12-hour clock and AM/PM marker | `01`, `1`, `PM` |
-| `mm`, `m` | Minute | `08`, `8` |
-| `ss`, `s` | Second | `09`, `9` |
-| `fff`, `ff`, `f` | Fractional second | `123`, `12`, `1` |
-| `ISO` | UTC ISO timestamp | `2026-11-12T13:08:09.123Z` |
+### Named date, time and date-time formats
 
-The exact output depends on locale and Homey settings. The app also offers
-named formats such as `DATELONG`, `DATE`, `date`, `dateshort`, `TIME`,
-`time`, `shorttime`, `DATETIME`, and `datetimeshort`. Settings shows the
-available codes and previews. `H24` / `HH24` use the 1–24 hour cycle;
-`ISOZ` and the zone codes are also listed in settings.
+These names select locale-aware `Intl` styles. Both the codes listed in
+**App settings → Formats** and the aliases shown here are accepted:
+
+| Output | Full | Long | Medium | Short |
+| --- | --- | --- | --- | --- |
+| Date and time | `DATETIMELONG`, `datetimelong`, `LONGDATETIME`, `longdatetime` | `DATETIME` | `datetime` | `datetimeshort`, `shortdatetime` |
+| Date | `DATELONG`, `datelong`, `LONGDATE`, `longdate` | `DATE` | `date` | `dateshort`, `shortdate` |
+| Time | `TIMELONG`, `timelong`, `LONGTIME`, `longtime` | `TIME` | `time` | `timeshort`, `shorttime` |
+
+### Date and clock-time tokens
+
+Use the longer tokens where one token starts with another, such as `MMMM`
+before `MM` or `HH24` before `HH`.
+
+| Tokens | Meaning |
+| --- | --- |
+| `yyyy`, `yy` | Four-digit or two-digit year |
+| `MMMM`, `MMM`, `MM`, `M` | Full month name, abbreviated month name, two-digit month, numeric month |
+| `dddd`, `ddd` | Full or abbreviated weekday name |
+| `dd`, `d` | Two-digit or numeric day of month |
+| `HH`, `H` | 24-hour clock, with leading zero or without |
+| `HH24`, `H24` | 24-hour-cycle clock using the 1–24 cycle (midnight can be 24) |
+| `hh`, `h` | 12-hour clock, with leading zero or without |
+| `tt` | Locale-specific AM/PM marker |
+| `mm`, `m` | Two-digit or numeric minute |
+| `ss`, `s` | Two-digit or numeric second |
+| `fff`, `ff`, `f` | Millisecond fraction with three, two or one digits |
+
+### Additional date/time tokens
+
+| Tokens | Meaning |
+| --- | --- |
+| `PERIOD`, `period` | Locale-specific day-period text, in long or short form (for example, morning or afternoon) |
+| `ERA`, `era` | Locale-specific era name, in long or short form |
+| `KK`, `kk` | Long or short localized time-zone name |
+| `z`, `zz` | Numeric time-zone offset, with one- or two-character hour width |
+| `Z`, `ZZ` | Numeric time-zone offset prefixed with `GMT`, with one- or two-character hour width |
+| `ISO` | UTC ISO timestamp, for example `2026-11-12T13:08:09.123Z` |
+| `ISOZ` | ISO-like date and time with the configured time-zone offset |
+
+`PERIOD` and `period` are distinct from `tt`: the former return a localized
+day-period phrase, while `tt` returns the locale's AM/PM marker. Day-period
+and era text depend on locale and date. The numeric `z`, `zz`, `Z` and `ZZ`
+forms are legacy offset formats; check their output in the settings preview,
+especially for time zones whose offsets include minutes.
+
+For example, these expressions return the current localized day period in
+long and short styles:
+
+```text
+{[ date("PERIOD") ]}
+{[ date("period") ]}
+```
+
+### Literal text and customized formats
+
+Text inside double quotes is copied literally into the result. For example:
+
+```text
+{[ date('yyyy-MM-dd "at" HH:mm') ]}
+```
+
+Use `""` inside a format to output a literal double quote. In **App settings →
+Formats**, you can change built-in formats or add a named custom format, then
+use that name as the `date` format argument. Preview custom formats before
+using them; changing a built-in format can affect other apps that use it.
 
 ### Community screenshots
 
