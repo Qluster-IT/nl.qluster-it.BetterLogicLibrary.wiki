@@ -36,7 +36,7 @@ Hallo daar, vandaag is het {[ date("dddd d MMMM yyyy") ]}
 
 ![Google Services Start Saying card with a BLL date and Dutch voice](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/1/7/17e4682a52846d7f303cac3bdb41de1be093f01a.png)
 
-The maintainer explains that the date's locale follows the selected voice
+The post explains that the date's locale follows the selected voice
 language in these cards. The surrounding sentence remains the text you
 entered: selecting a voice is not an instruction to translate that sentence.
 Choose wording appropriate to the voice, and preview the result.

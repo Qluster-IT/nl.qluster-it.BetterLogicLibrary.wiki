@@ -21,8 +21,8 @@ Reflection can update a field when its selected source changes, instead of
 requiring a separate Flow for every update. Configure the AVD through its
 maintenance/repair screen; labels depend on the app version.
 
-The examples below link to their original community posts. Screenshots belong
-to those posts and show the versions and languages used by their authors.
+The examples below link to their original community posts. Screenshots come
+from those posts and show the versions and languages used there.
 Code explicitly marked **adaptation** is a wiki recipe, not a quotation from
 the post.
 
@@ -39,7 +39,7 @@ The output is updated when the Flow runs, not continuously by itself.
 
 ## Show a shutter's position as a percentage
 
-In [chrb's Shelly example](https://community.homey.app/t/anzeigen-shelly-2-5/82708/9),
+In [this Shelly example](https://community.homey.app/t/anzeigen-shelly-2-5/82708/9),
 the reflected position ranges from 0 (closed) to 1 (open). The AVD presents
 it as a percentage:
 
@@ -62,7 +62,7 @@ Displaying the position and controlling the shutter are separate steps.
 
 ## Display a lock state as readable text
 
-[Peter_Kawa's dashboard example](https://community.homey.app/t/homey-dashboards-megathread/116963/1271)
+[This dashboard example](https://community.homey.app/t/homey-dashboards-megathread/116963/1271)
 uses a reflected boolean to select between locked and unlocked status text.
 The demonstration uses a contact sensor to simulate the state.
 
@@ -81,13 +81,13 @@ necessarily mean that a physical lock is secured.
 
 [![Reflection configuration for the lock status example](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/b/2/b2b6f4fdbb28930544db0228875c87685c6ec906_2_306x500.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/b/2/b2b6f4fdbb28930544db0228875c87685c6ec906.jpeg)
 
-The author reports increased resource use with many such reflected statuses
-and shows a Flow-based alternative. Treat this as their experience, not a
+The post reports increased resource use with many such reflected statuses
+and shows a Flow-based alternative. Treat this as a reported experience, not a
 fixed limit on how many expressions you can use.
 
 ## Show a Chronograph countdown or stopwatch
 
-[Arie's Chronograph example](https://community.homey.app/t/app-pro-chronograph-adds-precise-timer-stopwatch-and-transition-functionality-to-homey/18214/872)
+[This Chronograph example](https://community.homey.app/t/app-pro-chronograph-adds-precise-timer-stopwatch-and-transition-functionality-to-homey/18214/872)
 shows an AVD text field reflecting **Chronograph → Remaining duration**.
 Install Chronograph and BLL, select your chronograph, and use:
 
@@ -110,7 +110,7 @@ caveats.
 
 ## Show stopwatch seconds and formatted text side by side
 
-The [Fantross walkthrough](https://community.homey.app/t/app-pro-advanced-virtual-device-device-capabilities-app-with-unique-text-status-indicator/68198/259)
+The [stopwatch reflection walkthrough](https://community.homey.app/t/app-pro-advanced-virtual-device-device-capabilities-app-with-unique-text-status-indicator/68198/259)
 demonstrates two AVD fields reflecting the same Chronograph stopwatch:
 
 - A **number field** reflects its elapsed duration without a BLL expression.
@@ -119,11 +119,11 @@ demonstrates two AVD fields reflecting the same Chronograph stopwatch:
 - A **text field** uses a BLL expression to format the elapsed duration as
   readable time, rather than a plain number of seconds.
 
-![Fantross example: numeric elapsed-time field configuration](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/e/b/eb70f18248fd1aac9706166a7c27b51eda06569b.png)
+![Stopwatch example: numeric elapsed-time field configuration](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/e/b/eb70f18248fd1aac9706166a7c27b51eda06569b.png)
 
-![Fantross example: text field using BLL to format the same stopwatch](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/7/0/705c9a6b3940196acb8e2237a26ab1a83e1fdbce.png)
+![Stopwatch example: text field using BLL to format the same stopwatch](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/7/0/705c9a6b3940196acb8e2237a26ab1a83e1fdbce.png)
 
-![Fantross example: stopwatch shown as seconds and formatted text](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/3/1/310eee0439acfe3ed728422c72ca9b904277ba7a.png)
+![Stopwatch example: stopwatch shown as seconds and formatted text](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/3/1/310eee0439acfe3ed728422c72ca9b904277ba7a.png)
 
 The post demonstrates updates after pausing or resuming without an extra
 Flow. Numeric duration display is a Device Capabilities feature; BLL adds
@@ -131,8 +131,8 @@ the formatting for the text field.
 
 ## Show days, hours and minutes
 
-In [this AVD forum answer](https://community.homey.app/t/app-pro-advanced-virtual-device-device-capabilities-app-with-unique-text-status-indicator/68198/397),
-Arie gives this expression for a reflected duration:
+[This AVD forum answer](https://community.homey.app/t/app-pro-advanced-virtual-device-device-capabilities-app-with-unique-text-status-indicator/68198/397)
+gives this expression for a reflected duration:
 
 ```javascript
 time("DD:hh:mm", $value)
@@ -166,8 +166,8 @@ every reflection feature requires custom code.
 
 ## Make a slider for a BLL variable
 
-In the [BLL users discussion](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/120),
-Arie recommends an AVD number field when a percentage slider is inconvenient
+The [BLL users discussion](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/120)
+recommends an AVD number field when a percentage slider is inconvenient
 for entering a duration. You can choose a meaningful minimum, maximum, step
 and title instead.
 
@@ -185,7 +185,7 @@ same value through a set trigger.
 
 ## Simulate power values while testing Flows
 
-[Peter_Kawa's virtual power example](https://community.homey.app/t/virtual-power-meter-and-other-devices-for-flow-testing/128839/2)
+[This virtual power example](https://community.homey.app/t/virtual-power-meter-and-other-devices-for-flow-testing/128839/2)
 uses a BLL number variable called `test_power_value` and an AVD slider.
 The field reflects that variable and provides a convenient test input.
 
@@ -196,7 +196,7 @@ Flow cards, and creates a tag.
 [![AVD test-power slider reflecting a BLL number variable](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/8/1/8167725da1961f362d8019a3bd5b08ed93b6eb01_2_190x375.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/8/1/8167725da1961f362d8019a3bd5b08ed93b6eb01.jpeg)
 
 The illustrated Flow sends a notification containing the changed slider
-value, letting the author check the test output:
+value to check the test output:
 
 [![Flow sending the changed test-power value in a message](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/1/0/10db0047c664f128897679c3e4984053d482c3cb_2_257x250.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/1/0/10db0047c664f128897679c3e4984053d482c3cb.jpeg)
 
@@ -206,7 +206,7 @@ measurements, especially if your Flows control equipment or calculate costs.
 
 ## Combine hour and minute pickers for Timey
 
-In [Peter_Kawa's picker example](https://community.homey.app/t/request-custom-picker-for-advanced-virtual-devices-from-the-device-capabilities-app/79440/121),
+In [this picker example](https://community.homey.app/t/request-custom-picker-for-advanced-virtual-devices-from-the-device-capabilities-app/79440/121),
 an AVD text field combines two reflected picker values using
 **Calculation BLL expression**:
 
@@ -216,7 +216,7 @@ $values.join(":")
 
 Select the hour and minute sources in that order. The post demonstrates
 `22` and `10` producing `22:10`; the resulting AVD text tag is then used
-in a Timey trigger, and the author reports the Flow triggering at 22:10.
+in a Timey trigger, and the post reports the Flow triggering at 22:10.
 
 [![AVD text field combining two picker values using a BLL calculation](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/a/b/ab8a228187653100af226fcbfaab47b208b8cfdc_2_282x500.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/a/b/ab8a228187653100af226fcbfaab47b208b8cfdc.jpeg)
 

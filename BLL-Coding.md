@@ -59,7 +59,7 @@ variable syntax works in BLL JavaScript expressions. See the
   are not JavaScript string delimiters.
 - **Check boolean input in your version.** Older versions had trouble with
   Homey's checkmark/cross substitutions. The
-  [maintainer reports this fixed](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/264);
+  [follow-up reports this fixed](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/264);
   do not copy old workarounds without checking the current result.
 - **A stale tag can belong to a different variable.** If you replace a Homey
   Logic variable with a BLL variable of the same name, reselect the tag:

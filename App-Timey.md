@@ -36,10 +36,10 @@ trigger immediately.
 
 ## Community example: set the time with AVD pickers
 
-In [Peter_Kawa's tested Flow](https://community.homey.app/t/request-custom-picker-for-advanced-virtual-devices-from-the-device-capabilities-app/79440/121),
+In [this tested picker Flow](https://community.homey.app/t/request-custom-picker-for-advanced-virtual-devices-from-the-device-capabilities-app/79440/121),
 an AVD combines hour and minute picker values with the BLL calculation
 `$values.join(":")`. Its text-field tag becomes Timey's trigger input.
-The author reports that selecting `22` and `10` triggered the Flow at 22:10:
+The post reports that selecting `22` and `10` triggered the Flow at 22:10:
 
 ![Timey using an AVD text-field tag as its trigger time](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/0/5/053b7fd6fa4d059cef2d8564352d43fae2a68d69_2_517x210.jpeg)
 
@@ -49,9 +49,9 @@ and ensure minutes `00` through `09` retain their leading zero.
 
 ## Community use case: calculate a heating start time
 
-[Patrick's request](https://community.homey.app/t/app-pro-timey-make-your-time-flows-dynamic-with-variables/118139/10)
+[This heating-schedule request](https://community.homey.app/t/app-pro-timey-make-your-time-flows-dynamic-with-variables/118139/10)
 describes calculating a start time from current temperature, target
-temperature, heating speed and the desired ready time. The maintainer's
+temperature, heating speed and the desired ready time. The
 [suggested workflow](https://community.homey.app/t/app-pro-timey-make-your-time-flows-dynamic-with-variables/118139/11)
 is to calculate with BLL, save the resulting time text, then use that
 variable in Timey's trigger.

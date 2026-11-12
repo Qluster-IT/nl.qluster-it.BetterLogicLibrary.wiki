@@ -44,9 +44,9 @@ Verify the end result, not only the card's success indicator.
 
 ## Community example: an authenticated DSMR request
 
-In the [DSMR Reader discussion](https://community.homey.app/t/app-pro-http-request-flow-cards-http-request-triggers-conditions-and-actions-for-flows/1684/3),
-robertklep supplies HTTP options with an `X-AUTHKEY` header; the user
-[confirms the request works](https://community.homey.app/t/app-pro-http-request-flow-cards-http-request-triggers-conditions-and-actions-for-flows/1684/4).
+The [DSMR Reader discussion](https://community.homey.app/t/app-pro-http-request-flow-cards-http-request-triggers-conditions-and-actions-for-flows/1684/3)
+provides HTTP options with an `X-AUTHKEY` header, and the
+[follow-up confirms the request works](https://community.homey.app/t/app-pro-http-request-flow-cards-http-request-triggers-conditions-and-actions-for-flows/1684/4).
 The app allows a JSON options object in the URL field. A placeholder
 adaptation is:
 

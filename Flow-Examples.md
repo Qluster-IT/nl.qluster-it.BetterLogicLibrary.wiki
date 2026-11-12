@@ -8,7 +8,7 @@ support `{[ ... ]}` coding.
 
 ## Extract MQTT sensor readings into BLL variables
 
-In [Arie's MQTT walkthrough](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/47),
+In [this MQTT walkthrough](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/47),
 a JSON Handler card extracts several fields and BLL saves the numeric
 result tags:
 
@@ -37,8 +37,8 @@ you also want [freshness checks](BLL-Time-Recipes#check-whether-a-sensor-value-i
 
 ## Log the running state of many Chronograph timers
 
-In [this timer-status example](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/237),
-Arie combines JSON Handler's loop, Chronograph's running-state condition,
+[This timer-status example](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/237)
+combines JSON Handler's loop, Chronograph's running-state condition,
 a BLL text accumulator and Simple (Sys) LOG:
 
 [![Looping over timer names and collecting running states in a BLL text variable](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/2/5/252bce8f3b448f5c34cffed48056f40fd50e0e31_2_690x239.png)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/2/5/252bce8f3b448f5c34cffed48056f40fd50e0e31.png)

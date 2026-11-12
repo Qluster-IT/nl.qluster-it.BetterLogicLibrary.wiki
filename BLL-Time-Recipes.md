@@ -33,7 +33,7 @@ value is microseconds.
 
 ## Check whether a sensor value is stale
 
-In [Pat_M's temperature discussion](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/64),
+In [this temperature-freshness discussion](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/64),
 the goal is to omit readings that are too old from averages and other
 calculations.
 

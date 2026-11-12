@@ -29,8 +29,8 @@ actually need to calculate or transform something.
 
 ## Pick a random greeting
 
-In [this Dutch forum solution](https://community.homey.app/t/script-dat-willekeurig-een-tekst-selecteert-en-dit-schrijft-naar-variabele/82474/2),
-Arie uses Lodash's `_.sample` to choose a bedtime message. An English
+[This Dutch forum solution](https://community.homey.app/t/script-dat-willekeurig-een-tekst-selecteert-en-dit-schrijft-naar-variabele/82474/2)
+uses Lodash's `_.sample` to choose a bedtime message. An English
 adaptation is:
 
 ```javascript
@@ -72,7 +72,7 @@ method. The working forum alternatives are `indexOf` and `_.includes`.
 
 ## Extract a person's first name
 
-In [SunBeech's solved example](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/211),
+In [this solved name-extraction example](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/211),
 Homey's person-name tag contains a full name. The expression uses
 `substring` and `indexOf` to extract everything before the first space.
 With fixed sample input:
@@ -131,7 +131,7 @@ explicitly if a later calculation requires a number.
 
 ## Reuse a central message-formatting Flow
 
-In [Rrrr's shared technique](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/100),
+In [this shared message-formatting technique](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/100),
 several Flows send text containing BLL coding to one central Flow, which
 processes it using BLL's text-setting card.
 

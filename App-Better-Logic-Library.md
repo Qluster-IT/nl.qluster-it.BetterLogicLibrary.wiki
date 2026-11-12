@@ -20,8 +20,8 @@ custom functions and more examples, see [BLL coding](BLL-Coding).
 
 ## Community example: generate a message without a variable
 
-In the [temperature-range discussion](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/250),
-the maintainer recommends **Execute Text (as Tag)** for combining ordinary
+The [temperature-range discussion](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/250)
+recommends **Execute Text (as Tag)** for combining ordinary
 text and Homey tags. Insert two numeric tags separated by ` to ` and pass
 the text result onward. No quotes, plus signs or JavaScript are necessary.
 
