@@ -15,6 +15,11 @@ is a useful starting point, not an exhaustive compatibility guarantee.
 
 Coding and expressions in its own cards: [examples and setup](App-Better-Logic-Library).
 
+## Chronograph
+
+BLL coding in Chronograph card names, supported duration fields and configured
+split names: [examples and supported fields](App-Chronograph).
+
 ## Device Capabilities and Advanced Virtual Devices
 
 Supported text, status, expression and reflection fields: [examples and setup](App-Device-Capabilities).

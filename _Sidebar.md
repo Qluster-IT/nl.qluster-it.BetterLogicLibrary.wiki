@@ -24,6 +24,7 @@
 * [Devices](Devices)
 * [Supported apps](Supported-Apps)
   * [Better Logic Library](App-Better-Logic-Library)
+  * [Chronograph](App-Chronograph)
   * [Device Capabilities and AVD](App-Device-Capabilities)
   * [FTP Client](App-FTP-Client)
   * [Google Services](App-Google-Services)

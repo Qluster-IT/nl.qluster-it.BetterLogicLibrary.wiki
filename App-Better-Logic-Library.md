@@ -2,6 +2,9 @@
 
 [Supported apps](Supported-Apps) · [Flow actions](Flow-Actions) · [Examples](BLL-Examples)
 
+Other apps can also decode BLL expressions in their supported fields. For
+example, see [Chronograph](App-Chronograph).
+
 BLL supports its own coding in **Set text variable**, **Set a variable** and
 **Execute Text (as Tag)**. In those supported text fields use `{[ ... ]}`:
 
