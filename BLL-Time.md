@@ -72,3 +72,7 @@ adapted from a [community example](https://community.homey.app/t/app-pro-better-
 > absent, and negative durations can produce unintuitive components.
 > Test zero and negative inputs in your installed version. For countdowns,
 > consider checking whether the difference is positive before formatting it.
+
+For event timestamps, stale readings, time differences and the current-hour
+fraction, see [time calculations](BLL-Time-Recipes). For live reflected
+timer displays, see [Device Capabilities and AVD](App-Device-Capabilities).

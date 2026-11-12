@@ -13,6 +13,7 @@ remains `net.i-dev.betterlogic`.
 | Set variables, evaluate or format data | [Flow actions](Flow-Actions) |
 | Calculate or insert dynamic text | [BLL coding and expressions](BLL-Coding) |
 | Find examples for a BLL method | [Method reference](BLL-Methods) |
+| Find practical community recipes | [Example collections](BLL-Examples#recipe-collections) |
 | Format dates, durations and numbers | [Formatting](Formatting) |
 | Set up functions, exports or the file server | [App settings](App-Settings) |
 | Control variables from a device tile | [Devices](Devices) |

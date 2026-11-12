@@ -15,6 +15,20 @@ For detailed examples by method, see [date](BLL-Date), [time](BLL-Time),
 [number](BLL-Number), [Math.js and Lodash](BLL-Math-Lodash), and
 [custom functions](BLL-Functions).
 
+## Recipe collections
+
+| I want to... | Recipes |
+| --- | --- |
+| Combine tags, choose a random message, search or split text | [Text and messages](BLL-Text-Recipes) |
+| Store lists, total rainfall or maintain rolling history | [Lists and JSON](BLL-Lists-JSON) |
+| Timestamp events, check stale sensors or calculate time fractions | [Time calculations](BLL-Time-Recipes) |
+| Extract MQTT data, report timer states or send fixed-decimal HTTP values | [Multi-app workflows](Flow-Examples) |
+| Build an illustrated AVD status, slider or timer display | [Device Capabilities and AVD](App-Device-Capabilities) |
+
+These collections link to the original community discussions and distinguish
+forum examples from adaptations. The sections below are a quick reference
+for basic expressions.
+
 ## Text and calculations
 
 | Supported text input | Example result or purpose |

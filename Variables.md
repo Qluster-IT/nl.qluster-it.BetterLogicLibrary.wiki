@@ -52,3 +52,8 @@ Choose meaningful, distinct names and use the correct variable type for each
 card. When an existing variable is selected, keep its name and type consistent
 across Flows, devices and API calls. Changing or removing a variable does not
 automatically repair those references.
+
+For lists, store JSON in a text variable rather than trying to create an
+array variable type; see [lists and rolling history](BLL-Lists-JSON).
+Use [timestamp and freshness recipes](BLL-Time-Recipes) when deciding
+whether a stored sensor reading is still suitable for a calculation.

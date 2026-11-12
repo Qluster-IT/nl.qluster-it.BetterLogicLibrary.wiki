@@ -90,3 +90,32 @@ and `narrow`; supported units depend on the runtime. See the
 [community list](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/5)
 for more units. For a duration broken down into hours, minutes and seconds,
 use [time](BLL-Time).
+
+## Fixed decimals for HTTP and spreadsheets
+
+In the [HTTP formatting discussion](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/113),
+the recipient requires a trailing zero, for example `24.50`. Store or pass
+formatted **text**: a number variable represents the value, not its visual
+decimal padding.
+
+| Bare expression | Text result | Use |
+| --- | --- | --- |
+| `number(24.5, 2, "en-US")` | `24.50` | Localized display for a small value. |
+| `(24.5).toFixed(2)` | `24.50` | Fixed decimals with a dot and no grouping. |
+| `(23397.244).toFixed(3)` | `23397.244` | Machine-oriented text without thousands separators. |
+
+The `toFixed` expressions are JavaScript adaptations for endpoints requiring
+a fixed, nonlocalized representation. They return text and use JavaScript
+floating-point rounding; they are not arbitrary-precision financial arithmetic.
+If you use `number`, remember that larger values can acquire grouping
+separators.
+
+For the [spreadsheet case](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/109)
+requesting `23397,244` instead of `23.397,244`, use **Format number** with
+decimal style, three decimals, the appropriate Dutch locale, and
+**No Grouping** as the second style option. Verify the receiving spreadsheet's
+locale too. The expression overload caveat above still applies; do not
+assume passing `"noGrouping"` to `number(...)` works identically.
+
+See the [HTTP workflow](Flow-Examples#keep-a-formatted-decimal-intact-in-an-http-request)
+for passing the formatted result onward.
