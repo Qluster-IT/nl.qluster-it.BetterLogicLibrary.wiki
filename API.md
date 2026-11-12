@@ -1,10 +1,11 @@
 # Better Logic Library API
 
-[Home](Home) · [Developer guide](Developer-Guide) · [Variables](Variables)
+[Home](Home) · [Variables](Variables) · [Developer guide](Developer-Guide)
 
-The app ID is `net.i-dev.betterlogic`. BLL exposes app API routes for variable
-management and for integration with its library client. Call them through Homey's
-API mechanisms and keep credentials private. A route marked `public` in the
+The API is useful to **HomeyScript users**, automation tools and Homey app
+developers. You can read or update BLL variables without writing a Homey app.
+The app ID is `net.i-dev.betterlogic`. Call routes through Homey's API
+mechanisms and keep credentials private. A route marked `public` in the
 app manifest should not be assumed to be anonymously accessible. See
 [Homey's Web API guide](https://apps.developer.homey.app/advanced/web-api)
 for permissions and platform limitations.
@@ -31,6 +32,23 @@ await app.put({ path: '/' + name + '/increment/1' });
 
 Handle errors and unexpected results in real scripts. Encode every name and
 value placed in a path using `encodeURIComponent`.
+
+### Set a value, toggle, or trigger
+
+These are separate examples for already-created variables:
+
+```javascript
+const app = await Homey.apps.getApp({ id: 'net.i-dev.betterlogic' });
+await app.put({ path: '/' + encodeURIComponent('HouseStatus') + '/' + encodeURIComponent('Away') });
+await app.put({ path: '/' + encodeURIComponent('GuestMode') + '/toggle' });
+await app.put({ path: '/trigger/' + encodeURIComponent('Doorbell') });
+```
+
+`HouseStatus` must be text, `GuestMode` boolean, and `Doorbell` a trigger.
+These operations change live values; test with dedicated variables first.
+The full app API path for an external client is under
+`/api/app/net.i-dev.betterlogic/` on Homey. Use the appropriate Homey
+authorization mechanism, not a token pasted into a shared Flow or screenshot.
 
 ## Calling from another Homey app
 

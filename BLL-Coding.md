@@ -2,6 +2,8 @@
 
 [Home](Home) · [Flow cards](Flow-Cards) · [Formatting](Formatting) · [Supported apps](Supported-Apps)
 
+For a larger collection of practical recipes, see [BLL coding examples](BLL-Examples).
+
 ## Text containing BLL coding
 
 In a text argument explicitly supported by BLL or another app, wrap each

@@ -8,13 +8,16 @@ remains `net.i-dev.betterlogic`.
 | --- | --- |
 | Create a variable and use it in a Flow | [Getting started](Getting-Started) |
 | Manage variables, tags and backups | [Variables](Variables) |
-| React to changes or compare and set values | [Flow cards](Flow-Cards) |
+| React to changes or sustained values | [Flow triggers](Flow-Triggers) |
+| Compare values or evaluate a condition | [Flow conditions](Flow-Conditions) |
+| Set variables, evaluate or format data | [Flow actions](Flow-Actions) |
 | Calculate or insert dynamic text | [BLL coding and expressions](BLL-Coding) |
 | Format dates, durations and numbers | [Formatting](Formatting) |
 | Set up functions, exports or the file server | [App settings](App-Settings) |
 | Control variables from a device tile | [Devices](Devices) |
 | Use BLL with other Homey apps | [Supported apps](Supported-Apps) |
-| Integrate BLL into a Homey app or script | [Developer guide](Developer-Guide) and [API](API) |
+| Use the API from HomeyScript or another client | [API](API) |
+| Integrate BLL into a Homey app | [Developer guide](Developer-Guide) |
 
 ## What can I build?
 
