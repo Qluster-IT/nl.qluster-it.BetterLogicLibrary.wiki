@@ -1,4 +1,4 @@
-**Support development** - If BetterLogicLibrary is useful to you, you can support its
+**Support development** - If Better Logic Library is useful to you, you can support its
 continued development through [GitHub Sponsors](https://github.com/sponsors/XeroxQ),
 [Patreon](https://www.patreon.com/QlusterIT),
 [PayPal](https://www.paypal.com/paypalme/qlusterit), or
