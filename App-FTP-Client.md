@@ -2,7 +2,7 @@
 
 [Supported apps](Supported-Apps) · [Examples](BLL-Examples)
 
-[FTP Client](https://homey.app/a/nl.qluster-it.FtpClient/) documents BLL
+[FTP Client](https://github.com/Qluster-IT/nl.qluster-it.FtpClient/wiki) documents BLL
 coding in text arguments. Configure a server and destination in FTP Client,
 then use a supported filename field, such as in the image-saving Flow:
 
@@ -57,27 +57,19 @@ then FTP Client saving that content as a file:
 
 ![Simple Sys LOG Excel Base64 export connected to FTP Client's file-saving action](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/8/9/89e19065f4d56af41d89bc6abf5feec3ba2008ea.png)
 
-1. Add your scheduled trigger, for example once daily.
-2. Obtain the complete log as **Excel (Base64)** from Simple (Sys) LOG.
-3. Add FTP Client's **Save Base64 as file** action.
-4. Insert the Base64 result tag as the content, choose a destination,
-   and give it an `.xlsx` filename.
-
-An adapted filename for retaining daily copies is:
-
-```text
-logs-{[ date("yyyy-MM-dd") ]}.xlsx
-```
-
-The screenshot saves `log.xlsx`; the timestamped filename is a wiki
-adaptation. Passing Base64 to a plain-text file action instead of a
-Base64-decoding action would not create the intended Excel workbook.
+The screenshot saves `log.xlsx`. For the complete scheduled workflow,
+format choices, and retaining daily copies, follow
+[Simple (Sys) Log's FTP export walkthrough](https://github.com/Qluster-IT/nl.qluster-it.SimpleSysLog/wiki/Flow-Actions#archive-the-log-to-ftp).
+Use FTP Client's **Save File from base64** to decode the export, not a
+plain-text file action. See the current
+[FTP save card reference](https://github.com/Qluster-IT/nl.qluster-it.FtpClient/wiki/Flow-Actions-Save-File-from-base64)
+for destination fields and upload behavior.
 
 ## Archive BLL variables
 
 The same announcement explicitly mentions BLL variables as another source.
-Use **Get all variables** with its **Excel Base64** output, then pass that
-tag to the same FTP Base64-saving action:
+Use **Get all variables**, select **Excel (base64)** as its format, and pass
+the **Variables** output token to FTP Client's **Save File from base64**:
 
 ```text
 bll-variables-{[ date("yyyy-MM-dd-HH-mm-ss") ]}.xlsx
