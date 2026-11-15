@@ -50,7 +50,7 @@ See the [community coding post](https://community.homey.app/t/app-pro-better-log
 depend on your BLL installation.
 
 For forum-backed uses of `_.sample`, `_.includes`, `_.takeRight` and
-numeric list totals, see [text recipes](BLL-Text-Recipes) and
+numeric list totals, see [text examples](BLL-Text-Recipes) and
 [lists and JSON](BLL-Lists-JSON).
 
 ## Not the legacy Math.js card

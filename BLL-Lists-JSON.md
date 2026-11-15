@@ -1,6 +1,6 @@
 # Lists, JSON and rolling history
 
-[Examples](BLL-Examples) · [Custom functions](BLL-Functions) · [Workflow recipes](Flow-Examples)
+[Examples](BLL-Examples) · [Custom functions](BLL-Functions) · [Workflows](Flow-Examples)
 
 BLL variables do not have a separate array type. Store a list as JSON in a
 **text variable**, then evaluate or parse it when you need its contents.
@@ -105,10 +105,10 @@ raise an error rather than silently becoming an empty list.
 
 ## Split records without losing the structure
 
-The [pipe-splitting recipe](BLL-Text-Recipes#split-a-pipe-separated-message-into-fields)
+The [pipe-splitting example](BLL-Text-Recipes#split-a-pipe-separated-message-into-fields)
 shows why the function's returned property names and the JSON reader's
 paths must agree. For MQTT sensor objects and looping over timer names,
-see the [workflow recipes](Flow-Examples).
+see the [multi-app workflows](Flow-Examples).
 
 For table output rather than individual values, use BLL's
 [JSON-to-CSV and Excel actions](App-Settings#exports-and-formatting-json).

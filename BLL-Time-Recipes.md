@@ -75,8 +75,9 @@ requires a sample to be neither in the future nor older than 15 minutes:
 now >= 1762952400000 && now - 1762952400000 <= 15 * 60000
 ```
 
-Replace both sample timestamps with the same tick tag. The limit is a recipe
-choice, not a BLL default. Check that the source has a meaningful timestamp.
+Replace both sample timestamps with the same tick tag. The 15-minute threshold
+is a choice for this example, not a BLL default. Check that the source has a
+meaningful timestamp.
 For receipt-based freshness, explicitly record `now` when a sensor report
 arrives; do not assume a variable's metadata proves a new physical reading,
 particularly when the incoming value stays unchanged.

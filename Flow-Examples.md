@@ -1,4 +1,5 @@
-# Multi-app workflow recipes
+<a id="multi-app-workflow-recipes"></a>
+# Multi-app workflows
 
 [Examples](BLL-Examples) · [Flow cards](Flow-Cards) · [Supported apps](Supported-Apps)
 

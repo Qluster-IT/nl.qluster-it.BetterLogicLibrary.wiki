@@ -6,7 +6,7 @@ The BLL app offers formatting Flow actions and functions in BLL expressions.
 Locale controls language and number conventions; date formatting also uses a
 time zone. Check the live examples in app settings for your own configuration.
 
-For detailed format codes and more recipes, choose
+For detailed format codes and more examples, choose
 [date](BLL-Date), [time](BLL-Time), or [number](BLL-Number).
 
 ## Date and time

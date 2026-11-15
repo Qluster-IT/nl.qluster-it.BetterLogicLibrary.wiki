@@ -46,7 +46,7 @@ retrieves a variable's properties and subtracts its numeric timestamp from
 `now`, then converts the millisecond difference to minutes. The current source
 returns milliseconds since the Unix epoch for the token labeled **Last Changed
 (UTC tick)**; despite its label, it is not a .NET tick value.
-See the [complete freshness recipe](BLL-Time-Recipes#check-whether-a-sensor-value-is-stale)
+See the [complete freshness example](BLL-Time-Recipes#check-whether-a-sensor-value-is-stale)
 for the Flow screenshot, numeric expression and threshold checks.
 
 ## Community example: store a list in a text variable
@@ -57,10 +57,11 @@ function, and totals the result. See
 [lists and rolling history](BLL-Lists-JSON) for bounded rainfall history,
 selection and sum examples.
 
-## More app-native recipes
+<a id="more-app-native-recipes"></a>
+## More app-native examples
 
 - [Random messages and text searches](BLL-Text-Recipes).
-- [Timestamping an event and measuring two-event intervals](BLL-Time-Recipes).
+- [Timestamping events and measuring two-event intervals](BLL-Time-Recipes).
 - [Math.js and Lodash calculations](BLL-Math-Lodash).
 - [Variable exports and JSON-to-table formatting](App-Settings#exports-and-formatting-json).
 

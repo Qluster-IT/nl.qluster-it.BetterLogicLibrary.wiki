@@ -9,15 +9,16 @@ See [syntax and troubleshooting](BLL-Coding).
 
 The examples below include adaptations of the app settings and
 [community coding guide](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/3),
-plus additional recipes. Results depend on input, locale, time zone and app
+plus additional examples. Results depend on input, locale, time zone and app
 versions. Try them in BLL's Coding settings or **Execute Text (as Tag)**.
 For detailed examples by method, see [date](BLL-Date), [time](BLL-Time),
 [number](BLL-Number), [Math.js and Lodash](BLL-Math-Lodash), and
 [custom functions](BLL-Functions).
 
-## Recipe collections
+<a id="recipe-collections"></a>
+## Example collections
 
-| I want to... | Recipes |
+| I want to... | Examples |
 | --- | --- |
 | Combine tags, choose a random message, search or split text | [Text and messages](BLL-Text-Recipes) |
 | Store lists, total rainfall or maintain rolling history | [Lists and JSON](BLL-Lists-JSON) |
@@ -90,7 +91,7 @@ Codes are case-sensitive: `MM` is month, `mm` is minutes.
 Adding 24 hours is not always the same as the next local calendar day around
 daylight-saving changes. `now` is milliseconds, not seconds. Configure and
 preview custom date formats in app settings; see [Formatting](Formatting).
-The 90-minute recipe is adapted from [this community answer](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/84).
+The 90-minute example is adapted from [this community answer](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/84).
 
 ## Durations
 

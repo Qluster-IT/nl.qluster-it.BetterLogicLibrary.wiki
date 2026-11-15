@@ -23,7 +23,7 @@ maintenance/repair screen; labels depend on the app version.
 
 The examples below link to their original community posts. Screenshots come
 from those posts and show the versions and languages used there.
-Code explicitly marked **adaptation** is a wiki recipe, not a quotation from
+Code explicitly marked **adaptation** is a wiki example, not a quotation from
 the post.
 
 ## Show a date on an AVD
@@ -272,7 +272,7 @@ Joining `7` and `5` would produce `7:5`, not the required `7:05`. See
 
 ## Adaptations: round a value or show a variable's last-set time
 
-These are additional recipes based on the reflection inputs supported by
+These are additional examples based on the reflection inputs supported by
 Device Capabilities, rather than quotations from a forum post:
 
 | Reflection setup | Bare BLL expression | Purpose |

@@ -2,7 +2,7 @@
 
 [Examples](BLL-Examples) · [Custom functions](BLL-Functions) · [Math.js and Lodash](BLL-Math-Lodash)
 
-These recipes use JavaScript strings and Lodash inside BLL, not additional
+These examples use JavaScript strings and Lodash inside BLL, not additional
 BLL-specific methods. Bare expressions belong in **Execute BLL-expression
 (as Tag)** or the **BLL expression** condition. Use `{[ ... ]}` only when
 embedding an expression in supported text.

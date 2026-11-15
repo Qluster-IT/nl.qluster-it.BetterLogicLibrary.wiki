@@ -104,7 +104,7 @@ text helper for arbitrary HTML attributes.
 
 ## Vary a notification
 
-Adapt the [random greeting recipe](BLL-Text-Recipes#pick-a-random-greeting)
+Adapt the [random greeting example](BLL-Text-Recipes#pick-a-random-greeting)
 in a supported message field:
 
 ```text

@@ -2,7 +2,7 @@
 
 [Home](Home) · [Flow cards](Flow-Cards) · [Formatting](Formatting) · [Supported apps](Supported-Apps)
 
-For practical recipes, see [BLL coding examples](BLL-Examples). For syntax,
+For practical examples, see [BLL coding examples](BLL-Examples). For syntax,
 format codes and more examples by method, see the [method reference](BLL-Methods).
 
 ## Text containing BLL coding
@@ -67,4 +67,4 @@ variable syntax works in BLL JavaScript expressions. See the
   [Telegram example](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/55).
 
 For practical solutions rather than syntax, use the
-[recipe collections](BLL-Examples#recipe-collections).
+[example collections](BLL-Examples#example-collections).

@@ -78,14 +78,14 @@ starts a timer nor guarantees the appliance's actual finish time.
 
 ## Adaptation: vary a spoken greeting
 
-The [community random-message recipe](https://community.homey.app/t/script-dat-willekeurig-een-tekst-selecteert-en-dit-schrijft-naar-variabele/82474/2)
+The [community random-message example](https://community.homey.app/t/script-dat-willekeurig-een-tekst-selecteert-en-dit-schrijft-naar-variabele/82474/2)
 also works inside a supported speech field:
 
 ```text
 {[ _.sample(["Good morning!", "Hello there!", "Welcome home!"]) ]}
 ```
 
-This is a wiki adaptation of the BLL recipe for Google Services, not a
+This is a wiki adaptation of the BLL example for Google Services, not a
 separate reported Google Services Flow. Repeated selections are possible.
 For inserting measurements, calculate first and format with
 [number](BLL-Number); check whether the selected voice pronounces decimal

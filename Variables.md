@@ -58,5 +58,5 @@ automatically repair those references.
 
 For lists, store JSON in a text variable rather than trying to create an
 array variable type; see [lists and rolling history](BLL-Lists-JSON).
-Use [timestamp and freshness recipes](BLL-Time-Recipes) when deciding
+Use [timestamp and freshness examples](BLL-Time-Recipes) when deciding
 whether a stored sensor reading is still suitable for a calculation.
