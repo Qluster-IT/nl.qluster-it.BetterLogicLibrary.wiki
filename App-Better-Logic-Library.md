@@ -64,6 +64,19 @@ selection and sum examples.
 - [Math.js and Lodash calculations](BLL-Math-Lodash).
 - [Variable exports and JSON-to-table formatting](App-Settings#exports-and-formatting-json).
 
+## Related audio URL workflow
+
+For a separate Homey speaker workflow, see Music URL Converter's
+[first-sound walkthrough](https://github.com/Qluster-IT/nl.qluster-it.MusicUrlConverter/wiki/Getting-Started#play-your-first-sound),
+[example using a URL from another app](https://github.com/Qluster-IT/nl.qluster-it.MusicUrlConverter/wiki/Examples#use-an-audio-url-from-another-app),
+and [Play URL card](https://github.com/Qluster-IT/nl.qluster-it.MusicUrlConverter/wiki/Flow-Actions-Play-URL).
+This is a related-app reference, not a claim that the converter decodes BLL
+expressions. Check its [formats and limits](https://github.com/Qluster-IT/nl.qluster-it.MusicUrlConverter/wiki/Formats-and-Limits):
+the speaker feature is required, audio `Content-Type` is checked exactly,
+WAV is limited to 900,000 bytes, and the MP3 limit checks the advertised
+`Content-Length` (15,000,000 bytes), not a hard cap on bytes downloaded.
+Completion of a split-MP3 card does not mean the whole track has finished.
+
 ## Community discussions and current API notes
 
 - The [user topic](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876)
