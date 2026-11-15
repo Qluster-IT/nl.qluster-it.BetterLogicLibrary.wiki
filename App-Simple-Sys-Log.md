@@ -1,27 +1,44 @@
-# Simple (Sys) LOG
+# Simple (Sys) Log
 
 [Supported apps](Supported-Apps) · [File server settings](App-Settings#file-server)
 
-[Simple (Sys) LOG](https://homey.app/a/nl.nielsdeklerk.log/) is named in BLL's
-settings as an app that can use BLL's file server to provide downloads.
-This is a **file-server integration**, not proof that its text fields decode
-BLL coding.
+[Simple (Sys) Log](https://github.com/Qluster-IT/nl.qluster-it.SimpleSysLog/wiki)
+supports BLL coding directly in selected Flow-card fields, as well as using
+BLL's file server for downloads. Install BLL alongside the logging app to
+evaluate expressions; ordinary text and Homey Flow tokens work without BLL.
 
-For example, when a supported log export offers a temporary download through
-BLL, configure the BLL file server and download the generated file before the
-availability period expires. The exact export action and availability depend
-on the installed Simple (Sys) LOG version. Protect links and log contents:
-they may contain private information.
+## BLL coding in Flow cards
 
-See [file server settings](App-Settings#file-server) for the port, startup
-and availability controls.
+You can use `{[ ... ]}` expressions directly in:
+
+- **Message** fields on the app's logging and Timeline actions.
+- **App/group** fields on the grouped logging and Timeline-and-log actions.
+- **Message** and **App/group** fields on the Syslog client device action.
+
+For example, put this in a supported **Message** field:
+
+```text
+Door opened on {[date("dddd")]}.
+```
+
+BLL replaces the expression with the current weekday when the action runs.
+You do not need a separate BLL action to prepare this message.
+
+The Excel, CSV and JSON export filename fields in app settings also support
+expressions. The **App/group** filter on the **A log is generated** trigger
+does not. If BLL is unavailable, expressions remain as literal text.
+
+See the logging app's [BLL coding guide](https://github.com/Qluster-IT/nl.qluster-it.SimpleSysLog/wiki/BLL-Coding)
+for supported fields, examples and troubleshooting, and its
+[Flow actions](https://github.com/Qluster-IT/nl.qluster-it.SimpleSysLog/wiki/Flow-Actions)
+for the individual cards.
 
 ## Report several timer states
 
 The [community timer-report Flow](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/237)
 also uses BLL as a text accumulator: loop over Chronograph timer names,
 append their running states to a BLL variable, then send that variable's
-tag to Simple (Sys) LOG. See the
+tag to Simple (Sys) Log. See the
 [step-by-step workflow](Flow-Examples#log-the-running-state-of-many-chronograph-timers).
 This passes already-built text to the log; it does not depend on the log
 app decoding BLL expressions.
@@ -39,6 +56,10 @@ receives a temporary download URL.
 2. Open Simple (Sys) LOG and select the required export format.
 3. Download using the offered link while it is available.
 4. Open the saved file and verify its content.
+
+See [file server settings](App-Settings#file-server) for the port, startup
+and availability controls. Protect download links and log contents: they
+may contain private information.
 
 The historical demonstration mentions a 30-second link lifetime; do not
 treat that as the current default. Your BLL availability setting and the
@@ -69,7 +90,9 @@ As an adaptation of the timer-report technique, use BLL's **Execute Text
 Heating checked at {[ date("HH:mm") ]}: mean {[ number(math.mean([18, 20, 22]), 1) ]}
 ```
 
-Pass the resulting **text tag** to Simple (Sys) LOG. You can replace the
+Pass the resulting **text tag** to Simple (Sys) Log. You can replace the
 sample readings with sensor tags and use the log app's group/severity fields
-to organize entries. Do not put `{[ ... ]}` directly into a log field unless
-that specific field documents BLL decoding.
+to organize entries. This separate formatting step is optional for the
+BLL-supported Message fields listed above: they can evaluate the expression
+directly. Use the text-tag approach when you want to reuse the same formatted
+message in several actions.

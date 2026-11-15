@@ -40,9 +40,15 @@ BLL expressions that produce valid time values: [examples and setup](App-Timey).
 
 BLL coding in message-related actions: [examples and setup](App-Telegram).
 
+## Simple (Sys) Log
+
+BLL coding in logging and Timeline message fields, grouped actions' App/group
+fields, and the Syslog client action's Message and App/group fields. Export
+filenames also support BLL expressions:
+[supported fields and examples](App-Simple-Sys-Log).
+
 ## Other integrations: variables and files
 
-- [Simple (Sys) LOG](App-Simple-Sys-Log) uses BLL's temporary file server.
 - [Simple HTTP Connector for Flows](App-Simple-HTTP-Connector) documents
   Better Logic variable integration in older source.
 
