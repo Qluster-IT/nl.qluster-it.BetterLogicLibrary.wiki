@@ -6,6 +6,10 @@
 BLL coding in text arguments, including text-to-speech. Install BLL and
 configure the Google Services voice and playback device first.
 
+The [Google Services BLL guide](https://github.com/Qluster-IT/nl.qluster-it.GoogleServices/wiki/BLL-Coding)
+lists the supported speech and translation fields. Its Translate condition
+and YouTube search do not decode BLL expressions.
+
 In a supported **Start saying** text field, try:
 
 ```text

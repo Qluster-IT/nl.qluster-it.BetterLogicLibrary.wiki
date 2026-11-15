@@ -3,17 +3,20 @@
 [Supported apps](Supported-Apps) · [Examples](BLL-Examples)
 
 [Device Capabilities](https://homey.app/a/nl.qluster-it.DeviceCapabilities/)
-supports BLL coding in the **Set Text** and **Set Status** text arguments,
-and offers **Set field to BLL Expression** and AVD Reflection. An Advanced
+supports BLL coding in the **Set Text** and **Set List from text** arguments,
+and offers **Set Expression with Better Logic Library** and AVD Reflection. An Advanced
 Virtual Device (AVD) is provided by Device Capabilities; it is not a
 separate BLL app.
+
+See the [Device Capabilities BLL guide](https://github.com/Qluster-IT/nl.qluster-it.DeviceCapabilities/wiki/BLL-Coding)
+for supported fields, expression formats and a first test.
 
 ## Choose the right input
 
 | Where you enter code | Syntax |
 | --- | --- |
-| Supported Set Text / Set Status text argument | Text containing `{[ ... ]}`. |
-| Set field to BLL Expression | A bare expression, without `{[ ]}`. |
+| Set Text / Set List from text argument | Text containing `{[ ... ]}`. |
+| Set Expression with Better Logic Library | A bare expression, without `{[ ]}`. |
 | Reflection's BLL expression | A bare expression using the reflected context. |
 | Calculation BLL expression for several reflected devices | A bare expression using `$values`. |
 
@@ -28,10 +31,10 @@ the post.
 
 ## Show a date on an AVD
 
-1. Install BLL and Device Capabilities and create an AVD.
-2. In a Flow, add the AVD's supported **Set Status** action.
-3. Enter `Today: {[ date("dddd") ]}` in its status text and run the Flow.
-4. The device tile can display the resulting weekday. Its language depends on
+1. Install BLL and Device Capabilities, create an AVD and save a Text field.
+2. In a Flow, add the AVD's **Set Text** action and select that field.
+3. Enter `Today: {[ date("dddd") ]}` in Text and run the Flow.
+4. The field should display the resulting weekday. Its language depends on
    the locale used for formatting.
 
 Another supported text field can display `Last update: {[ date("HH:mm") ]}`.
