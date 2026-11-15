@@ -153,10 +153,10 @@ shows using a custom function to return multiple parts. In **Functions**,
 create `split3words` and save:
 
 ```javascript
-function (s) {
+(function (s) {
   const words = s.split(" ");
   return { words: words, splits: [words[0] + " " + words[1], words[2]] };
-}
+})
 ```
 
 In **Execute BLL-expression (as Tag)** enter:
@@ -175,10 +175,10 @@ The forum also shows a [custom function for appending to an array](https://commu
 For example, save this function as `appendItem`:
 
 ```javascript
-function (items, value) {
+(function (items, value) {
   items.push(value);
   return JSON.stringify(items);
-}
+})
 ```
 
 Use `appendItem(["apple", "pear"], "plum")` in an expression-only card.

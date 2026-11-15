@@ -37,14 +37,26 @@ In [this temperature-freshness discussion](https://community.homey.app/t/app-pro
 the goal is to omit readings that are too old from averages and other
 calculations.
 
-1. Use **Get variable properties** for the BLL variable holding the reading.
-2. Select its numeric **Last Changed (UTC tick)** tag.
-3. Subtract that tag from `now`.
-4. Compare the age with your maximum, or convert it to minutes for a report.
+1. Start with the event or scheduled trigger that needs a freshness check.
+2. Add **Get variable properties** for the BLL variable holding the reading.
+3. Add **Execute BLL-expression (as Tag)** after it. In its expression,
+   insert the **Last Changed (UTC tick)** token from step 2 and subtract it
+   from `now`.
+4. Divide the millisecond difference by `60000` for minutes, then connect the
+   numeric result to a threshold condition or report card.
+
+The current source returns milliseconds since the Unix epoch for the numeric
+tag labeled **Last Changed (UTC tick)**; the label does not mean .NET ticks.
+It is the time the BLL variable was last set, not proof that the physical
+sensor produced a new reading. If repeated identical sensor reports must
+refresh freshness, explicitly store `now` when each report arrives.
 
 The original Flow demonstrates:
 
-![BLL variable properties followed by a rounded age-in-minutes calculation](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/4/d/4d9a7a48834aaa2b0ce0aed49ca257784bfcd0a4.png)
+![Community Flow reading a variable timestamp and calculating its age in minutes](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/4/d/4d9a7a48834aaa2b0ce0aed49ca257784bfcd0a4.png)
+
+*Historical Flow screenshot from the community discussion; the timestamp
+token is milliseconds, so use the current source behavior described above.*
 
 For a fixed sample timestamp, this bare expression calculates rounded minutes:
 

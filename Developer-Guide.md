@@ -27,8 +27,10 @@ Initialize from your Homey app:
 ```javascript
 const { BL } = require('betterlogiclibrary');
 
-async onInit() {
-  await BL.init({ homey: this.homey });
+class ExampleApp extends Homey.App {
+  async onInit() {
+    await BL.init({ homey: this.homey });
+  }
 }
 ```
 

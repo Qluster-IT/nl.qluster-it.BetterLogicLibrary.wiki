@@ -1,33 +1,17 @@
 # Devices
 
-[Home](Home) · [Variables](Variables) · [Flow cards](Flow-Cards)
+[Home](Home) · [Flows](Flows) · [Variables](Variables)
 
-BLL provides three device types for using variables from Homey's device
-interface. Create the variable first in app settings, then add a device in
-Homey and choose the matching BLL device type and variable.
+Better Logic Library has three active device types. Each one controls an existing BLL variable; it does not create an independent value. Add the variable first, then pair the matching device.
 
-## BitFlip
+| Device | Variable type | Use |
+| --- | --- | --- |
+| [BitFlip](Devices-BitFlip) · [Flowcards](Devices-BitFlip-Flowcards) | Yes/no | Switch-like device tile linked to a boolean variable. |
+| [NumSlide](Devices-NumSlide) · [Flowcards](Devices-NumSlide-Flowcards) | Number | Slider linked to a number variable, with configurable range and step. |
+| [Trigger](Devices-Trigger) · [Flowcards](Devices-Trigger-Flowcards) | Trigger | Button tile linked to a trigger variable. |
 
-Select a boolean variable. The device provides an on/off control for the
-variable, useful for a virtual switch whose state can also be used in Flows.
-For example, make a `GuestMode` yes/no variable and use a Flow condition to
-check it before running a routine.
+Homey adds standard Flow cards from each device capability. BLL does not declare custom per-device cards in its manifest; the device pages explain the available capability families and their practical limits.
 
-## NumSlide
+## Before you add a device
 
-Select a number variable and configure the minimum, maximum and step during
-pairing. The device exposes a slider. For example, choose a range appropriate
-to a desired setpoint and use the number variable in a Flow.
-
-The range configures the device control; do not assume it validates every
-other way of changing the variable.
-
-## Trigger
-
-Select a trigger variable to create a button device. Pressing it executes the
-trigger. Use a Flow with **A variable is set** for that trigger variable to
-react to button presses, or execute the trigger from another Flow.
-
-Deleting the selected variable can leave a device unable to work. A device
-reference alone should not be relied on to keep an automatically created
-variable alive; see [Variables](Variables).
+Create a matching variable in [Variables settings](Variables). A variable removed or changed to another type can break its paired device. See each device page for setup and behavior.

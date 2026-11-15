@@ -19,7 +19,7 @@ for further arithmetic.
 The [community guide](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/5)
 describes these forms:
 
-```javascript
+```text
 number(value, decimals?, locale?)
 number(value, style?, decimals?, locale?)
 number(value, style?, styleOption1?, decimals?, locale?)

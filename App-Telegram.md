@@ -56,9 +56,9 @@ including underscore, tilde, hash, exclamation mark and backslash.
 In BLL **Functions**, create `telegramPlain` and save:
 
 ```javascript
-function (text) {
+(function (text) {
   return String(text).replace(/[_*\[\]()~`>#+\-=|{}.!\\]/g, "\\$&");
-}
+})
 ```
 
 In a supported message field, test:
@@ -87,9 +87,9 @@ dynamic text containing `&`, `<` or `>`. An adaptation for a function
 named `telegramHtml` is:
 
 ```javascript
-function (text) {
+(function (text) {
   return String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-}
+})
 ```
 
 For example:

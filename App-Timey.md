@@ -29,6 +29,9 @@ schedule.
 
 ![Timey trigger using a variable instead of a fixed time](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/4/7/475ced6a835b57520e2a99bba3824ebf78705f4b.png)
 
+*Community screenshot: a variable tag supplies Timey's trigger time instead
+of a fixed value.*
+
 The original screenshot illustrates the general variable mechanism; choosing
 a BLL variable is an adaptation. Check a controlled test time before relying
 on the schedule. Changing the variable is different from executing the
@@ -42,6 +45,9 @@ an AVD combines hour and minute picker values with the BLL calculation
 The post reports that selecting `22` and `10` triggered the Flow at 22:10:
 
 ![Timey using an AVD text-field tag as its trigger time](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/0/5/053b7fd6fa4d059cef2d8564352d43fae2a68d69_2_517x210.jpeg)
+
+*Community screenshot: the AVD text-field tag contains the picker-generated
+time.*
 
 See the [AVD configuration](App-Device-Capabilities#combine-hour-and-minute-pickers-for-timey)
 for reflection settings and screenshots. Keep hours first and minutes second,

@@ -53,6 +53,9 @@ passes the result to FTP Client's Base64-saving action:
 
 ![Simple Sys LOG exporting Excel Base64 for FTP Client to save](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/8/9/89e19065f4d56af41d89bc6abf5feec3ba2008ea.png)
 
+*Historical Flow screenshot: the complete log's Excel Base64 output is
+passed to FTP Client.*
+
 Add a daily schedule and a unique filename for a rotating archive.
 See the [FTP walkthrough](App-FTP-Client#archive-a-log-as-an-excel-file).
 Base64 is a transport encoding, not encryption.

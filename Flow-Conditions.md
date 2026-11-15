@@ -1,31 +1,25 @@
 # Flow conditions
 
-[Home](Home) · [Flow cards](Flow-Cards) · [Triggers](Flow-Triggers) · [Actions](Flow-Actions)
+[Home](Home) · [Flows](Flows) · [Triggers](Flow-Triggers) · [Actions](Flow-Actions)
 
 Use a condition in the **And** part of a Flow to decide whether it continues.
-Homey offers the positive and negative variants shown on the card.
 
-| Type | Conditions |
+| Card | Purpose |
 | --- | --- |
-| Text | Contains, starts with, or is exactly the supplied text. |
-| Number | Is exactly, greater than, or less than the supplied number. |
-| Yes/no | Variable is true or false. |
-| Expressions | Math.js expression or BLL expression is true or false. |
+| [Text contains / Text does not contain](Flow-condition-Text-Contains) | Checks whether a text variable contains the supplied text; Homey also offers the inverted variant. |
+| [Text starts with / Text does not start with](Flow-condition-Text-Starts-With) | Checks the start of a text variable against the supplied text; Homey also offers the inverted variant. |
+| [Text is exact / Text is not exactly](Flow-condition-Text-Is-Exact) | Checks whether a text variable equals the supplied text; Homey also offers the inverted variant. |
+| [Number is exactly / Number is not exactly](Flow-condition-Number-Is-Exactly) | Checks whether a number variable equals the supplied number; Homey also offers the inverted variant. |
+| [Greater than / Not greater than](Flow-condition-Number-Greater-Than) | Checks whether a number variable is strictly greater than the supplied number. |
+| [Less than / Not less than](Flow-condition-Number-Less-Than) | Checks whether a number variable is strictly less than the supplied number. |
+| [Variable is true / Variable is false](Flow-condition-Yes-No-Variable-Is-True) | Checks the selected yes/no variable; Homey offers its opposite as the inverted variant. |
+| [Math.js expression is true / is false](Flow-condition-MathJS-Expression) | Evaluates a Math.js expression as a yes/no Flow condition. |
+| [BLL expression is true / is false](Flow-condition-BLL-Expression-Condition) | Evaluates a BLL expression as a yes/no Flow condition. |
 
-Text comparisons are case-insensitive. For example, a text variable
-`HouseStatus` containing `Away` matches **Text is exact** with `away`. With a
-number variable `DoorCount`, **Greater than 10** does not match exactly 10.
+## Compare variables
+
+Text contains, prefix, and exact comparisons ignore letter case in the current implementation. Number exact is strict equality; greater-than and less-than are strict boundaries. Use a Math.js expression for inclusive comparisons or more complex numeric tests.
 
 ## Expression conditions
 
-Use a **Math.js expression** condition to compare a BLL number variable:
-
-```text
-$DoorCount$ > 10
-```
-
-In a **BLL expression** condition, enter JavaScript without `{[ ]}`, for
-example `math.round(3.14159, 2) === 3.14`. The two card types use different
-expression syntaxes. See [BLL coding](BLL-Coding#mathjs-flow-cards) and the
-[examples](BLL-Examples). Test expressions and make sure conditions return
-true or false.
+Use Math.js syntax and `$VariableName$` references in the Math.js card. Use BLL expressions without `{[ ]}`. A condition must produce boolean `true`; an evaluation error stops the Flow. Test expressions in BLL settings first.

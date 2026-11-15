@@ -1,6 +1,6 @@
 # Getting started
 
-[Home](Home) · [Variables](Variables) · [Flow cards](Flow-Cards)
+[Home](Home) · [Variables](Variables) · [Flows](Flows)
 
 ## Create your first variable
 
@@ -10,6 +10,15 @@
 4. Create a Flow with an event such as a door opening. Add BLL's
    **Increment number variable** action, select `DoorCount`, and enter `1`.
 5. Save and run the Flow. Check the value in app settings.
+
+The order is **door event → increment DoorCount by 1**. The action changes
+the variable before the next card runs.
+
+```mermaid
+flowchart TD
+  A[Door opens] --> B[Increment DoorCount by 1]
+  B --> C[Check DoorCount in Variables settings]
+```
 
 To react to the count, create another Flow using **A variable changed** and
 select `DoorCount`. Add a **Greater than** condition if you only want to act
@@ -37,3 +46,10 @@ automatically in every Homey text field.
 For a calculation without surrounding text, use **Execute BLL-expression
 (as Tag)** with `2 + 3` and use the number tag. Do not include `{[ ]}` in an
 expression-only card. See [BLL coding](BLL-Coding) for the differences.
+
+## Next steps
+
+- [Browse all current Flow cards](Flows).
+- [Use a BitFlip, NumSlide, or Trigger device](Devices).
+- [Try a text, date, or list example](BLL-Examples).
+- [Check a problem by symptom](Troubleshooting).

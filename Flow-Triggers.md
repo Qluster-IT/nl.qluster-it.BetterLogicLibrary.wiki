@@ -1,42 +1,29 @@
 # Flow triggers
 
-[Home](Home) · [Flow cards](Flow-Cards) · [Conditions](Flow-Conditions) · [Actions](Flow-Actions)
+[Home](Home) · [Flows](Flows) · [Conditions](Flow-Conditions) · [Actions](Flow-Actions)
 
 Use a trigger in the **When** part of a Flow.
 
+| Card | Purpose |
+| --- | --- |
+| [A variable changed](Flow-trigger-Variable-Changed) | Starts when the selected BLL variable changes to a different value. |
+| [A variable is set](Flow-trigger-Variable-Is-Set) | Starts whenever the selected BLL variable is written, even if its value stays the same. |
+| [A number variable changed](Flow-trigger-Number-Variable-Changed) | Starts when a selected number changes by at least the threshold in the chosen direction. |
+| [One of these variables changed](Flow-trigger-One-of-These-Variables-Changed) | Starts when any named variable in a comma-separated list changes. |
+| [Any variable changed (DEBUG)](Flow-trigger-Any-Variable-Changed-Debug) | A diagnostic trigger entry exposed by the current manifest for variable changes. |
+| [Any variable changed](Flow-trigger-Any-Variable-Changed) | Starts on a BLL value change and provides the changed variable name, type, and typed value as trigger tokens. |
+| [When a number variable has been a certain value for a period](Flow-trigger-Number-Variable-Sustained) | Starts after a number comparison remains true for the configured duration. |
+| [When a text variable has been a certain value for a period](Flow-trigger-Text-Variable-Sustained) | Starts after a text comparison remains true for the configured duration. |
+| [When a yes/no variable has been a certain value for a period](Flow-trigger-Yes-No-Variable-Sustained) | Starts after a yes/no comparison remains true for the duration. |
+
 ## Variable changes and sets
 
-| Card | When it runs |
-| --- | --- |
-| A variable changed | The selected variable's value changes. |
-| A variable is set | The selected variable is set, even when its value is unchanged. |
-| A number variable changed | The selected number changes, increases or decreases by at least the specified amount. |
-| One of these variables changed | One of the listed variables changes. Enter names separated by commas; tags do not work in this field. |
-
-For example, with `Temperature` currently 20, a minimum increase of `2`
-triggers when it is set to 22, but not when it is set to 21. A change from
-20 to 18 is a decrease, not an increase. **A variable is set** is useful
-when a repeated command matters even if the value stays the same.
-
-**Any variable changed** provides name, type and typed value tokens; there is
-also a debug card. In the 4.2.3 development source both listeners return false,
-so Flows using them may not continue. Test your installed version; use a
-selected-variable or comma-separated trigger as an alternative.
+A write and a change are different: **A variable is set** responds to every write, while **A variable changed** responds only when the stored value differs. Number changes can use a minimum threshold. **One of these variables changed** uses comma-separated exact variable names.
 
 ## Sustained values
 
-The number, text and yes/no sustained-value cards wait until a condition has
-held for the configured duration:
+The number, text, and yes/no sustained cards wait until their comparison remains true for the configured duration. Choose seconds, minutes, hours, or days and **once** or **repeatedly**. If the condition stops being true, the waiting period is reset. A write can restart the timer even if it repeats the same value.
 
-- Number: equal, not equal, greater/less than, or greater/less than or equal.
-- Text: equal, not equal, or contains.
-- Yes/no: equal or not equal.
+## Troubleshooting
 
-Choose seconds, minutes, hours or days and **once** or **repeatedly**. For
-example, select `Temperature`, **greater than** `25`, five minutes, and
-**once** to notify after the condition has held for five minutes. Choose
-**repeatedly** to trigger again at the interval while it remains true. If the
-condition stops being true, the waiting period is reset.
-
-The app describes these cards as continuing after a Homey or app restart.
-Test important alerts with your actual device and Homey version.
+If a trigger does not run, check that the variable exists, the selected type matches, and the Flow is enabled. For number thresholds, compare old/new values and check direction and minimum amount. Sustained cards need a continuous match. The DEBUG trigger is not intended for ordinary automation; test global triggers on your installed version.

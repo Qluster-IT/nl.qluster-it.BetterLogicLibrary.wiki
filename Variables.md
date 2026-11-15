@@ -19,7 +19,10 @@ the variable was automatically created. Number variables can have Insights.
 The [community settings guide](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/2)
 illustrates adding a variable. This screenshot is from an earlier version:
 
-![Adding a variable in BLL settings](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/3/e/3e26d589acbddfbbfeed9c8e1c600dd3925b173e.png)
+![Earlier BLL variable form showing how to enter a name and choose its type](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/3/e/3e26d589acbddfbbfeed9c8e1c600dd3925b173e.png)
+
+*Historical screenshot from the community guide: use the current Variables
+settings controls to add a name and choose its data type.*
 
 ## Manual and automatic variables
 

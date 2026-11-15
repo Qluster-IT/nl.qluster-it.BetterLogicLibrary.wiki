@@ -31,7 +31,12 @@ documented above when adapting the example.
 
 ![Save Image Token Flow card with a BLL timestamp and a Micro Web Server destination](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/c/b/cbdf7a46238eb6597776874ea66ce83adf3b2e2f.png)
 
+*Historical Flow screenshot: a BLL date expression is used in the destination
+filename.*
+
 ![Example image file saved with the custom timestamp](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/8/8/889b0386b12e500698969d8146bc9afec2dae9d0.png)
+
+*Community result: the saved image uses the timestamped filename.*
 
 ## Two filename styles from the FTP topic
 
@@ -40,7 +45,13 @@ shows both a custom date pattern and a shared named format:
 
 ![FTP image-saving card with a custom BLL date pattern](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/2/d/2d7337e8e00e43abf5680ccfddb6793ae6b4653e.png)
 
+*Historical Flow screenshot: an explicit date pattern is embedded in the
+image filename.*
+
 ![FTP image-saving card using the shared shortdatetime format](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/5/5/55c681dd5549d5f3e28c71e1ebcf580d0e94e35c.png)
+
+*Historical Flow screenshot: the filename uses BLL's shared
+`shortdatetime` format.*
 
 The second screenshot uses `{[ date("shortdatetime") ]}.jpg`. Shared formats
 are configurable in BLL, so the resulting filename depends on your settings.
@@ -56,6 +67,9 @@ demonstrates Simple (Sys) LOG exporting its complete log as Excel Base64,
 then FTP Client saving that content as a file:
 
 ![Simple Sys LOG Excel Base64 export connected to FTP Client's file-saving action](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/8/9/89e19065f4d56af41d89bc6abf5feec3ba2008ea.png)
+
+*Historical Flow screenshot: an Excel Base64 export is connected to FTP
+Client's Base64-saving action.*
 
 The screenshot saves `log.xlsx`. For the complete scheduled workflow,
 format choices, and retaining daily copies, follow

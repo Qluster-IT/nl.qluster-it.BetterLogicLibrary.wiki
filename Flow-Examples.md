@@ -14,6 +14,9 @@ result tags:
 
 ![JSON Handler extracting CO2, IAQ and GASres into three BLL number variables](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/4/a/4a22abebe5259c67fb1d90f9ec1f9a20c9e8ec0b.png)
 
+*Community Flow screenshot: selected JSON properties are saved into separate
+BLL number variables.*
+
 1. Trigger the Flow when your MQTT app receives the relevant message.
 2. Pass the received JSON text to JSON Handler's reading action.
 3. Configure numeric paths such as `$.CO2`, `$.IAQ` and `$.GASres`.
@@ -42,6 +45,9 @@ combines JSON Handler's loop, Chronograph's running-state condition,
 a BLL text accumulator and Simple (Sys) LOG:
 
 [![Looping over timer names and collecting running states in a BLL text variable](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/2/5/252bce8f3b448f5c34cffed48056f40fd50e0e31_2_690x239.png)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/2/5/252bce8f3b448f5c34cffed48056f40fd50e0e31.png)
+
+*Community Flow screenshot: timer names are iterated, tested, and appended
+to one BLL text report.*
 
 The steps are:
 

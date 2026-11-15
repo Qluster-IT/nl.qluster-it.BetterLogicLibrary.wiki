@@ -134,9 +134,18 @@ screenshots match your installed version.
 
 ![BLL date and time format examples, part one](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/1/8/1823cdc0d4539b6ce854a796e1681d433a1d0afe_2_286x499.png)
 
+*Historical format-reference screenshot, part one; use the current table above
+for supported tokens and examples.*
+
 ![BLL date and time format examples, part two](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/b/f/bfe95cd79f3f77af981a23673f9fba40d293c615.png)
 
+*Historical format-reference screenshot, part two; labels and defaults may
+differ from the current app.*
+
 ![BLL date and time format examples, part three](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/8/3/83214128c1cb757c725bcd99fb2bd4ea3f145a91.png)
+
+*Historical format-reference screenshot, part three; verify any code against
+the current reference above.*
 
 ## Examples with a fixed date
 

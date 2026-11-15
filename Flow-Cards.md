@@ -1,20 +1,17 @@
 # Flow cards
 
-[Home](Home) · [Variables](Variables) · [BLL coding](BLL-Coding)
+[Home](Home) · [Complete Flows index](Flows) · [Triggers](Flow-Triggers) · [Conditions](Flow-Conditions) · [Actions](Flow-Actions)
 
-Card names are in English; availability and arguments depend on the
-installed version. For expression syntax and examples, see
-[BLL coding](BLL-Coding) and [examples](BLL-Examples).
+This page keeps the existing Flow-cards URL and headings. For the complete inventory, including every current app card and device capability group, see [Flows](Flows).
 
 ## When: triggers
 
-See [Flow triggers](Flow-Triggers) for changes, sets and sustained values.
+[Open the trigger index](Flow-Triggers).
 
 ## And: conditions
 
-See [Flow conditions](Flow-Conditions) for comparisons and expressions.
+[Open the condition index](Flow-Conditions).
 
 ## Then: actions
 
-See [Flow actions](Flow-Actions) for variable updates, expressions,
-formatting and exports.
+[Open the action index](Flow-Actions).

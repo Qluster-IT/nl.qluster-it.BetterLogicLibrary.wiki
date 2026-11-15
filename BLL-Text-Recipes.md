@@ -27,6 +27,9 @@ actually need to calculate or transform something.
 
 ![BLL Execute Text as Tag card from the community explanation](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/2/e/2ec25c90c6eaba295d2475f5c194f7c7fe6024d1.png)
 
+*Community screenshot: ordinary text and inserted Flow tokens are combined
+in the text result.*
+
 ## Pick a random greeting
 
 [This Dutch forum solution](https://community.homey.app/t/script-dat-willekeurig-een-tekst-selecteert-en-dit-schrijft-naar-variabele/82474/2)
@@ -42,6 +45,9 @@ notification action. Alternatively, the variable-setting expression card
 can save the selection for later use.
 
 ![Community Flow choosing a random bedtime message with BLL](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/e/f/ef964facf3b73c1752c323e607185b3ec69ed47d_2_336x499.png)
+
+*Community Flow screenshot: a Lodash sample expression selects a greeting
+before the notification action.*
 
 Each evaluation makes a new selection; repeats are possible. Evaluate once
 and reuse the result tag if several actions should use the same message.
@@ -105,10 +111,10 @@ splits a message at `|` and returns named arrays. Save this as a custom
 function named `splitPipe`:
 
 ```javascript
-function (s) {
+(function (s) {
   const parts = s.split("|");
   return { words: parts, splits: [parts[0], parts[1]] };
-}
+})
 ```
 
 Then evaluate:

@@ -33,6 +33,14 @@ await app.put({ path: '/' + name + '/increment/1' });
 Handle errors and unexpected results in real scripts. Encode every name and
 value placed in a path using `encodeURIComponent`.
 
+Older community examples may call `apiGet` or `apiPut` on the app object.
+Those are not the current HomeyScript methods; a
+[2024 migration question](https://community.homey.app/t/homeyscript-new-api-and-better-logic-library/109804)
+documents the resulting `apiPut is not a function` error. Use the options-object
+methods shown above and check the current
+[HomeyScript migration guide](https://athombv.github.io/com.athom.homeyscript/tutorial-migrate.html)
+when adapting an older script.
+
 ### Set a value, toggle, or trigger
 
 These are separate examples for already-created variables:

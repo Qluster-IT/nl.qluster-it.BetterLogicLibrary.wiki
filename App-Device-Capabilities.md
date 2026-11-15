@@ -57,6 +57,9 @@ the percent unit, but the screenshot leaves that field unfilled.
 
 [![Shelly position reflection with the expression $value * 100](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/5/1/512d5de9f47eba80e4365d5d246fcefe1eec9c34_2_231x500.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/5/1/512d5de9f47eba80e4365d5d246fcefe1eec9c34.jpeg)
 
+*Community screenshot: a reflected Shelly position is multiplied by 100 for
+display as a percentage.*
+
 The post also explains adding push buttons and Flows to control the shutter.
 Displaying the position and controlling the shutter are separate steps.
 
@@ -79,7 +82,13 @@ necessarily mean that a physical lock is secured.
 
 [![Community example of a custom lock status on Homey tiles](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/4/2/42352632efbf0e5c813fdbda5440d2d94c96590e_2_305x250.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/4/2/42352632efbf0e5c813fdbda5440d2d94c96590e.jpeg)
 
+*Community screenshot: custom reflected status text is shown on Homey device
+tiles.*
+
 [![Reflection configuration for the lock status example](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/b/2/b2b6f4fdbb28930544db0228875c87685c6ec906_2_306x500.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/b/2/b2b6f4fdbb28930544db0228875c87685c6ec906.jpeg)
+
+*Community screenshot: reflection and expression settings for the lock-status
+example.*
 
 The post reports increased resource use with many such reflected statuses
 and shows a Flow-based alternative. Treat this as a reported experience, not a
@@ -99,6 +108,9 @@ This displays total minutes and the remaining seconds component. For an
 hours/minutes/seconds display, use `time("H:mm:ss")`.
 
 [![AVD text field reflecting Chronograph remaining duration with time('M:ss')](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/f/5/f5bfacf1e79470ff450a9c94bda2182d16d6f6c1_2_230x500.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/f/5/f5bfacf1e79470ff450a9c94bda2182d16d6f6c1.jpeg)
+
+*Community screenshot: the reflected remaining duration is formatted as
+minutes and seconds.*
 
 Here Device Capabilities supplies the reflected duration to BLL, so the
 expression can omit the duration argument. In an ordinary BLL expression
@@ -121,9 +133,18 @@ demonstrates two AVD fields reflecting the same Chronograph stopwatch:
 
 ![Stopwatch example: numeric elapsed-time field configuration](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/e/b/eb70f18248fd1aac9706166a7c27b51eda06569b.png)
 
+*Community screenshot: Device Capabilities reflects the stopwatch duration
+as seconds in a number field.*
+
 ![Stopwatch example: text field using BLL to format the same stopwatch](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/7/0/705c9a6b3940196acb8e2237a26ab1a83e1fdbce.png)
 
+*Community screenshot: the companion text field uses BLL to format the same
+duration.*
+
 ![Stopwatch example: stopwatch shown as seconds and formatted text](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/3/1/310eee0439acfe3ed728422c72ca9b904277ba7a.png)
+
+*Community screenshot: the device displays both the numeric and formatted
+stopwatch values.*
 
 The post demonstrates updates after pausing or resuming without an extra
 Flow. Numeric duration display is a Device Capabilities feature; BLL adds
@@ -155,10 +176,15 @@ when you want to transform or format it:
 
 ![Selecting a Better Logic Library variable for AVD reflection](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/e/1/e15a639aa5364d077669b4852180d6851a22f534.png)
 
+*Community screenshot: choose Better Logic Library as the reflection source,
+then select a variable and property.*
+
 For a running-state indicator, select Chronograph and its **Running**
 property. The announcement shows a reflected button:
 
 ![AVD button reflecting the running state of a Chronograph](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/9/3/931a649fd3505ddc07fd4e4978541ba0f9179348.png)
+
+*Community screenshot: an AVD button reflects Chronograph's running state.*
 
 This state reflection does not itself require a formatting expression.
 Use BLL when transforming the value or formatting a duration; do not assume
@@ -195,10 +221,16 @@ Flow cards, and creates a tag.
 
 [![AVD test-power slider reflecting a BLL number variable](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/8/1/8167725da1961f362d8019a3bd5b08ed93b6eb01_2_190x375.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/8/1/8167725da1961f362d8019a3bd5b08ed93b6eb01.jpeg)
 
+*Community screenshot: an AVD slider is used to change a test-only BLL number
+variable.*
+
 The illustrated Flow sends a notification containing the changed slider
 value to check the test output:
 
 [![Flow sending the changed test-power value in a message](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/1/0/10db0047c664f128897679c3e4984053d482c3cb_2_257x250.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/1/0/10db0047c664f128897679c3e4984053d482c3cb.jpeg)
+
+*Community Flow screenshot: a change trigger sends the slider value in a
+message.*
 
 To also write slider changes back into BLL, add the variable-setting Flow
 described above. Keep these simulated values separate from real power
@@ -220,11 +252,19 @@ in a Timey trigger, and the post reports the Flow triggering at 22:10.
 
 [![AVD text field combining two picker values using a BLL calculation](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/a/b/ab8a228187653100af226fcbfaab47b208b8cfdc_2_282x500.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/a/b/ab8a228187653100af226fcbfaab47b208b8cfdc.jpeg)
 
+*Community screenshot: hour and minute picker values are joined into a time
+string.*
+
 [![Using the AVD text tag as the timestamp in a Timey Flow](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/0/5/053b7fd6fa4d059cef2d8564352d43fae2a68d69_2_517x210.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/0/5/053b7fd6fa4d059cef2d8564352d43fae2a68d69.jpeg)
+
+*Community screenshot: the resulting text tag is selected as Timey's trigger
+time.*
 
 The same text can be selected as the tile's status indicator:
 
 [![AVD tile displaying the selected time](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/d/d/dd58ea7988c80796da67fb303ac473cd5b024e21_2_275x249.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/d/d/dd58ea7988c80796da67fb303ac473cd5b024e21.jpeg)
+
+*Community screenshot: the same reflected text is visible on the AVD tile.*
 
 Ensure minute picker values have two digits, including `00` through `09`.
 Joining `7` and `5` would produce `7:5`, not the required `7:05`. See

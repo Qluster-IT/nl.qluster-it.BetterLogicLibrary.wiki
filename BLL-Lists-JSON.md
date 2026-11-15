@@ -26,6 +26,9 @@ same. This screenshot shows the community's setup:
 
 ![BLL custom function and expression cards used to append to an array](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/9/d/9dba68423a57ac2a8531a074d49adb1d5a46e964_2_363x500.png)
 
+*Community example: a custom function appends a value and returns JSON text
+for storage in a BLL text variable.*
+
 If a controlled variable contains `[1,0,2]`, inserting its tag **unquoted**
 in an expression makes that content a JavaScript array literal. The forum
 uses this technique. Alternatively, `JSON.parse("[1,0,2]")` explicitly
@@ -59,13 +62,13 @@ The rainfall thread asks for a FIFO list with ten places. The following
 to grow indefinitely. Save it as `rollingReadings`:
 
 ```javascript
-function (items, value, limit) {
+(function (items, value, limit) {
   if (!Array.isArray(items) || !items.every(Number.isFinite) ||
       !Number.isFinite(value) || !Number.isInteger(limit) || limit < 1) {
     throw new Error("Expected numeric readings and a positive integer limit");
   }
   return JSON.stringify(items.concat(value).slice(-limit));
-}
+})
 ```
 
 Example:

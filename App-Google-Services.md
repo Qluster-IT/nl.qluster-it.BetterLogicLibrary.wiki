@@ -34,7 +34,11 @@ Hallo daar, vandaag is het {[ date("dddd d MMMM yyyy") ]}
 
 ![Google Services Start Saying card with a BLL date and Afrikaans voice](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/2/b/2bb2187b9603ef565beb52136f6b2339447d0415.png)
 
+*Community screenshot: a BLL-formatted date is used with an Afrikaans voice.*
+
 ![Google Services Start Saying card with a BLL date and Dutch voice](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/1/7/17e4682a52846d7f303cac3bdb41de1be093f01a.png)
+
+*Community screenshot: the same pattern is used with a Dutch voice.*
 
 The post explains that the date's locale follows the selected voice
 language in these cards. The surrounding sentence remains the text you
@@ -50,6 +54,9 @@ Hallo daar, vandaag is het {[ date("LONGDATETIME") ]}
 ```
 
 ![Google Services speaking a BLL LONGDATETIME value](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/1/5/152997838a13d319cd7c831ddc53dcba4e1ee5d3.png)
+
+*Community screenshot: the full datetime pattern supplies the spoken date
+and time.*
 
 The post reports a Dutch announcement containing the date, clock time and
 Central European time-zone name. The exact output depends on the shared

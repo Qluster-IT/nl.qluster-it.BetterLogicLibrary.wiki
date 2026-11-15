@@ -9,13 +9,15 @@ or text transformation.
 ## Create and use a function
 
 1. Open BLL app settings, select **Functions**, enter `double` and add it.
-2. Edit the new entry and save this function:
+2. Edit the new entry.
 
-   ```javascript
-   function (value) {
-     return value * 2;
-   }
-   ```
+Save this function under the `double` entry:
+
+```javascript
+(function (value) {
+  return value * 2;
+})
+```
 
 3. Use `double(4)` in **Execute BLL-expression (as Tag)**. Its number tag is
    `8`. Or use `Double: {[ double(4) ]}` in supported text.
@@ -33,9 +35,9 @@ Create each function under the name shown, then save its function definition.
 Name: `toFahrenheit`
 
 ```javascript
-function (celsius) {
+(function (celsius) {
   return celsius * 9 / 5 + 32;
-}
+})
 ```
 
 `toFahrenheit(20)` returns `68`. For a formatted message use
@@ -46,9 +48,9 @@ function (celsius) {
 Name: `joinNames`
 
 ```javascript
-function (names) {
+(function (names) {
   return names.filter(name => name.trim() !== "").join(", ");
-}
+})
 ```
 
 `joinNames(["Kitchen", "", "Garden"])` returns `Kitchen, Garden`.
@@ -59,10 +61,10 @@ This example expects an array of strings.
 Name: `split3words`
 
 ```javascript
-function (s) {
+(function (s) {
   const words = s.split(" ");
   return { words: words, splits: [words[0] + " " + words[1], words[2]] };
-}
+})
 ```
 
 `JSON.stringify(split3words("hello there friend"))` returns JSON containing
@@ -75,10 +77,10 @@ from the [community example](https://community.homey.app/t/splitsen-tekstvelden/
 Name: `appendItem`
 
 ```javascript
-function (items, value) {
+(function (items, value) {
   items.push(value);
   return JSON.stringify(items);
-}
+})
 ```
 
 `appendItem(["apple", "pear"], "plum")` returns JSON text
@@ -99,4 +101,8 @@ the layout may differ in newer versions:
 
 ![BLL functions settings, showing a list of custom functions](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/d/6/d67b8b4b30447d457bb8f20b36746de0ac0bfdff_2_277x500.png)
 
+*Historical settings screenshot: saved custom functions are listed in BLL.*
+
 ![BLL custom function editor](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/1/d/1d3f91001145391914146164046bad969cecfc6d_2_250x500.jpeg)
+
+*Historical settings screenshot: the editor shows a function's source.*
