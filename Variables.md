@@ -17,12 +17,31 @@ variables. The list includes the name, value, type, last-set time and whether
 the variable was automatically created. Number variables can have Insights.
 
 The [community settings guide](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/2)
-illustrates adding a variable. This screenshot is from an earlier version:
+also covers creating variables. Use the current Variables settings controls
+in your installed version; the live example below shows the current English
+list.
 
-![Earlier BLL variable form showing how to enter a name and choose its type](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/3/e/3e26d589acbddfbbfeed9c8e1c600dd3925b173e.png)
+## Live example
 
-*Historical screenshot from the community guide: use the current Variables
-settings controls to add a name and choose its data type.*
+The current English BLL settings list below shows the four variables used in
+the [live Flow example](Flow-Examples#live-bll-variables-devices-and-flow).
+The number, Boolean and trigger variables are connected to their matching
+BLL devices; the string is updated through settings and Flow cards. See
+[Devices](Devices).
+
+![Current Better Logic Library Variables settings panel showing Wiki Example Status, Wiki Example Count, Wiki Example Enabled, and Wiki Example Event with their current values](images/BLL-Wiki-Variables.png)
+
+*Live example after one Trigger press: `Wiki Example Count` is `4`;
+`Wiki Example Status` is `The trigger button was pressed`; and
+`Wiki Example Enabled` remains `true`. The trigger's last-set time is
+refreshed by the event.*
+
+To reproduce it, create `Wiki Example Status` as a String with
+`Watering complete`, `Wiki Example Count` as a Number with `3`,
+`Wiki Example Enabled` as a Boolean with `true`, and `Wiki Example Event`
+as a Trigger. The example Flow increments the count and changes the status
+when the Trigger device is pressed. For the device pairing and exact Flow
+cards, see the [complete walkthrough](Flow-Examples#live-bll-variables-devices-and-flow).
 
 ## Manual and automatic variables
 

@@ -21,44 +21,20 @@ The expressions are evaluated when the card runs. Two uploads producing the
 same path can overwrite a file, depending on server behavior. Avoid secrets
 in filenames. See the [FTP Client BLL examples](https://community.homey.app/t/app-pro-ftp-client-control-ftp-servers-through-a-directory-based-ui-in-the-homey-app-or-web-app/70876/106).
 
-## Community example
-
-The original [BLL users topic](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/1)
-shows a Save Image Token Flow and the resulting file. The card displays
-`Micro Web Server - _Test` as the selected destination. These screenshots
-illustrate an earlier version of the apps; use the current format codes
-documented above when adapting the example.
-
-![Save Image Token Flow card with a BLL timestamp and a Micro Web Server destination](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/c/b/cbdf7a46238eb6597776874ea66ce83adf3b2e2f.png)
-
-*Historical Flow screenshot: a BLL date expression is used in the destination
-filename.*
-
-![Example image file saved with the custom timestamp](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/8/8/889b0386b12e500698969d8146bc9afec2dae9d0.png)
-
-*Community result: the saved image uses the timestamped filename.*
-
-## Two filename styles from the FTP topic
+## Use a shared format in the filename
 
 The [FTP announcement](https://community.homey.app/t/app-pro-ftp-client-control-ftp-servers-through-a-directory-based-ui-in-the-homey-app-or-web-app/70876/106)
-shows both a custom date pattern and a shared named format:
-
-![FTP image-saving card with a custom BLL date pattern](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/2/d/2d7337e8e00e43abf5680ccfddb6793ae6b4653e.png)
-
-*Historical Flow screenshot: an explicit date pattern is embedded in the
-image filename.*
+shows using a shared named format:
 
 ![FTP image-saving card using the shared shortdatetime format](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/5/5/55c681dd5549d5f3e28c71e1ebcf580d0e94e35c.png)
 
-*Historical Flow screenshot: the filename uses BLL's shared
-`shortdatetime` format.*
+*Community Flow example: the filename uses BLL's shared `shortdatetime` format.*
 
-The second screenshot uses `{[ date("shortdatetime") ]}.jpg`. Shared formats
-are configurable in BLL, so the resulting filename depends on your settings.
-For portable filenames, prefer an explicit pattern such as
-`camera-{[ date("yyyy-MM-dd-HH-mm-ss") ]}.jpg`. This is an adaptation:
-it avoids slashes and colons that a locale-dependent display format might
-produce. Date codes in older screenshots can differ from current examples.
+The screenshot uses `{[ date("shortdatetime") ]}.jpg`. Shared formats are
+configurable in BLL, so the resulting filename depends on your settings.
+For portable filenames, prefer an explicit, quoted pattern such as
+`camera-{[ date("yyyy-MM-dd-HH-mm-ss") ]}.jpg`. This avoids slashes and
+colons from locale-dependent display formats and uses a 24-hour clock.
 
 ## Archive a log as an Excel file
 
@@ -68,8 +44,8 @@ then FTP Client saving that content as a file:
 
 ![Simple Sys LOG Excel Base64 export connected to FTP Client's file-saving action](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/8/9/89e19065f4d56af41d89bc6abf5feec3ba2008ea.png)
 
-*Historical Flow screenshot: an Excel Base64 export is connected to FTP
-Client's Base64-saving action.*
+*Community Flow example: an Excel Base64 export is connected to FTP Client's
+Base64-saving action.*
 
 The screenshot saves `log.xlsx`. For the complete scheduled workflow,
 format choices, and retaining daily copies, follow

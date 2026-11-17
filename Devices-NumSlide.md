@@ -12,8 +12,13 @@ Create a BLL variable of type **number** in [Variables settings](Variables), the
 
 Enter a slider minimum, maximum, and step size, then choose a number variable. Defaults are 0, 100, and 0.5. The driver writes the dim value directly to the variable.
 
-## Flowcards
+![NumSlide paired with the Wiki Example Count number variable](images/BLL-Wiki-NumSlide.png)
 
+*Live example: NumSlide is paired with `Wiki Example Count`; its range is
+0-10 with a step of 1. See the
+[complete setup](Flow-Examples#live-bll-variables-devices-and-flow).*
+
+## Flowcards
 Homey supplies standard cards from the built-in `dim` capability. BLL has no custom per-device Flow card definitions in its manifest. See the [NumSlide Flowcards index](Devices-NumSlide-Flowcards); Homey can localize or adjust capability card labels.
 
 ## Practical limits

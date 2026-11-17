@@ -55,8 +55,8 @@ The original Flow demonstrates:
 
 ![Community Flow reading a variable timestamp and calculating its age in minutes](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/4/d/4d9a7a48834aaa2b0ce0aed49ca257784bfcd0a4.png)
 
-*Historical Flow screenshot from the community discussion; the timestamp
-token is milliseconds, so use the current source behavior described above.*
+*Community Flow example showing the timestamp calculation. The result shown
+is from that run; the current token behavior is described above.*
 
 For a fixed sample timestamp, this bare expression calculates rounded minutes:
 

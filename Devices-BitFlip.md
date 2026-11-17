@@ -12,8 +12,13 @@ Create a BLL variable of type **yes/no** in [Variables settings](Variables), the
 
 Choose a boolean variable. Turning the tile on writes true; turning it off writes false. If the variable changes through a Flow or BLL API, the driver updates the tile.
 
-## Flowcards
+![BitFlip paired with Wiki Example Enabled and shown on](images/BLL-Wiki-BitFlip.png)
 
+*Live example: the BitFlip tile is linked to `Wiki Example Enabled`, whose
+current value is `true`. See the
+[complete setup](Flow-Examples#live-bll-variables-devices-and-flow).*
+
+## Flowcards
 Homey supplies standard cards from the built-in `onoff` capability. BLL has no custom per-device Flow card definitions in its manifest. See the [BitFlip Flowcards index](Devices-BitFlip-Flowcards); Homey can localize or adjust capability card labels.
 
 ## Practical limits

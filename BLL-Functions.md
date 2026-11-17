@@ -11,6 +11,11 @@ or text transformation.
 1. Open BLL app settings, select **Functions**, enter `double` and add it.
 2. Edit the new entry.
 
+![Live BLL Functions create-function controls, including Function name, Add function, and Delete All](images/BLL-Wiki-Functions.png)
+
+*Live form captured in English on HP2023 with BLL v4.3.0 Development. **Delete
+All** is destructive; this example does not change any function settings.*
+
 Save this function under the `double` entry:
 
 ```javascript
@@ -94,15 +99,3 @@ Only save functions you trust. Do not construct code from untrusted input or
 put secrets in shared Flow examples. If a function is not found, check its
 saved name and spelling, and test it first in an expression-only card.
 Check the result's type before using a corresponding tag.
-
-The following settings screenshot is from the
-[BLL users topic, post 2](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/2);
-the layout may differ in newer versions:
-
-![BLL functions settings, showing a list of custom functions](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/d/6/d67b8b4b30447d457bb8f20b36746de0ac0bfdff_2_277x500.png)
-
-*Historical settings screenshot: saved custom functions are listed in BLL.*
-
-![BLL custom function editor](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/1/d/1d3f91001145391914146164046bad969cecfc6d_2_250x500.jpeg)
-
-*Historical settings screenshot: the editor shows a function's source.*

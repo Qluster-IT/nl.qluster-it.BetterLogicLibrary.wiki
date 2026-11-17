@@ -123,29 +123,17 @@ Formats**, you can change built-in formats or add a named custom format, then
 use that name as the `date` format argument. Preview custom formats before
 using them; changing a built-in format can affect other apps that use it.
 
-### Community screenshots
+### Community example
 
-The following code-reference images are from the
-[BLL users topic, post 3](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/3).
-They show examples for the locale used at the time and may differ from
-your app version and settings. Some codes in the historical screenshots
-have changed; use the current code table above rather than assuming the
-screenshots match your installed version.
+The [BLL users topic, post 3](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/3)
+includes this example of the named date and time formats. The format names
+remain supported; the displayed values depend on the example's locale and
+time zone. Use the tables above for current English results and supported
+tokens.
 
-![BLL date and time format examples, part one](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/1/8/1823cdc0d4539b6ce854a796e1681d433a1d0afe_2_286x499.png)
+![BLL named date and time formats with their locale-dependent example results](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/1/8/1823cdc0d4539b6ce854a796e1681d433a1d0afe_2_286x499.png)
 
-*Historical format-reference screenshot, part one; use the current table above
-for supported tokens and examples.*
-
-![BLL date and time format examples, part two](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/b/f/bfe95cd79f3f77af981a23673f9fba40d293c615.png)
-
-*Historical format-reference screenshot, part two; labels and defaults may
-differ from the current app.*
-
-![BLL date and time format examples, part three](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/8/3/83214128c1cb757c725bcd99fb2bd4ea3f145a91.png)
-
-*Historical format-reference screenshot, part three; verify any code against
-the current reference above.*
+*The example shows the named formats and their output for its sample date.*
 
 ## Examples with a fixed date
 

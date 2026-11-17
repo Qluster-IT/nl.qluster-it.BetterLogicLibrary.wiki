@@ -2,17 +2,20 @@
 
 [Home](Home) · [Variables](Variables) · [Formatting](Formatting)
 
-Open Better Logic Library's settings in Homey. The navigation groups related
-features:
+Open Better Logic Library's settings in Homey to manage its variables, coding,
+formatting, functions, file server and exports.
 
-The following screenshots are from the
-[BLL users topic, post 2](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/2).
-They illustrate an earlier app version; the current layout may differ.
+Open Homey **Settings**, choose **Apps** > **Better Logic Library**, then
+select **Configure** to open the app settings. The current example below was
+captured in English on HP2023 with BLL v4.3.0 Development. It shows the
+Variables section with live example data used in the
+[variable and device Flow](Flow-Examples#live-bll-variables-devices-and-flow).
 
-![Earlier BLL settings screen showing the Variables list and add/edit controls](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/5/a/5a210d000681608a58fd1aebff2aaece8f168276_2_263x500.png)
+![Current Better Logic Library Variables settings panel listing the Wiki example variables, their types, and values](images/BLL-Wiki-Variables.png)
 
-*Historical screenshot: the Variables section and variable-list controls in an
-earlier BLL layout; current labels may differ.*
+*Live example: after pressing the Trigger device once, `Wiki Example Count`
+is `4` and `Wiki Example Status` is `The trigger button was pressed`. See
+[Variables](Variables#live-example) for the setup and expected results.*
 
 | Section | Purpose |
 | --- | --- |
@@ -25,6 +28,32 @@ earlier BLL layout; current labels may differ.*
 | Exports | Configure Excel date format, UTC inclusion, variable export filenames and an example Excel schema. |
 | Options | Toggle live updates in the settings variable list, or export variables as Excel, CSV or JSON. |
 
+## Current settings examples
+
+These live screenshots were captured in English on HP2023 with BLL v4.3.0
+Development. They show only the BLL settings content; labels and controls may
+vary in other versions.
+
+### Coding
+
+![BLL Coding settings with a live English expression example](images/BLL-Wiki-Coding.png)
+
+*The panel shows BLL expression syntax and an example evaluated in English.*
+
+### Locale / Timezone
+
+![BLL Locale and Timezone settings panel with the locale set to English (en)](images/BLL-Wiki-Locale-Timezone.png)
+
+*The selector is set to English (en); the section explains how locale and
+timezone affect BLL coding.*
+
+### Formats
+
+![BLL Formats settings showing the Date and Time defaults and their English preview values](images/BLL-Wiki-Formats.png)
+
+*The live previews show how the shared date-and-time formats render the same
+moment. The full Formats page also lists separate Date and Time groups.*
+
 Save changes where a **Save** button is shown. Shared functions and formats
 can affect multiple Flows or supporting apps, so test changes before relying
 on them.
@@ -34,27 +63,10 @@ live variable-change events; it does not pause variables, Flows or other app
 behavior. Turning it back on refreshes the list. The quick exports in this
 menu are separate from the import/export controls in the Variables section.
 
-The Coding page includes examples and an eye control for viewing the
-format-code reference:
-
-![Earlier BLL Coding settings screen with expression examples](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/a/5/a5eaef999de43d08c376830a8a6628cef42af2ae_2_248x500.png)
-
-*Historical screenshot: the Coding section and its example selector.*
-
-![Earlier BLL Coding example reference expanded below the selector](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/0/4/048321b08a47e9c6438718867efea27c0bc60f64_2_238x500.png)
-
-*Historical screenshot: the reference panel shows an expression and its
-expected use; verify the syntax in your installed app.*
-
-![Earlier BLL Locale and TimeZone settings with a formatted date preview](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/f/7/f79d65b8d5e0d74fd780e0a57763da47f4535b25_2_276x500.png)
-
-*Historical screenshot: locale and time-zone selection with a live date
-preview.*
-
-![Earlier BLL Formats settings with shared date/time format fields](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/6/0/6027e7b97f1f6d60b96d6c22ab97e71ba4e15b5d_2_250x500.png)
-
-*Historical screenshot: shared format definitions can affect any app using
-BLL formatting.*
+Use the **Coding**, **Locale / Timezone**, and **Formats** sections in your
+installed version. Their controls and labels can change between releases;
+the reference pages for [coding](BLL-Coding) and [formatting](Formatting)
+explain the behavior independently of a particular screen layout.
 
 ## File server
 
@@ -79,10 +91,6 @@ their output options and the Excel schema field are shown on the respective
 cards. Use valid JSON as input. For Excel, settings includes a schema example
 with column names, types and value functions. Excel format strings are not
 BLL date format strings.
-
-The 4.2.3 development source's CSV Base64 branch in **Format JSON as CSV**
-uses a different result property from the one populated by the conversion.
-Test that option on your installed version; ordinary CSV is a separate option.
 
 Variable export filenames in settings support BLL coding. Consider what the
 export contains before sharing it or a download link.

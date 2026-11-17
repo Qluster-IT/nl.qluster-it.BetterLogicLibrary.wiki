@@ -218,6 +218,16 @@ Text inserted into JavaScript source may need quoting and escaping, especially
 when it contains quotes or comes from an untrusted source. Do not construct
 code from untrusted input or put secrets in shared Flow examples.
 
+The live example below is a regular Flow using BLL trigger, number, and text
+cards. It complements these expressions with a visual of the cards and their
+execution order; see the
+[full setup and expected result](Flow-Examples#live-bll-variables-devices-and-flow).
+
+![Live BLL Flow with a trigger-variable event followed by count and status updates](images/BLL-Wiki-Flow.png)
+
+*Live card example: the trigger starts the Flow, then the number and text
+variables are updated in order.*
+
 ## Legacy Math.js cards
 
 These examples are for BLL's **Math.js expression** action or condition,

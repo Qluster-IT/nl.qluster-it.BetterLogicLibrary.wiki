@@ -3,9 +3,58 @@
 
 [Examples](BLL-Examples) · [Flow cards](Flow-Cards) · [Supported apps](Supported-Apps)
 
-These community examples combine BLL variables with other apps. A companion
-app's ability to send a tag to BLL does **not** mean all its text fields
-support `{[ ... ]}` coding.
+This page includes a live BLL example and community workflows that combine
+BLL variables with other apps. A companion app's ability to send a tag to
+BLL does **not** mean all its text fields support `{[ ... ]}` coding.
+
+## Live BLL variables, devices, and Flow
+
+This example was created and tested in English on HP2023 with BLL v4.3.0
+Development. It demonstrates four variable types, the three BLL devices, and
+a regular Flow that updates a count and status when the Trigger device is
+pressed.
+
+Create these variables in BLL app settings:
+
+| Name | Type | Initial value |
+| --- | --- | --- |
+| `Wiki Example Status` | String | `Watering complete` |
+| `Wiki Example Count` | Number | `3` |
+| `Wiki Example Enabled` | Boolean | `true` |
+| `Wiki Example Event` | Trigger | No value; it represents an event |
+
+Pair the devices in the `Wiki` sub-zone under the `Better Logic Library` zone:
+
+| Device | Linked variable | Configuration |
+| --- | --- | --- |
+| BitFlip | `Wiki Example Enabled` | The tile starts on (`true`). |
+| NumSlide | `Wiki Example Count` | Minimum `0`, maximum `10`, step `1`. |
+| Trigger | `Wiki Example Event` | Pressing the device executes the trigger variable. |
+
+![Three paired BLL example device tiles in the Wiki sub-zone: Wiki Example Count, Wiki Example Enabled, and Wiki Example Event](images/BLL-Wiki-Devices.png)
+
+*Live device tiles: BitFlip is on, alongside NumSlide and Trigger. The
+NumSlide range is configured from 0 to 10 in steps of 1.*
+
+Create and save a regular Flow in
+**My Flows > Better Logic Library > Wiki**:
+
+1. **When:** Better Logic Library — `Wiki Example Event` **is set**.
+2. **Then:** Increment `Wiki Example Count` by `1`.
+3. **Then:** Set `Wiki Example Status` to `The trigger button was pressed`.
+4. Press the Trigger device in the `Wiki` zone.
+
+![Live BLL Flow canvas with the Wiki Example Event trigger, count increment, and status update actions](images/BLL-Wiki-Flow.png)
+
+*Live Flow: setting the trigger increments the number variable before setting
+the status variable.*
+
+After one press, the count changes from `3` to `4`, the status changes to
+`The trigger button was pressed`, and the trigger variable's last-set time
+updates. `Wiki Example Enabled` remains `true`. To repeat the test, restore
+the count to `3` and the status to `Watering complete`, then press the device
+again. The app settings list and complete variable details are shown in
+[Variables](Variables#live-example).
 
 ## Extract MQTT sensor readings into BLL variables
 
