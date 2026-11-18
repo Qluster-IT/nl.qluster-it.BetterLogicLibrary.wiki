@@ -8,6 +8,10 @@ Use timestamps for arithmetic and format only the final result.
 
 ## Record when an event happened
 
+[![A sensor or Flow event arrives; Evaluate bare BLL expression now; Save its number tag in a Number variable; Keep milliseconds distinct from seconds](images/event-timestamp.svg)](images/event-timestamp.svg)
+
+*Connection illustration: remember event receipt time. Follow the steps below for the exact fields and checks.*
+
 The [MQTT-to-spreadsheet discussion](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/201)
 recommends **Execute BLL-expression (as Tag)** with:
 
@@ -33,6 +37,10 @@ value is microseconds.
 
 ## Check whether a sensor value is stale
 
+[![Get the variable properties; Read Last Changed as epoch milliseconds; Subtract it from numeric now; Convert to minutes and compare a limit](images/sensor-age.svg)](images/sensor-age.svg)
+
+*Connection illustration: check how old a reading is. Follow the steps below for the exact fields and checks.*
+
 In [this temperature-freshness discussion](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/64),
 the goal is to omit readings that are too old from averages and other
 calculations.
@@ -51,12 +59,6 @@ It is the time the BLL variable was last set, not proof that the physical
 sensor produced a new reading. If repeated identical sensor reports must
 refresh freshness, explicitly store `now` when each report arrives.
 
-The original Flow demonstrates:
-
-![Community Flow reading a variable timestamp and calculating its age in minutes](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/4/d/4d9a7a48834aaa2b0ce0aed49ca257784bfcd0a4.png)
-
-*Community Flow example showing the timestamp calculation. The result shown
-is from that run; the current token behavior is described above.*
 
 For a fixed sample timestamp, this bare expression calculates rounded minutes:
 
@@ -84,6 +86,10 @@ particularly when the incoming value stays unchanged.
 
 ## Measure the gap between two events
 
+[![Store the first event timestamp; Store the second event timestamp; Subtract start milliseconds from end; Divide by 60000 for elapsed minutes](images/event-gap.svg)](images/event-gap.svg)
+
+*Connection illustration: subtract timestamps, not clock text. Follow the steps below for the exact fields and checks.*
+
 Capture a numeric `now` at each event, then subtract the start tick from
 the end tick. For example:
 
@@ -103,6 +109,10 @@ result; an extra `parseInt` is not needed for that conversion.
 
 ## Find the fraction of the current hour
 
+[![Use a BLL expression card; Evaluate date("m") / 60; At minute 15 the result is 0.25; Do not divide consumption by zero](images/hour-fraction.svg)](images/hour-fraction.svg)
+
+*Connection illustration: find elapsed fraction of an hour. Follow the steps below for the exact fields and checks.*
+
 In [this solved energy-calculation question](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/232),
 the expression is:
 
@@ -119,6 +129,10 @@ from partial-hour consumption requires assumptions about future use and
 handling for minute zero; avoid dividing by a zero fraction.
 
 ## Schedule a message relative to now
+
+[![Start with numeric now; Add 90 * 60000 milliseconds; Format the result with date("shorttime"); Use the text in a message, not as a timer](images/relative-time.svg)](images/relative-time.svg)
+
+*Connection illustration: format a time relative to now. Follow the steps below for the exact fields and checks.*
 
 The [90-minute notification solution](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/84)
 uses `date("shorttime", now + 90 * 60000)`. A task-start adaptation subtracts

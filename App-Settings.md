@@ -70,6 +70,15 @@ explain the behavior independently of a particular screen layout.
 
 ## File server
 
+![Current English BLL File Server settings with port, automatic start and shutdown, and availability controls](images/BLL-Wiki-File-Server.png)
+
+*HP2023 in Light mode: the internal port and availability options are
+separate from the completed download link offered by an exporting app.*
+
+[![Request a fresh export; Wait until file writing succeeds; Open the offered download link; Check the saved file before the link expires](images/temporary-download.svg)](images/temporary-download.svg)
+
+*Connection illustration: wait for a complete download. Follow the steps below for the exact fields and checks.*
+
 The file server can provide temporary downloads on the local network or
 through supported Homey download mechanisms. [Simple (Sys) LOG](https://homey.app/a/nl.nielsdeklerk.log/)
 is an example consumer. Configure the port, automatic start, automatic
@@ -83,7 +92,16 @@ download the file while it is available. Avoid exposing the server to the
 internet and use an appropriate local network security policy. A link may
 expire; generate a new one instead of expecting permanent storage.
 
+The internal file-server port receives uploads; it is not the address to
+invent for a completed download. Use the actual link supplied by the app.
+Local and cloud hosted downloads can use Homey's download proxy. A reserved
+link is not ready until the file has finished writing.
+
 ## Exports and formatting JSON
+
+[![Settings download: CSV, Excel or JSON; The file is written before it is offered; Flow token: use the card format selector; Protect exports and check their contents](images/export-format.svg)](images/export-format.svg)
+
+*Connection illustration: choose the export route. Follow the steps below for the exact fields and checks.*
 
 The **Get all variables** action can produce variable data in multiple
 formats. **Format JSON as CSV** and **Format JSON as Excel** transform JSON;
@@ -94,3 +112,11 @@ BLL date format strings.
 
 Variable export filenames in settings support BLL coding. Consider what the
 export contains before sharing it or a download link.
+
+Settings exports write CSV, Excel and JSON as streams and offer the download
+only after writing succeeds. An expired or failed link needs a fresh export.
+If the browser cannot open the offered link automatically, use the displayed
+manual link. Merely opening a browser tab does not prove a file was saved:
+open the downloaded file and check its contents. Flow output tokens remain a
+separate, buffered route; for larger archives prefer a download-link workflow
+when the receiving app supports one.

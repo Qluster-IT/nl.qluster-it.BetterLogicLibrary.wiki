@@ -7,6 +7,13 @@ This page includes a live BLL example and community workflows that combine
 BLL variables with other apps. A companion app's ability to send a tag to
 BLL does **not** mean all its text fields support `{[ ... ]}` coding.
 
+## Contents
+
+- [First variables, devices and Flow](#live-bll-variables-devices-and-flow)
+- [Save JSON sensor readings](#extract-mqtt-sensor-readings-into-bll-variables)
+- [Report timer states](#log-the-running-state-of-many-chronograph-timers)
+- [Keep decimal formatting in HTTP text](#keep-a-formatted-decimal-intact-in-an-http-request)
+
 ## Live BLL variables, devices, and Flow
 
 This example was created and tested in English on HP2023 with BLL v4.3.0
@@ -58,21 +65,21 @@ again. The app settings list and complete variable details are shown in
 
 ## Extract MQTT sensor readings into BLL variables
 
+[![Input JSON: {"CO2":913}; JSON Handler reads numeric path $.CO2; Number token goes to Set number variable; BLL Number variable CO2 becomes 913](images/json-handler-reading.svg)](images/json-handler-reading.svg)
+
+*Connection illustration: save a selected json reading. Follow the steps below for the exact fields and checks.*
+
 In [this MQTT walkthrough](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/47),
 a JSON Handler card extracts several fields and BLL saves the numeric
 result tags:
 
-![JSON Handler extracting CO2, IAQ and GASres into three BLL number variables](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/4/a/4a22abebe5259c67fb1d90f9ec1f9a20c9e8ec0b.png)
-
-*Community Flow screenshot: selected JSON properties are saved into separate
-BLL number variables.*
 
 1. Trigger the Flow when your MQTT app receives the relevant message.
 2. Pass the received JSON text to JSON Handler's reading action.
 3. Configure numeric paths such as `$.CO2`, `$.IAQ` and `$.GASres`.
 4. Set the corresponding BLL number variables from the resulting number tags.
 
-The original screenshot starts with a sample tag rather than a live MQTT
+The linked forum example starts with a sample tag rather than a live MQTT
 trigger. For example, an adapted payload is:
 
 ```json
@@ -90,14 +97,14 @@ you also want [freshness checks](BLL-Time-Recipes#check-whether-a-sensor-value-i
 
 ## Log the running state of many Chronograph timers
 
+[![Clear the report text once; Loop over timer names sequentially; Check state and append name plus result; After loop completion, log the short report](images/timer-status-report.svg)](images/timer-status-report.svg)
+
+*Connection illustration: build one timer status report. Follow the steps below for the exact fields and checks.*
+
 [This timer-status example](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/237)
 combines JSON Handler's loop, Chronograph's running-state condition,
 a BLL text accumulator and Simple (Sys) LOG:
 
-[![Looping over timer names and collecting running states in a BLL text variable](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/2/5/252bce8f3b448f5c34cffed48056f40fd50e0e31_2_690x239.png)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/2/5/252bce8f3b448f5c34cffed48056f40fd50e0e31.png)
-
-*Community Flow screenshot: timer names are iterated, tested, and appended
-to one BLL text report.*
 
 The steps are:
 
@@ -121,6 +128,10 @@ text. Decide how to report a missing timer rather than silently treating
 an error as a valid stopped state.
 
 ## Keep a formatted decimal intact in an HTTP request
+
+[![Start with the numeric value 24.5; Format it with two decimals; The result is text such as 24.50; Do not convert it back to a number](images/fixed-decimals.svg)](images/fixed-decimals.svg)
+
+*Connection illustration: keep trailing zeroes as text. Follow the steps below for the exact fields and checks.*
 
 A [heating-controller question](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/112)
 requires values such as `24.50`, including the trailing zero.

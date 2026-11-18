@@ -14,6 +14,10 @@ name typed into JavaScript does not automatically retrieve a BLL variable.
 
 ## Initialize, append and read
 
+[![Initialize RainHistory as text []; appendItem([1,0], 2) returns JSON text; Save [1,0,2] into RainHistory; Parse before later list calculations](images/list-initialize.svg)](images/list-initialize.svg)
+
+*Connection illustration: initialize and append a reading. Follow the steps below for the exact fields and checks.*
+
 1. Create a text variable called `RainHistory` in settings.
 2. Set its text to `[]` once to initialize an empty list.
 3. Use a variable-setting BLL expression to append a reading.
@@ -22,12 +26,8 @@ name typed into JavaScript does not automatically retrieve a BLL variable.
 Use the [appendItem function](BLL-Functions#add-to-a-list) for appending.
 For example, `appendItem([1, 0], 2)` returns `[1,0,2]` as JSON text.
 The original post calls its function `pushAsString`; the behavior is the
-same. This screenshot shows the community's setup:
+same. The illustration above follows these append-and-store steps.
 
-![BLL custom function and expression cards used to append to an array](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/9/d/9dba68423a57ac2a8531a074d49adb1d5a46e964_2_363x500.png)
-
-*Community example: a custom function appends a value and returns JSON text
-for storage in a BLL text variable.*
 
 If a controlled variable contains `[1,0,2]`, inserting its tag **unquoted**
 in an expression makes that content a JavaScript array literal. The forum
@@ -37,6 +37,10 @@ tags in quotes: embedded quotes or backslashes can break the expression.
 Use JSON-capable cards for data that cannot safely be inserted as code.
 
 ## Read, total and select readings
+
+[![JSON text stores [1,0,2,4]; Read it as an array, not localized text; _.sum produces the number 7; Check completeness before decisions](images/list-total.svg)](images/list-total.svg)
+
+*Connection illustration: select and total numeric readings. Follow the steps below for the exact fields and checks.*
 
 These adaptations extend the forum's rainfall use case:
 
@@ -56,6 +60,10 @@ Missed runs, repeated runs and cumulative sensor readings need explicit
 handling; do not treat a partial history as a complete rainfall record.
 
 ## Keep only the latest ten daily readings
+
+[![Read the current numeric history; Append one new reading; Keep only the latest chosen count; Save sequentially to avoid lost updates](images/rolling-history.svg)](images/rolling-history.svg)
+
+*Connection illustration: keep a bounded history. Follow the steps below for the exact fields and checks.*
 
 The rainfall thread asks for a FIFO list with ten places. The following
 **adaptation** implements a bounded history instead of allowing an array
@@ -87,6 +95,10 @@ before comparing a recent total with your chosen threshold. See
 [stale-sensor checks](BLL-Time-Recipes#check-whether-a-sensor-value-is-stale).
 
 ## Build JSON for another card
+
+[![Build an object with named fields; Use JSON.stringify, not concatenation; Pass the JSON text to a reading card; Keep numbers numeric and yes/no boolean](images/json-output.svg)](images/json-output.svg)
+
+*Connection illustration: preserve the types in json. Follow the steps below for the exact fields and checks.*
 
 Use `JSON.stringify` instead of manually concatenating JSON strings:
 

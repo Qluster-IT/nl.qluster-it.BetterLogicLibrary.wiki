@@ -1,5 +1,9 @@
 # Better Logic Library manual
 
+[![Store a named text, number or yes/no value; Change it from a Flow or linked device; Format values or build dynamic text; Pass the result to the next action](images/bll-overview.svg)](images/bll-overview.svg)
+
+*Connection illustration: values, expressions and flows. Follow the steps below for the exact fields and checks.*
+
 Better Logic Library (BLL) adds named variables, Flow cards, reusable expressions, formatting tools, and shared libraries to Homey. The app ID remains `net.i-dev.betterlogic`.
 
 | I want to... | Start here |
@@ -32,7 +36,7 @@ The `betterlogiclibrary` npm package connects another Homey app to BLL. Install 
 
 ## Before you start
 
-Install [Better Logic Library](https://homey.app/a/net.i-dev.betterlogic/) on Homey. The current manifest requires compatibility `>=5.0.0`; Flow labels can vary by language and installed app version. This manual is based on app source version 4.2.3.
+Install [Better Logic Library](https://homey.app/a/net.i-dev.betterlogic/) on Homey. The current manifest requires compatibility `>=5.0.0`; Flow labels can vary by language and installed app version. This manual follows the current app source.
 
 For user help and current examples, see the [users community topic](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876). Developers can also read the [developer topic](https://community.homey.app/t/app-pro-better-logic-library-for-developers/71761).
 

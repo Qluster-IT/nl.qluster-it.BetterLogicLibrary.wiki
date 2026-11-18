@@ -21,39 +21,43 @@ automatically a valid Timey time. See
 
 ## One editable time for several Flows
 
+[![BLL Text variable MorningTime: 07:30; Select its tag in Timey The time is; Save the Flows that share this time; Check at a controlled future test time](images/timey-shared-time.svg)](images/timey-shared-time.svg)
+
+*Connection illustration: share one editable schedule time. Follow the steps below for the exact fields and checks.*
+
 The [Timey introduction](https://community.homey.app/t/app-pro-timey-make-your-time-flows-dynamic-with-variables/118139/1)
 shows using a text variable as the trigger time. Create a BLL text variable
 such as `MorningTime`, set it to `07:30`, and select its tag in Timey's
 **The time is** trigger. Use that same tag in the Flows that share this
 schedule.
 
-![Timey trigger using a variable instead of a fixed time](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/4/7/475ced6a835b57520e2a99bba3824ebf78705f4b.png)
 
-*Community screenshot: a variable tag supplies Timey's trigger time instead
-of a fixed value.*
-
-The original screenshot illustrates the general variable mechanism; choosing
+The linked example illustrates the general variable mechanism; choosing
 a BLL variable is an adaptation. Check a controlled test time before relying
 on the schedule. Changing the variable is different from executing the
 trigger immediately.
 
 ## Community example: set the time with AVD pickers
 
+[![Reflect hours, then padded minutes; $values.join(":") joins 22 and 10; Use the resulting text tag in Timey; Choose it as the tile status if useful](images/timey-pickers.svg)](images/timey-pickers.svg)
+
+*Connection illustration: build one time from two pickers. Follow the steps below for the exact fields and checks.*
+
 In [this tested picker Flow](https://community.homey.app/t/request-custom-picker-for-advanced-virtual-devices-from-the-device-capabilities-app/79440/121),
 an AVD combines hour and minute picker values with the BLL calculation
 `$values.join(":")`. Its text-field tag becomes Timey's trigger input.
-The post reports that selecting `22` and `10` triggered the Flow at 22:10:
+The post reports that selecting `22` and `10` triggered the Flow at 22:10.
 
-![Timey using an AVD text-field tag as its trigger time](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/0/5/053b7fd6fa4d059cef2d8564352d43fae2a68d69_2_517x210.jpeg)
-
-*Community screenshot: the AVD text-field tag contains the picker-generated
-time.*
 
 See the [AVD configuration](App-Device-Capabilities#combine-hour-and-minute-pickers-for-timey)
-for reflection settings and screenshots. Keep hours first and minutes second,
+for reflection settings and a connection diagram. Keep hours first and minutes second,
 and ensure minutes `00` through `09` retain their leading zero.
 
 ## Community use case: calculate a heating start time
+
+[![Use the actual dated target and timezone; Subtract 45 minutes for this example; Save the formatted 17:15 as BLL text; Use its tag in Timey; add date conditions](images/timey-start-time.svg)](images/timey-start-time.svg)
+
+*Connection illustration: calculate a planned start time. Follow the steps below for the exact fields and checks.*
 
 [This heating-schedule request](https://community.homey.app/t/app-pro-timey-make-your-time-flows-dynamic-with-variables/118139/10)
 describes calculating a start time from current temperature, target

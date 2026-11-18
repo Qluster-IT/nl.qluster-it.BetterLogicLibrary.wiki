@@ -61,7 +61,7 @@ See [file server settings](App-Settings#file-server) for the port, startup
 and availability controls. Protect download links and log contents: they
 may contain private information.
 
-The historical demonstration mentions a 30-second link lifetime; do not
+The community demonstration mentions a 30-second link lifetime; do not
 treat that as the current default. Your BLL availability setting and the
 export/download mechanism determine the actual behavior. Do not open a
 router port simply to reproduce an old screenshot.

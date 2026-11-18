@@ -28,6 +28,10 @@ you choose; the spoken result varies with language and time zone.
 
 ## Community example: speak the date in the voice's language
 
+[![Choose a supported Start saying field; Insert date("dddd d MMMM yyyy"); Select the voice and check date wording; The surrounding sentence is not translated](images/voice-date-locale.svg)](images/voice-date-locale.svg)
+
+*Connection illustration: use the selected voice language. Follow the steps below for the exact fields and checks.*
+
 The [BLL support announcement](https://community.homey.app/t/app-pro-google-services-app-for-translate-and-new-text-to-speech-for-any-device-with-url-input/43257/357)
 shows an Afrikaans voice and a Dutch voice reading a date from the same
 custom pattern:
@@ -36,13 +40,7 @@ custom pattern:
 Hallo daar, vandaag is het {[ date("dddd d MMMM yyyy") ]}
 ```
 
-![Google Services Start Saying card with a BLL date and Afrikaans voice](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/2/b/2bb2187b9603ef565beb52136f6b2339447d0415.png)
 
-*Community screenshot: a BLL-formatted date is used with an Afrikaans voice.*
-
-![Google Services Start Saying card with a BLL date and Dutch voice](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/1/7/17e4682a52846d7f303cac3bdb41de1be093f01a.png)
-
-*Community screenshot: the same pattern is used with a Dutch voice.*
 
 The post explains that the date's locale follows the selected voice
 language in these cards. The surrounding sentence remains the text you
@@ -51,16 +49,16 @@ Choose wording appropriate to the voice, and preview the result.
 
 ## Community example: speak the full datetime
 
+[![Insert date("LONGDATETIME") in speech; Choose the desired voice; Shared format and locale shape the text; Listen; use HH:mm for a shorter message](images/voice-full-datetime.svg)](images/voice-full-datetime.svg)
+
+*Connection illustration: speak a full date and time. Follow the steps below for the exact fields and checks.*
+
 The third example in the same post uses:
 
 ```text
 Hallo daar, vandaag is het {[ date("LONGDATETIME") ]}
 ```
 
-![Google Services speaking a BLL LONGDATETIME value](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/1/5/152997838a13d319cd7c831ddc53dcba4e1ee5d3.png)
-
-*Community screenshot: the full datetime pattern supplies the spoken date
-and time.*
 
 The post reports a Dutch announcement containing the date, clock time and
 Central European time-zone name. The exact output depends on the shared
@@ -68,6 +66,10 @@ format, locale, time zone and current date. For a shorter everyday message,
 use `date("HH:mm")` rather than the full datetime.
 
 ## Adaptation: announce when an appliance will finish
+
+[![Start with now in milliseconds; Add 90 * 60000 for 90 minutes; Format with date and HH:mm; Use the text in a supported speech field](images/spoken-finish-time.svg)](images/spoken-finish-time.svg)
+
+*Connection illustration: speak an estimated finish time. Follow the steps below for the exact fields and checks.*
 
 The [BLL 90-minute calculation](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/84)
 can be embedded directly in a supported Google Services speech field:
@@ -81,6 +83,10 @@ This calculates a completion-time estimate when the card runs; it neither
 starts a timer nor guarantees the appliance's actual finish time.
 
 ## Adaptation: vary a spoken greeting
+
+[![Prepare a short list of greetings; Evaluate _.sample inside speech text; Select a voice and playback device; Check the speech; repeats are possible](images/spoken-greeting.svg)](images/spoken-greeting.svg)
+
+*Connection illustration: choose one spoken greeting. Follow the steps below for the exact fields and checks.*
 
 The [community random-message example](https://community.homey.app/t/script-dat-willekeurig-een-tekst-selecteert-en-dit-schrijft-naar-variabele/82474/2)
 also works inside a supported speech field:

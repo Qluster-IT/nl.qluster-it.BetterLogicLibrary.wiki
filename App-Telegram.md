@@ -24,6 +24,10 @@ See the [Telegram topic](https://community.homey.app/t/app-pro-telegram/66622).
 
 ## Send a timestamped status or calculation
 
+[![Build text with a date or calculation; Use a supported Telegram message field; Choose the correct formatting mode; Send a harmless example and check the text](images/telegram-message.svg)](images/telegram-message.svg)
+
+*Connection illustration: send the evaluated message. Follow the steps below for the exact fields and checks.*
+
 The [BLL supported-app list](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/4)
 names this Telegram app. The following are adaptations for a supported
 message action, not separate forum screenshots:
@@ -44,6 +48,10 @@ the stale tag belonged to a deleted Homey Logic variable, not its BLL
 replacement. Reselect the BLL tag rather than typing the variable's name.
 
 ## Escape plain text for MarkdownV2
+
+[![Dynamic text: Sensor_A: 21.5 (OK)!; telegramPlain escapes MarkdownV2 marks; Send with MarkdownV2 mode; Check the literal text in Telegram](images/telegram-markdown.svg)](images/telegram-markdown.svg)
+
+*Connection illustration: escape at the message boundary. Follow the steps below for the exact fields and checks.*
 
 The [Telegram FAQ](https://community.homey.app/t/app-pro-telegram/66622/2)
 recommends a BLL custom escaping function for parsing errors such as
@@ -82,6 +90,10 @@ segments, not the complete markup.
 
 ## HTML alternative
 
+[![Choose HTML message mode; Keep intentional tags as static markup; Escape dynamic ampersands and brackets; Send and check the displayed text](images/telegram-html.svg)](images/telegram-html.svg)
+
+*Connection illustration: keep data separate from markup. Follow the steps below for the exact fields and checks.*
+
 The FAQ also suggests selecting HTML mode. HTML still requires escaping
 dynamic text containing `&`, `<` or `>`. An adaptation for a function
 named `telegramHtml` is:
@@ -103,6 +115,10 @@ literal text. Do not use the MarkdownV2 helper in HTML mode, or this HTML
 text helper for arbitrary HTML attributes.
 
 ## Vary a notification
+
+[![Prepare a short list of greetings; Evaluate _.sample on the list; Reuse the text output for each recipient; Send without exposing bot credentials](images/random-greeting.svg)](images/random-greeting.svg)
+
+*Connection illustration: choose a greeting once. Follow the steps below for the exact fields and checks.*
 
 Adapt the [random greeting example](BLL-Text-Recipes#pick-a-random-greeting)
 in a supported message field:

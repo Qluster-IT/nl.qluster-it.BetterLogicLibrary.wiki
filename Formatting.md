@@ -1,5 +1,9 @@
 # Formatting dates, durations and numbers
 
+[![date: a calendar instant; time: an elapsed duration; number: a numeric value as display text; Check locale and case-sensitive formats](images/format-kinds.svg)](images/format-kinds.svg)
+
+*Connection illustration: choose what you are formatting. Follow the steps below for the exact fields and checks.*
+
 [Home](Home) · [BLL coding](BLL-Coding) · [App settings](App-Settings)
 
 The BLL app offers formatting Flow actions and functions in BLL expressions.

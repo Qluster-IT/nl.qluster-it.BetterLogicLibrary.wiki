@@ -60,6 +60,10 @@ These are bare expressions for an expression-only card. Wrap them in
 
 ## From a date difference to a number tag
 
+[![Subtract two timestamp values; Pass milliseconds to time; Choose total or component format codes; Use the tag type the next card expects](images/duration-output.svg)](images/duration-output.svg)
+
+*Connection illustration: format elapsed time. Follow the steps below for the exact fields and checks.*
+
 Enter this in **Execute BLL-expression (as Tag)**:
 
 ```javascript

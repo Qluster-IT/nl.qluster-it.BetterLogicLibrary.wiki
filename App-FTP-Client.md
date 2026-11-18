@@ -23,20 +23,25 @@ in filenames. See the [FTP Client BLL examples](https://community.homey.app/t/ap
 
 ## Use a shared format in the filename
 
+[![Select a filename field with BLL support; date("shortdatetime") uses a shared format; Add .jpg only for JPEG image bytes; Use a safe explicit date pattern if needed](images/ftp-shared-format.svg)](images/ftp-shared-format.svg)
+
+*Connection illustration: put a formatted date in a filename. Follow the steps below for the exact fields and checks.*
+
 The [FTP announcement](https://community.homey.app/t/app-pro-ftp-client-control-ftp-servers-through-a-directory-based-ui-in-the-homey-app-or-web-app/70876/106)
-shows using a shared named format:
-
-![FTP image-saving card using the shared shortdatetime format](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/5/5/55c681dd5549d5f3e28c71e1ebcf580d0e94e35c.png)
-
-*Community Flow example: the filename uses BLL's shared `shortdatetime` format.*
-
-The screenshot uses `{[ date("shortdatetime") ]}.jpg`. Shared formats are
+uses `{[ date("shortdatetime") ]}.jpg`. Shared formats are
 configurable in BLL, so the resulting filename depends on your settings.
 For portable filenames, prefer an explicit, quoted pattern such as
 `camera-{[ date("yyyy-MM-dd-HH-mm-ss") ]}.jpg`. This avoids slashes and
 colons from locale-dependent display formats and uses a 24-hour clock.
 
 ## Archive a log as an Excel file
+
+For larger archives, prefer FTP Client's dedicated **Save Simple (Sys)
+Log export** card. It waits for the completed export and streams it to FTP,
+without carrying the full log as an Advanced Flow token. Follow the
+[streaming log archive guide](https://github.com/Qluster-IT/nl.qluster-it.FtpClient/wiki/App-Simple-Sys-Log).
+The buffered Base64 alternative below is suitable only for small exports;
+it can increase peak memory use substantially.
 
 The [Base64-saving announcement](https://community.homey.app/t/app-pro-ftp-client-control-ftp-servers-through-a-directory-based-ui-in-the-homey-app-or-web-app/70876/110)
 demonstrates Simple (Sys) LOG exporting its complete log as Excel Base64,
@@ -56,6 +61,10 @@ plain-text file action. See the current
 for destination fields and upload behavior.
 
 ## Archive BLL variables
+
+[![Get all variables: Excel (base64); Variables tag goes to Save File from base64; Filename: a unique dated .xlsx name; Open the saved file and check its contents](images/variable-archive.svg)](images/variable-archive.svg)
+
+*Connection illustration: save a dated variable report. Follow the steps below for the exact fields and checks.*
 
 The same announcement explicitly mentions BLL variables as another source.
 Use **Get all variables**, select **Excel (base64)** as its format, and pass

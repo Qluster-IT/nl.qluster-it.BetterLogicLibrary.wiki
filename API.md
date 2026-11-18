@@ -12,6 +12,10 @@ for permissions and platform limitations.
 
 ## Calling from HomeyScript
 
+[![Get app net.i-dev.betterlogic; GET the encoded variable name; Check that the result is a variable object; Use its value; handle missing-variable errors](images/homeyscript-variable.svg)](images/homeyscript-variable.svg)
+
+*Connection illustration: read a variable from a script. Follow the steps below for the exact fields and checks.*
+
 The HomeyAPI app object takes options objects and returns promises:
 
 ```javascript
@@ -60,12 +64,18 @@ authorization mechanism, not a token pasted into a shared Flow or screenshot.
 
 ## Calling from another Homey app
 
+[![Declare the app communication permission; Check app accessibility; Probe /api-ready before requesting variables; Handle startup and restart explicitly](images/app-api-readiness.svg)](images/app-api-readiness.svg)
+
+*Connection illustration: wait for bll startup. Follow the steps below for the exact fields and checks.*
+
 Declare `homey:app:net.i-dev.betterlogic` in your app manifest. The Homey
 Apps SDK uses a path string, unlike HomeyScript's options object:
 
 ```javascript
 const api = this.homey.api.getApiApp('net.i-dev.betterlogic');
-if (!await api.getInstalled()) throw new Error('Better Logic Library is not installed');
+if (!await api.getInstalled()) throw new Error('Better Logic Library is not running or accessible');
+const readiness = await api.get('/api-ready');
+if (!readiness.ready) throw new Error('Better Logic Library is still starting');
 const variables = await api.get('/all');
 this.log(variables);
 ```
@@ -73,6 +83,11 @@ this.log(variables);
 For expression decoding and shared libraries, prefer the
 [`betterlogiclibrary` package](Developer-Guide) rather than calling its
 internal integration routes directly.
+
+`getInstalled()` checks app accessibility, not completion of startup. This
+small example fails explicitly while BLL is starting; a long-running client
+can subscribe to `api-ready` before probing `/api-ready` and use a bounded
+startup wait. Invalidate readiness when the app becomes inaccessible.
 
 ## Variable routes
 

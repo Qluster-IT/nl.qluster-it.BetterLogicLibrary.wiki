@@ -7,6 +7,10 @@ format codes and more examples by method, see the [method reference](BLL-Methods
 
 ## Text containing BLL coding
 
+[![Execute Text (as Tag); Hello, today is {[ date("dddd") ]}.; BLL substitutes the weekday name; Use the text output in the next action](images/dynamic-text.svg)](images/dynamic-text.svg)
+
+*Connection illustration: turn an expression into text. Follow the steps below for the exact fields and checks.*
+
 In a text argument explicitly supported by BLL or another app, wrap each
 JavaScript expression in `{[ ... ]}`. The app decodes it and substitutes its
 result into the text. Multiple expressions may appear in one supported text

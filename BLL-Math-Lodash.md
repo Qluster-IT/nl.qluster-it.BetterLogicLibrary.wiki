@@ -10,6 +10,10 @@ supported text field.
 
 ## Math.js
 
+[![Use a BLL JavaScript expression; math provides calculations; _ provides list and text helpers; Use the resulting typed tag in a Flow](images/math-lodash.svg)](images/math-lodash.svg)
+
+*Connection illustration: calculate or transform data. Follow the steps below for the exact fields and checks.*
+
 | Expression | Result | Use |
 | --- | --- | --- |
 | `math.round(12.345, 2)` | `12.35` | Round to two places. |

@@ -1,5 +1,9 @@
 # HomeyScript integration
 
+[![Get app net.i-dev.betterlogic; GET the encoded variable name; Check that the result is a variable object; Use its value; handle missing-variable errors](images/homeyscript-variable.svg)](images/homeyscript-variable.svg)
+
+*Connection illustration: read a variable from a script. Follow the steps below for the exact fields and checks.*
+
 [Home](Home) · [API](API)
 
 HomeyScript can read or update BLL variables through Homey's app API. This is

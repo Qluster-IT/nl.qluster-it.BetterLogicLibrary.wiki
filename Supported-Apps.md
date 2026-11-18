@@ -49,6 +49,10 @@ filenames also support BLL expressions:
 
 ## Other integrations: variables and files
 
+[JSON Handler](App-JSON-Handler) can extract JSON values into BLL variables
+and iterate over lists for reports. This token-based connection does not
+imply native BLL coding in JSON Handler's fields.
+
 - [Simple HTTP Connector for Flows](App-Simple-HTTP-Connector) documents
   Better Logic variable integration in older source.
 

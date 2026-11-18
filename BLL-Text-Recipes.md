@@ -11,7 +11,20 @@ The examples use fixed input so you can test them before inserting Homey
 tags. Adapted examples are identified below; follow the linked posts for
 the original Flows and discussion.
 
+## Contents
+
+- [Combine tags without code](#combine-text-and-numeric-tags-without-writing-code)
+- [Pick a greeting](#pick-a-random-greeting)
+- [Find text](#check-whether-text-contains-a-word-or-phrase)
+- [Extract a first name](#extract-a-persons-first-name)
+- [Split a message into fields](#split-a-pipe-separated-message-into-fields)
+- [Share one message-formatting Flow](#reuse-a-central-message-formatting-flow)
+
 ## Combine text and numeric tags without writing code
+
+[![Choose Execute Text (as Tag); Insert first number tag, then text to; Insert the second number tag; Use the returned text in the next card](images/text-tags.svg)](images/text-tags.svg)
+
+*Connection illustration: combine tags without an expression. Follow the steps below for the exact fields and checks.*
 
 A [forum discussion about combining two temperatures](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/250)
 clarifies the difference between the two tag-producing cards:
@@ -25,12 +38,12 @@ clarifies the difference between the two tag-producing cards:
 Use the text card for simple messages. Use the expression card when you
 actually need to calculate or transform something.
 
-![BLL Execute Text as Tag card from the community explanation](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/2/e/2ec25c90c6eaba295d2475f5c194f7c7fe6024d1.png)
-
-*Community screenshot: ordinary text and inserted Flow tokens are combined
-in the text result.*
 
 ## Pick a random greeting
+
+[![Prepare a non-empty list of greetings; Use _.sample in an expression-as-tag card; Reuse its text tag for all recipients; Repeated choices are possible](images/text-random-greeting.svg)](images/text-random-greeting.svg)
+
+*Connection illustration: choose one notification greeting. Follow the steps below for the exact fields and checks.*
 
 [This Dutch forum solution](https://community.homey.app/t/script-dat-willekeurig-een-tekst-selecteert-en-dit-schrijft-naar-variabele/82474/2)
 uses Lodash's `_.sample` to choose a bedtime message. An English
@@ -44,16 +57,16 @@ Use **Execute BLL-expression (as Tag)** and pass the text result to a
 notification action. Alternatively, the variable-setting expression card
 can save the selection for later use.
 
-![Community Flow choosing a random bedtime message with BLL](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/e/f/ef964facf3b73c1752c323e607185b3ec69ed47d_2_336x499.png)
-
-*Community Flow screenshot: a Lodash sample expression selects a greeting
-before the notification action.*
 
 Each evaluation makes a new selection; repeats are possible. Evaluate once
 and reuse the result tag if several actions should use the same message.
 Keep the candidate list non-empty.
 
 ## Check whether text contains a word or phrase
+
+[![Use a BLL expression condition; _.includes("abcd", "bc") returns true; Normalize both inputs for case folding; A substring is not a whole-word match](images/text-contains.svg)](images/text-contains.svg)
+
+*Connection illustration: check a piece of text. Follow the steps below for the exact fields and checks.*
 
 The [contains discussion](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/207)
 gives this exact Lodash example:
@@ -77,6 +90,10 @@ Do not use `"text".contains(...)`; it is not a standard JavaScript string
 method. The working forum alternatives are `indexOf` and `_.includes`.
 
 ## Extract a person's first name
+
+[![Start with the actual person-name text; Trim outer spaces; split on whitespace; Choose the first resulting word; Alex Smith becomes Alex in this example](images/text-first-word.svg)](images/text-first-word.svg)
+
+*Connection illustration: extract the first word safely. Follow the steps below for the exact fields and checks.*
 
 In [this solved name-extraction example](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/211),
 Homey's person-name tag contains a full name. The expression uses
@@ -105,6 +122,10 @@ quotes or backslashes needs escaping; use controlled input or a JSON-capable
 workflow rather than inserting arbitrary text into JavaScript source.
 
 ## Split a pipe-separated message into fields
+
+[![Save the splitPipe custom function; Input text: Kitchen|21.5; JSON.stringify returns named arrays; Read words[0] and words[1] as text](images/text-pipe-fields.svg)](images/text-pipe-fields.svg)
+
+*Connection illustration: keep split fields and paths aligned. Follow the steps below for the exact fields and checks.*
 
 The [resolved JSON Handler discussion](https://community.homey.app/t/error-in-json-handler/87391/3)
 splits a message at `|` and returns named arrays. Save this as a custom
@@ -136,6 +157,10 @@ Both values are text. Validate the number of fields and convert a value
 explicitly if a later calculation requires a number.
 
 ## Reuse a central message-formatting Flow
+
+[![Caller passes a trusted message template; Central Flow decodes supported BLL text; Use the result in a notification action; Avoid shared-variable overlap and races](images/central-message.svg)](images/central-message.svg)
+
+*Connection illustration: format a trusted message once. Follow the steps below for the exact fields and checks.*
 
 In [this shared message-formatting technique](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/100),
 several Flows send text containing BLL coding to one central Flow, which

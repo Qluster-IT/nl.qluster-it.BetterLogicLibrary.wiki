@@ -23,6 +23,10 @@ custom functions and more examples, see [BLL coding](BLL-Coding).
 
 ## Community example: generate a message without a variable
 
+[![Execute Text with words and Flow tokens; Decode only the embedded expressions; Use the returned text tag directly; No shared status variable is needed](images/temporary-text.svg)](images/temporary-text.svg)
+
+*Connection illustration: pass text without storing it. Follow the steps below for the exact fields and checks.*
+
 In [post 250 of the users topic](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/250),
 the author recommends **Execute Text (as Tag)** when you want to combine
 ordinary text with Flow tokens. Enter the text directly, insert the tokens,
@@ -41,6 +45,10 @@ notification or logging card.
 
 ## Community example: check sensor age
 
+[![Get the variable properties; Read Last Changed as epoch milliseconds; Subtract it from numeric now; Convert to minutes and compare a limit](images/sensor-age.svg)](images/sensor-age.svg)
+
+*Connection illustration: check how old a reading is. Follow the steps below for the exact fields and checks.*
+
 The [sensor-age example](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/64)
 retrieves a variable's properties and subtracts its numeric timestamp from
 `now`, then converts the millisecond difference to minutes. The current source
@@ -50,6 +58,10 @@ See the [complete freshness example](BLL-Time-Recipes#check-whether-a-sensor-val
 for the Flow screenshot, numeric expression and threshold checks.
 
 ## Community example: store a list in a text variable
+
+[![Create a text variable containing []; Parse the text into an array; Append one reading and limit its length; Stringify and save sequentially](images/stored-list.svg)](images/stored-list.svg)
+
+*Connection illustration: store readings as json text. Follow the steps below for the exact fields and checks.*
 
 The [array walkthrough](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/35)
 initializes a text variable to `[]`, appends readings through a custom

@@ -24,12 +24,32 @@ Reflection can update a field when its selected source changes, instead of
 requiring a separate Flow for every update. Configure the AVD through its
 maintenance/repair screen; labels depend on the app version.
 
-The examples below link to their original community posts. Screenshots come
-from those posts and show the versions and languages used there.
+## Contents
+
+- [Choose the right input](#choose-the-right-input)
+- [Show a date](#show-a-date-on-an-avd)
+- [Show shutter position](#show-a-shutters-position-as-a-percentage)
+- [Show lock status](#display-a-lock-state-as-readable-text)
+- [Show a countdown or stopwatch](#show-a-chronograph-countdown-or-stopwatch)
+- [Show seconds and formatted text](#show-stopwatch-seconds-and-formatted-text-side-by-side)
+- [Show days, hours and minutes](#show-days-hours-and-minutes)
+- [Reflect values and running state](#reflect-a-variable-or-a-chronographs-running-state)
+- [Link a slider to BLL](#make-a-slider-for-a-bll-variable)
+- [Simulate power readings](#simulate-power-values-while-testing-flows)
+- [Combine pickers for Timey](#combine-hour-and-minute-pickers-for-timey)
+- [More reflection expressions](#adaptations-round-a-value-or-show-a-variables-last-set-time)
+
+The examples below link to their original community posts. Light-mode
+illustrations trace the connections; the remaining community screenshots
+show the source versions and languages.
 Code explicitly marked **adaptation** is a wiki example, not a quotation from
 the post.
 
 ## Show a date on an AVD
+
+[![Create an AVD Text field; Set Text: Today: {[ date("dddd") ]}; Run the saved Flow; The text changes when the Flow runs](images/avd-date.svg)](images/avd-date.svg)
+
+*Connection illustration: show a weekday on a device. Follow the steps below for the exact fields and checks.*
 
 1. Install BLL and Device Capabilities, create an AVD and save a Text field.
 2. In a Flow, add the AVD's **Set Text** action and select that field.
@@ -68,6 +88,10 @@ Displaying the position and controlling the shutter are separate steps.
 
 ## Display a lock state as readable text
 
+[![Reflect the actual source yes/no value; true maps to Locked in this example; false maps to Unlocked; Verify what true means on your device](images/avd-lock-state.svg)](images/avd-lock-state.svg)
+
+*Connection illustration: turn a state into readable text. Follow the steps below for the exact fields and checks.*
+
 [This dashboard example](https://community.homey.app/t/homey-dashboards-megathread/116963/1271)
 uses a reflected boolean to select between locked and unlocked status text.
 The demonstration uses a contact sensor to simulate the state.
@@ -83,10 +107,6 @@ capability and place the expression in the status field's **BLL expression**.
 Check the meaning of `true` for your actual device; a contact alarm does not
 necessarily mean that a physical lock is secured.
 
-[![Community example of a custom lock status on Homey tiles](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/4/2/42352632efbf0e5c813fdbda5440d2d94c96590e_2_305x250.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/4/2/42352632efbf0e5c813fdbda5440d2d94c96590e.jpeg)
-
-*Community screenshot: custom reflected status text is shown on Homey device
-tiles.*
 
 [![Reflection configuration for the lock status example](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/b/2/b2b6f4fdbb28930544db0228875c87685c6ec906_2_306x500.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/b/2/b2b6f4fdbb28930544db0228875c87685c6ec906.jpeg)
 
@@ -125,6 +145,10 @@ caveats.
 
 ## Show stopwatch seconds and formatted text side by side
 
+[![Reflect the same Chronograph stopwatch; Number field: elapsed seconds; Text field: time("H:mm:ss"); BLL formats text; reflection supplies time](images/avd-stopwatch-fields.svg)](images/avd-stopwatch-fields.svg)
+
+*Connection illustration: one duration, two displays. Follow the steps below for the exact fields and checks.*
+
 The [stopwatch reflection walkthrough](https://community.homey.app/t/app-pro-advanced-virtual-device-device-capabilities-app-with-unique-text-status-indicator/68198/259)
 demonstrates two AVD fields reflecting the same Chronograph stopwatch:
 
@@ -144,16 +168,16 @@ as seconds in a number field.*
 *Community screenshot: the companion text field uses BLL to format the same
 duration.*
 
-![Stopwatch example: stopwatch shown as seconds and formatted text](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/3/1/310eee0439acfe3ed728422c72ca9b904277ba7a.png)
-
-*Community screenshot: the device displays both the numeric and formatted
-stopwatch values.*
 
 The post demonstrates updates after pausing or resuming without an extra
 Flow. Numeric duration display is a Device Capabilities feature; BLL adds
 the formatting for the text field.
 
 ## Show days, hours and minutes
+
+[![Reflect duration in milliseconds; Use time("DD:hh:mm", $value); 90061000 becomes 01:01:01; Total days, then hour and minute parts](images/avd-duration-days.svg)](images/avd-duration-days.svg)
+
+*Connection illustration: read a long elapsed duration. Follow the steps below for the exact fields and checks.*
 
 [This AVD forum answer](https://community.homey.app/t/app-pro-advanced-virtual-device-device-capabilities-app-with-unique-text-status-indicator/68198/397)
 gives this expression for a reflected duration:
@@ -195,6 +219,10 @@ every reflection feature requires custom code.
 
 ## Make a slider for a BLL variable
 
+[![Create Number variable FanMinutes; Reflect its Value into an AVD slider; Slider changed: save its number in BLL; Check updates from each side](images/avd-variable-slider.svg)](images/avd-variable-slider.svg)
+
+*Connection illustration: link a slider in both directions. Follow the steps below for the exact fields and checks.*
+
 The [BLL users discussion](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/120)
 recommends an AVD number field when a percentage slider is inconvenient
 for entering a duration. You can choose a meaningful minimum, maximum, step
@@ -214,6 +242,10 @@ same value through a set trigger.
 
 ## Simulate power values while testing Flows
 
+[![AVD slider reflects test_power_value; Choose a safe test range and step; Field changed: send its Value tag; Update only the test BLL variable](images/avd-test-power.svg)](images/avd-test-power.svg)
+
+*Connection illustration: keep test readings separate. Follow the steps below for the exact fields and checks.*
+
 [This virtual power example](https://community.homey.app/t/virtual-power-meter-and-other-devices-for-flow-testing/128839/2)
 uses a BLL number variable called `test_power_value` and an AVD slider.
 The field reflects that variable and provides a convenient test input.
@@ -227,19 +259,19 @@ Flow cards, and creates a tag.
 *Community screenshot: an AVD slider is used to change a test-only BLL number
 variable.*
 
-The illustrated Flow sends a notification containing the changed slider
-value to check the test output:
+The linked forum Flow also sends a notification containing the changed
+slider value to check the test output.
 
-[![Flow sending the changed test-power value in a message](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/1/0/10db0047c664f128897679c3e4984053d482c3cb_2_257x250.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/1/0/10db0047c664f128897679c3e4984053d482c3cb.jpeg)
-
-*Community Flow screenshot: a change trigger sends the slider value in a
-message.*
 
 To also write slider changes back into BLL, add the variable-setting Flow
 described above. Keep these simulated values separate from real power
 measurements, especially if your Flows control equipment or calculate costs.
 
 ## Combine hour and minute pickers for Timey
+
+[![Reflect hours, then padded minutes; $values.join(":") joins 22 and 10; Use the resulting text tag in Timey; Choose it as the tile status if useful](images/timey-pickers.svg)](images/timey-pickers.svg)
+
+*Connection illustration: build one time from two pickers. Follow the steps below for the exact fields and checks.*
 
 In [this picker example](https://community.homey.app/t/request-custom-picker-for-advanced-virtual-devices-from-the-device-capabilities-app/79440/121),
 an AVD text field combines two reflected picker values using
@@ -253,21 +285,10 @@ Select the hour and minute sources in that order. The post demonstrates
 `22` and `10` producing `22:10`; the resulting AVD text tag is then used
 in a Timey trigger, and the post reports the Flow triggering at 22:10.
 
-[![AVD text field combining two picker values using a BLL calculation](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/a/b/ab8a228187653100af226fcbfaab47b208b8cfdc_2_282x500.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/a/b/ab8a228187653100af226fcbfaab47b208b8cfdc.jpeg)
 
-*Community screenshot: hour and minute picker values are joined into a time
-string.*
 
-[![Using the AVD text tag as the timestamp in a Timey Flow](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/0/5/053b7fd6fa4d059cef2d8564352d43fae2a68d69_2_517x210.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/0/5/053b7fd6fa4d059cef2d8564352d43fae2a68d69.jpeg)
+The same text can be selected as the tile's status indicator.
 
-*Community screenshot: the resulting text tag is selected as Timey's trigger
-time.*
-
-The same text can be selected as the tile's status indicator:
-
-[![AVD tile displaying the selected time](https://us1.discourse-cdn.com/flex025/uploads/athom/optimized/3X/d/d/dd58ea7988c80796da67fb303ac473cd5b024e21_2_275x249.jpeg)](https://us1.discourse-cdn.com/flex025/uploads/athom/original/3X/d/d/dd58ea7988c80796da67fb303ac473cd5b024e21.jpeg)
-
-*Community screenshot: the same reflected text is visible on the AVD tile.*
 
 Ensure minute picker values have two digits, including `00` through `09`.
 Joining `7` and `5` would produce `7:5`, not the required `7:05`. See

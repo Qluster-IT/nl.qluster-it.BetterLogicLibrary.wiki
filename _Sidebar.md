@@ -36,6 +36,7 @@
     - [FTP Client](App-FTP-Client)
     - [Google Services](App-Google-Services)
     - [Simple (Sys) Log](App-Simple-Sys-Log)
+    - [JSON Handler](App-JSON-Handler)
     - [Timey](App-Timey)
     - [Telegram Notifications](App-Telegram)
     - [Simple HTTP Connector](App-Simple-HTTP-Connector)

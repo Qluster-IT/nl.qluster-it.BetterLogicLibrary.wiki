@@ -1,5 +1,9 @@
 # Chronograph
 
+[![Install BLL alongside Chronograph; Use a supported Duration: {[25]}; Choose minutes on the timer action; Start a 25-minute timer; check the result](images/chronograph-expression.svg)](images/chronograph-expression.svg)
+
+*Connection illustration: give a timer a dynamic duration. Follow the steps below for the exact fields and checks.*
+
 [Supported apps](Supported-Apps) · [BLL coding](BLL-Coding)
 
 [Chronograph](https://github.com/Qluster-IT/nl.qluster-it.Chronograph/wiki)

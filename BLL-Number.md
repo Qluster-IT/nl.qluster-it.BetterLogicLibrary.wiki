@@ -111,6 +111,10 @@ duration broken down into hours, minutes and seconds, use [time](BLL-Time).
 
 ## Fixed decimals for HTTP and spreadsheets
 
+[![Start with the numeric value 24.5; Format it with two decimals; The result is text such as 24.50; Do not convert it back to a number](images/fixed-decimals.svg)](images/fixed-decimals.svg)
+
+*Connection illustration: keep trailing zeroes as text. Follow the steps below for the exact fields and checks.*
+
 In the [HTTP formatting discussion](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/113),
 the recipient requires a trailing zero, for example `24.50`. Store or pass
 formatted **text**: a number variable represents the value, not its visual
