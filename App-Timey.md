@@ -21,9 +21,9 @@ automatically a valid Timey time. See
 
 ## One editable time for several Flows
 
-[![BLL Text variable MorningTime: 07:30; Select its tag in Timey The time is; Save the Flows that share this time; Check at a controlled future test time](images/timey-shared-time.svg)](images/timey-shared-time.svg)
+[![Better Logic Library Flow card example: One editable time for several Flows](images/timey-shared-time-browser.png)](images/timey-shared-time-browser.png)
 
-*Connection illustration: share one editable schedule time. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 The [Timey introduction](https://community.homey.app/t/app-pro-timey-make-your-time-flows-dynamic-with-variables/118139/1)
 shows using a text variable as the trigger time. Create a BLL text variable
@@ -39,9 +39,9 @@ trigger immediately.
 
 ## Community example: set the time with AVD pickers
 
-[![Reflect hours, then padded minutes; $values.join(":") joins 22 and 10; Use the resulting text tag in Timey; Choose it as the tile status if useful](images/timey-pickers.svg)](images/timey-pickers.svg)
+[![Better Logic Library Flow card example: Combine hour and minute pickers for Timey](images/timey-pickers-browser.png)](images/timey-pickers-browser.png)
 
-*Connection illustration: build one time from two pickers. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 In [this tested picker Flow](https://community.homey.app/t/request-custom-picker-for-advanced-virtual-devices-from-the-device-capabilities-app/79440/121),
 an AVD combines hour and minute picker values with the BLL calculation
@@ -55,9 +55,9 @@ and ensure minutes `00` through `09` retain their leading zero.
 
 ## Community use case: calculate a heating start time
 
-[![Use the actual dated target and timezone; Subtract 45 minutes for this example; Save the formatted 17:15 as BLL text; Use its tag in Timey; add date conditions](images/timey-start-time.svg)](images/timey-start-time.svg)
+[![Better Logic Library Flow card example: Community use case: calculate a heating start time](images/timey-start-time-browser.png)](images/timey-start-time-browser.png)
 
-*Connection illustration: calculate a planned start time. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 [This heating-schedule request](https://community.homey.app/t/app-pro-timey-make-your-time-flows-dynamic-with-variables/118139/10)
 describes calculating a start time from current temperature, target

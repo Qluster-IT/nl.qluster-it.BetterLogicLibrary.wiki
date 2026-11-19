@@ -1,8 +1,8 @@
 # Formatting dates, durations and numbers
 
-[![date: a calendar instant; time: an elapsed duration; number: a numeric value as display text; Check locale and case-sensitive formats](images/format-kinds.svg)](images/format-kinds.svg)
+[![Better Logic Library Flow card example: Formatting dates, durations and numbers](images/format-kinds-browser.png)](images/format-kinds-browser.png)
 
-*Connection illustration: choose what you are formatting. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 [Home](Home) · [BLL coding](BLL-Coding) · [App settings](App-Settings)
 

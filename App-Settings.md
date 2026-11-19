@@ -75,9 +75,9 @@ explain the behavior independently of a particular screen layout.
 *HP2023 in Light mode: the internal port and availability options are
 separate from the completed download link offered by an exporting app.*
 
-[![Request a fresh export; Wait until file writing succeeds; Open the offered download link; Check the saved file before the link expires](images/temporary-download.svg)](images/temporary-download.svg)
+[![The actual BLL File Server settings, including automatic shutdown and download availability](images/temporary-download-browser.png)](images/temporary-download-browser.png)
 
-*Connection illustration: wait for a complete download. Follow the steps below for the exact fields and checks.*
+*The actual BLL File Server settings, including automatic shutdown and download availability. No settings were saved.*
 
 The file server can provide temporary downloads on the local network or
 through supported Homey download mechanisms. [Simple (Sys) LOG](https://homey.app/a/nl.nielsdeklerk.log/)
@@ -99,9 +99,9 @@ link is not ready until the file has finished writing.
 
 ## Exports and formatting JSON
 
-[![Settings download: CSV, Excel or JSON; The file is written before it is offered; Flow token: use the card format selector; Protect exports and check their contents](images/export-format.svg)](images/export-format.svg)
+[![The actual BLL export settings](images/export-format-browser.png)](images/export-format-browser.png)
 
-*Connection illustration: choose the export route. Follow the steps below for the exact fields and checks.*
+*The actual BLL export settings. Choose the filenames and formatting options described on this page.*
 
 The **Get all variables** action can produce variable data in multiple
 formats. **Format JSON as CSV** and **Format JSON as Excel** transform JSON;

@@ -10,9 +10,9 @@ and [developer forum](https://community.homey.app/t/app-pro-better-logic-library
 
 ## Install and initialize
 
-[![Install the client and the Homey BLL app; Declare the BLL communication permission; Await BL.init before using the client; Decode supported text; handle unavailable BLL](images/client-initialization.svg)](images/client-initialization.svg)
+[![The actual BLL app controls in Homey](images/app-api-readiness-browser.png)](images/app-api-readiness-browser.png)
 
-*Connection illustration: add bll support to an app. Follow the steps below for the exact fields and checks.*
+*The actual BLL app controls in Homey. Install and enable this app alongside the npm client, then initialize the client using the code below.*
 
 ```sh
 npm install betterlogiclibrary

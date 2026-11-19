@@ -12,9 +12,9 @@ for permissions and platform limitations.
 
 ## Calling from HomeyScript
 
-[![Get app net.i-dev.betterlogic; GET the encoded variable name; Check that the result is a variable object; Use its value; handle missing-variable errors](images/homeyscript-variable.svg)](images/homeyscript-variable.svg)
+[![The actual HomeyScript setup screen on the test Homey](images/homeyscript-variable-browser.png)](images/homeyscript-variable-browser.png)
 
-*Connection illustration: read a variable from a script. Follow the steps below for the exact fields and checks.*
+*The actual HomeyScript setup screen on the test Homey. Install HomeyScript before using the code on this page; no script was installed or run for this capture.*
 
 The HomeyAPI app object takes options objects and returns promises:
 
@@ -64,9 +64,9 @@ authorization mechanism, not a token pasted into a shared Flow or screenshot.
 
 ## Calling from another Homey app
 
-[![Declare the app communication permission; Check app accessibility; Probe /api-ready before requesting variables; Handle startup and restart explicitly](images/app-api-readiness.svg)](images/app-api-readiness.svg)
+[![The actual app controls in Homey](images/app-api-readiness-browser.png)](images/app-api-readiness-browser.png)
 
-*Connection illustration: wait for bll startup. Follow the steps below for the exact fields and checks.*
+*The actual app controls in Homey. Enabled does not guarantee that startup is complete: use the readiness check described on this page.*
 
 Declare `homey:app:net.i-dev.betterlogic` in your app manifest. The Homey
 Apps SDK uses a path string, unlike HomeyScript's options object:

@@ -4,9 +4,9 @@
 
 ## Create your first variable
 
-[![Create Number variable DoorCount; Door opens: Increment DoorCount by 1; Save the Flow before testing it; Check the new value in Variables](images/first-variable.svg)](images/first-variable.svg)
+[![Better Logic Library Flow card example: Create your first variable](images/first-variable-browser.png)](images/first-variable-browser.png)
 
-*Connection illustration: count an event. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 1. Install [Better Logic Library](https://homey.app/a/net.i-dev.betterlogic/).
 2. Open its app settings in Homey and select **Variables**.
@@ -36,9 +36,9 @@ created in settings. Read [Variables](Variables) before removing cards.
 
 ## Try dynamic text
 
-[![Execute Text (as Tag); Hello, today is {[ date("dddd") ]}.; BLL substitutes the weekday name; Use the text output in the next action](images/dynamic-text.svg)](images/dynamic-text.svg)
+[![Better Logic Library Flow card example: Text containing BLL coding](images/dynamic-text-browser.png)](images/dynamic-text-browser.png)
 
-*Connection illustration: turn an expression into text. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 In BLL's **Execute Text (as Tag)** action, enter:
 

@@ -14,9 +14,9 @@ name typed into JavaScript does not automatically retrieve a BLL variable.
 
 ## Initialize, append and read
 
-[![Initialize RainHistory as text []; appendItem([1,0], 2) returns JSON text; Save [1,0,2] into RainHistory; Parse before later list calculations](images/list-initialize.svg)](images/list-initialize.svg)
+[![Better Logic Library Flow card example: Initialize, append and read](images/list-initialize-browser.png)](images/list-initialize-browser.png)
 
-*Connection illustration: initialize and append a reading. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 1. Create a text variable called `RainHistory` in settings.
 2. Set its text to `[]` once to initialize an empty list.
@@ -38,9 +38,9 @@ Use JSON-capable cards for data that cannot safely be inserted as code.
 
 ## Read, total and select readings
 
-[![JSON text stores [1,0,2,4]; Read it as an array, not localized text; _.sum produces the number 7; Check completeness before decisions](images/list-total.svg)](images/list-total.svg)
+[![Better Logic Library Flow card example: Read, total and select readings](images/list-total-browser.png)](images/list-total-browser.png)
 
-*Connection illustration: select and total numeric readings. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 These adaptations extend the forum's rainfall use case:
 
@@ -61,9 +61,9 @@ handling; do not treat a partial history as a complete rainfall record.
 
 ## Keep only the latest ten daily readings
 
-[![Read the current numeric history; Append one new reading; Keep only the latest chosen count; Save sequentially to avoid lost updates](images/rolling-history.svg)](images/rolling-history.svg)
+[![Better Logic Library Flow card example: Keep only the latest ten daily readings](images/rolling-history-browser.png)](images/rolling-history-browser.png)
 
-*Connection illustration: keep a bounded history. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 The rainfall thread asks for a FIFO list with ten places. The following
 **adaptation** implements a bounded history instead of allowing an array
@@ -96,9 +96,9 @@ before comparing a recent total with your chosen threshold. See
 
 ## Build JSON for another card
 
-[![Build an object with named fields; Use JSON.stringify, not concatenation; Pass the JSON text to a reading card; Keep numbers numeric and yes/no boolean](images/json-output.svg)](images/json-output.svg)
+[![Better Logic Library Flow card example: Build JSON for another card](images/json-output-browser.png)](images/json-output-browser.png)
 
-*Connection illustration: preserve the types in json. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 Use `JSON.stringify` instead of manually concatenating JSON strings:
 

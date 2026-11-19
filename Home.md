@@ -1,8 +1,8 @@
 # Better Logic Library manual
 
-[![Store a named text, number or yes/no value; Change it from a Flow or linked device; Format values or build dynamic text; Pass the result to the next action](images/bll-overview.svg)](images/bll-overview.svg)
+[![Better Logic Library Flow card example: Better Logic Library manual](images/bll-overview-browser.png)](images/bll-overview-browser.png)
 
-*Connection illustration: values, expressions and flows. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 Better Logic Library (BLL) adds named variables, Flow cards, reusable expressions, formatting tools, and shared libraries to Homey. The app ID remains `net.i-dev.betterlogic`.
 

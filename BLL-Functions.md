@@ -37,9 +37,9 @@ Create each function under the name shown, then save its function definition.
 
 ### Convert Celsius to Fahrenheit
 
-[![Save function toFahrenheit in Functions; Calculation: celsius * 9 / 5 + 32; toFahrenheit(20) returns 68; Format the result for a message if needed](images/function-temperature.svg)](images/function-temperature.svg)
+[![Better Logic Library Flow card example: Convert Celsius to Fahrenheit](images/function-temperature-browser.png)](images/function-temperature-browser.png)
 
-*Connection illustration: reuse a temperature conversion. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 Name: `toFahrenheit`
 
@@ -54,9 +54,9 @@ Name: `toFahrenheit`
 
 ### Join non-empty names
 
-[![Input: Kitchen, an empty string, Garden; joinNames filters empty names; Join the remaining strings with a comma; Result text: Kitchen, Garden](images/function-names.svg)](images/function-names.svg)
+[![Better Logic Library Flow card example: Join non-empty names](images/function-names-browser.png)](images/function-names-browser.png)
 
-*Connection illustration: join only populated names. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 Name: `joinNames`
 
@@ -71,9 +71,9 @@ This example expects an array of strings.
 
 ### Split text into parts
 
-[![Input text: hello there friend; split3words splits on spaces; First part: hello there; second: friend; Use JSON.stringify for a JSON text tag](images/function-split.svg)](images/function-split.svg)
+[![Better Logic Library Flow card example: Split text into parts](images/function-split-browser.png)](images/function-split-browser.png)
 
-*Connection illustration: split a three-word message. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 Name: `split3words`
 
@@ -91,9 +91,9 @@ from the [community example](https://community.homey.app/t/splitsen-tekstvelden/
 
 ### Add to a list
 
-[![Input array: apple, pear; appendItem adds plum to that array; The function returns JSON text; Parse JSON input before calling it](images/function-append.svg)](images/function-append.svg)
+[![Better Logic Library Flow card example: Add to a list](images/function-append-browser.png)](images/function-append-browser.png)
 
-*Connection illustration: append one item. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 Name: `appendItem`
 

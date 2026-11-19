@@ -23,9 +23,9 @@ in filenames. See the [FTP Client BLL examples](https://community.homey.app/t/ap
 
 ## Use a shared format in the filename
 
-[![Select a filename field with BLL support; date("shortdatetime") uses a shared format; Add .jpg only for JPEG image bytes; Use a safe explicit date pattern if needed](images/ftp-shared-format.svg)](images/ftp-shared-format.svg)
+[![Better Logic Library Flow card example: Use a shared format in the filename](images/ftp-shared-format-browser.png)](images/ftp-shared-format-browser.png)
 
-*Connection illustration: put a formatted date in a filename. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 The [FTP announcement](https://community.homey.app/t/app-pro-ftp-client-control-ftp-servers-through-a-directory-based-ui-in-the-homey-app-or-web-app/70876/106)
 uses `{[ date("shortdatetime") ]}.jpg`. Shared formats are
@@ -62,9 +62,9 @@ for destination fields and upload behavior.
 
 ## Archive BLL variables
 
-[![Get all variables: Excel (base64); Variables tag goes to Save File from base64; Filename: a unique dated .xlsx name; Open the saved file and check its contents](images/variable-archive.svg)](images/variable-archive.svg)
+[![Better Logic Library Flow card example: Archive BLL variables](images/variable-archive-browser.png)](images/variable-archive-browser.png)
 
-*Connection illustration: save a dated variable report. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 The same announcement explicitly mentions BLL variables as another source.
 Use **Get all variables**, select **Excel (base64)** as its format, and pass

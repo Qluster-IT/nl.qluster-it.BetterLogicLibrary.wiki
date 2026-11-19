@@ -28,9 +28,9 @@ you choose; the spoken result varies with language and time zone.
 
 ## Community example: speak the date in the voice's language
 
-[![Choose a supported Start saying field; Insert date("dddd d MMMM yyyy"); Select the voice and check date wording; The surrounding sentence is not translated](images/voice-date-locale.svg)](images/voice-date-locale.svg)
+[![Better Logic Library Flow card example: Community example: speak the date in the voice's language](images/voice-date-locale-browser.png)](images/voice-date-locale-browser.png)
 
-*Connection illustration: use the selected voice language. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 The [BLL support announcement](https://community.homey.app/t/app-pro-google-services-app-for-translate-and-new-text-to-speech-for-any-device-with-url-input/43257/357)
 shows an Afrikaans voice and a Dutch voice reading a date from the same
@@ -49,9 +49,9 @@ Choose wording appropriate to the voice, and preview the result.
 
 ## Community example: speak the full datetime
 
-[![Insert date("LONGDATETIME") in speech; Choose the desired voice; Shared format and locale shape the text; Listen; use HH:mm for a shorter message](images/voice-full-datetime.svg)](images/voice-full-datetime.svg)
+[![Better Logic Library Flow card example: Community example: speak the full datetime](images/voice-full-datetime-browser.png)](images/voice-full-datetime-browser.png)
 
-*Connection illustration: speak a full date and time. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 The third example in the same post uses:
 
@@ -67,9 +67,9 @@ use `date("HH:mm")` rather than the full datetime.
 
 ## Adaptation: announce when an appliance will finish
 
-[![Start with now in milliseconds; Add 90 * 60000 for 90 minutes; Format with date and HH:mm; Use the text in a supported speech field](images/spoken-finish-time.svg)](images/spoken-finish-time.svg)
+[![Better Logic Library Flow card example: Adaptation: announce when an appliance will finish](images/spoken-finish-time-browser.png)](images/spoken-finish-time-browser.png)
 
-*Connection illustration: speak an estimated finish time. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 The [BLL 90-minute calculation](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/84)
 can be embedded directly in a supported Google Services speech field:
@@ -84,9 +84,9 @@ starts a timer nor guarantees the appliance's actual finish time.
 
 ## Adaptation: vary a spoken greeting
 
-[![Prepare a short list of greetings; Evaluate _.sample inside speech text; Select a voice and playback device; Check the speech; repeats are possible](images/spoken-greeting.svg)](images/spoken-greeting.svg)
+[![Better Logic Library Flow card example: Adaptation: vary a spoken greeting](images/spoken-greeting-browser.png)](images/spoken-greeting-browser.png)
 
-*Connection illustration: choose one spoken greeting. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 The [community random-message example](https://community.homey.app/t/script-dat-willekeurig-een-tekst-selecteert-en-dit-schrijft-naar-variabele/82474/2)
 also works inside a supported speech field:

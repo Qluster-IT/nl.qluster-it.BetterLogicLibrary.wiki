@@ -10,9 +10,9 @@ supported text field.
 
 ## Math.js
 
-[![Use a BLL JavaScript expression; math provides calculations; _ provides list and text helpers; Use the resulting typed tag in a Flow](images/math-lodash.svg)](images/math-lodash.svg)
+[![Better Logic Library Flow card example: Math.js](images/math-lodash-browser.png)](images/math-lodash-browser.png)
 
-*Connection illustration: calculate or transform data. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 | Expression | Result | Use |
 | --- | --- | --- |

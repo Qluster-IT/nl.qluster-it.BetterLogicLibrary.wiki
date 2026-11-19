@@ -23,9 +23,9 @@ custom functions and more examples, see [BLL coding](BLL-Coding).
 
 ## Community example: generate a message without a variable
 
-[![Execute Text with words and Flow tokens; Decode only the embedded expressions; Use the returned text tag directly; No shared status variable is needed](images/temporary-text.svg)](images/temporary-text.svg)
+[![Better Logic Library Flow card example: Community example: generate a message without a variable](images/temporary-text-browser.png)](images/temporary-text-browser.png)
 
-*Connection illustration: pass text without storing it. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 In [post 250 of the users topic](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/250),
 the author recommends **Execute Text (as Tag)** when you want to combine
@@ -45,9 +45,9 @@ notification or logging card.
 
 ## Community example: check sensor age
 
-[![Get the variable properties; Read Last Changed as epoch milliseconds; Subtract it from numeric now; Convert to minutes and compare a limit](images/sensor-age.svg)](images/sensor-age.svg)
+[![Better Logic Library Flow card example: Community example: check sensor age](images/sensor-age-browser.png)](images/sensor-age-browser.png)
 
-*Connection illustration: check how old a reading is. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 The [sensor-age example](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/64)
 retrieves a variable's properties and subtracts its numeric timestamp from
@@ -59,9 +59,9 @@ for the Flow screenshot, numeric expression and threshold checks.
 
 ## Community example: store a list in a text variable
 
-[![Create a text variable containing []; Parse the text into an array; Append one reading and limit its length; Stringify and save sequentially](images/stored-list.svg)](images/stored-list.svg)
+[![An actual BLL expression card preparing a list as JSON text](images/rolling-history-browser.png)](images/rolling-history-browser.png)
 
-*Connection illustration: store readings as json text. Follow the steps below for the exact fields and checks.*
+*An actual BLL expression card preparing a list as JSON text. Store and reuse the result as described on this page; this saved card is disabled and has not been run.*
 
 The [array walkthrough](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/35)
 initializes a text variable to `[]`, appends readings through a custom

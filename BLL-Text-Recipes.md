@@ -22,9 +22,9 @@ the original Flows and discussion.
 
 ## Combine text and numeric tags without writing code
 
-[![Choose Execute Text (as Tag); Insert first number tag, then text to; Insert the second number tag; Use the returned text in the next card](images/text-tags.svg)](images/text-tags.svg)
+[![Better Logic Library Flow card example: Combine text and numeric tags without writing code](images/text-tags-browser.png)](images/text-tags-browser.png)
 
-*Connection illustration: combine tags without an expression. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 A [forum discussion about combining two temperatures](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/250)
 clarifies the difference between the two tag-producing cards:
@@ -41,9 +41,9 @@ actually need to calculate or transform something.
 
 ## Pick a random greeting
 
-[![Prepare a non-empty list of greetings; Use _.sample in an expression-as-tag card; Reuse its text tag for all recipients; Repeated choices are possible](images/text-random-greeting.svg)](images/text-random-greeting.svg)
+[![Better Logic Library Flow card example: Pick a random greeting](images/text-random-greeting-browser.png)](images/text-random-greeting-browser.png)
 
-*Connection illustration: choose one notification greeting. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 [This Dutch forum solution](https://community.homey.app/t/script-dat-willekeurig-een-tekst-selecteert-en-dit-schrijft-naar-variabele/82474/2)
 uses Lodash's `_.sample` to choose a bedtime message. An English
@@ -64,9 +64,9 @@ Keep the candidate list non-empty.
 
 ## Check whether text contains a word or phrase
 
-[![Use a BLL expression condition; _.includes("abcd", "bc") returns true; Normalize both inputs for case folding; A substring is not a whole-word match](images/text-contains.svg)](images/text-contains.svg)
+[![Better Logic Library Flow card example: Check whether text contains a word or phrase](images/text-contains-browser.png)](images/text-contains-browser.png)
 
-*Connection illustration: check a piece of text. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 The [contains discussion](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/207)
 gives this exact Lodash example:
@@ -91,9 +91,9 @@ method. The working forum alternatives are `indexOf` and `_.includes`.
 
 ## Extract a person's first name
 
-[![Start with the actual person-name text; Trim outer spaces; split on whitespace; Choose the first resulting word; Alex Smith becomes Alex in this example](images/text-first-word.svg)](images/text-first-word.svg)
+[![Better Logic Library Flow card example: Extract a person's first name](images/text-first-word-browser.png)](images/text-first-word-browser.png)
 
-*Connection illustration: extract the first word safely. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 In [this solved name-extraction example](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/211),
 Homey's person-name tag contains a full name. The expression uses
@@ -123,9 +123,9 @@ workflow rather than inserting arbitrary text into JavaScript source.
 
 ## Split a pipe-separated message into fields
 
-[![Save the splitPipe custom function; Input text: Kitchen|21.5; JSON.stringify returns named arrays; Read words[0] and words[1] as text](images/text-pipe-fields.svg)](images/text-pipe-fields.svg)
+[![Better Logic Library Flow card example: Split a pipe-separated message into fields](images/text-pipe-fields-browser.png)](images/text-pipe-fields-browser.png)
 
-*Connection illustration: keep split fields and paths aligned. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 The [resolved JSON Handler discussion](https://community.homey.app/t/error-in-json-handler/87391/3)
 splits a message at `|` and returns named arrays. Save this as a custom
@@ -158,9 +158,9 @@ explicitly if a later calculation requires a number.
 
 ## Reuse a central message-formatting Flow
 
-[![Caller passes a trusted message template; Central Flow decodes supported BLL text; Use the result in a notification action; Avoid shared-variable overlap and races](images/central-message.svg)](images/central-message.svg)
+[![Better Logic Library Flow card example: Reuse a central message-formatting Flow](images/central-message-browser.png)](images/central-message-browser.png)
 
-*Connection illustration: format a trusted message once. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 In [this shared message-formatting technique](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/100),
 several Flows send text containing BLL coding to one central Flow, which

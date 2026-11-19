@@ -18,10 +18,10 @@ the apps is not the same as JSON Handler evaluating BLL coding.
    Connect parsing and missing-field failures to a short visible error report;
    do not store an error message or a made-up zero as a valid reading.
 
-![Illustration showing a JSON reading selected by its path, passed as a number token, and saved into BLL](images/json-handler-reading.svg)
+![Better Logic Library Flow card example: Extract and store a reading](images/json-handler-reading-browser.png)
 
-*Connection illustration: a JSON path selects a value; the numeric token
-becomes the BLL variable's value.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+
 
 See [JSON Handler's BLL integration](https://github.com/Qluster-IT/nl.qluster-it.JsonHandler/wiki/App-Better-Logic-Library)
 for storing JSON text between runs.

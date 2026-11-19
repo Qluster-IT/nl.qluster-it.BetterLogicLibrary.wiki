@@ -8,9 +8,9 @@ Use timestamps for arithmetic and format only the final result.
 
 ## Record when an event happened
 
-[![A sensor or Flow event arrives; Evaluate bare BLL expression now; Save its number tag in a Number variable; Keep milliseconds distinct from seconds](images/event-timestamp.svg)](images/event-timestamp.svg)
+[![Better Logic Library Flow card example: Record when an event happened](images/event-timestamp-browser.png)](images/event-timestamp-browser.png)
 
-*Connection illustration: remember event receipt time. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 The [MQTT-to-spreadsheet discussion](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/201)
 recommends **Execute BLL-expression (as Tag)** with:
@@ -37,9 +37,9 @@ value is microseconds.
 
 ## Check whether a sensor value is stale
 
-[![Get the variable properties; Read Last Changed as epoch milliseconds; Subtract it from numeric now; Convert to minutes and compare a limit](images/sensor-age.svg)](images/sensor-age.svg)
+[![Better Logic Library Flow card example: Community example: check sensor age](images/sensor-age-browser.png)](images/sensor-age-browser.png)
 
-*Connection illustration: check how old a reading is. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 In [this temperature-freshness discussion](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/64),
 the goal is to omit readings that are too old from averages and other
@@ -86,9 +86,9 @@ particularly when the incoming value stays unchanged.
 
 ## Measure the gap between two events
 
-[![Store the first event timestamp; Store the second event timestamp; Subtract start milliseconds from end; Divide by 60000 for elapsed minutes](images/event-gap.svg)](images/event-gap.svg)
+[![Better Logic Library Flow card example: Measure the gap between two events](images/event-gap-browser.png)](images/event-gap-browser.png)
 
-*Connection illustration: subtract timestamps, not clock text. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 Capture a numeric `now` at each event, then subtract the start tick from
 the end tick. For example:
@@ -109,9 +109,9 @@ result; an extra `parseInt` is not needed for that conversion.
 
 ## Find the fraction of the current hour
 
-[![Use a BLL expression card; Evaluate date("m") / 60; At minute 15 the result is 0.25; Do not divide consumption by zero](images/hour-fraction.svg)](images/hour-fraction.svg)
+[![Better Logic Library Flow card example: Find the fraction of the current hour](images/hour-fraction-browser.png)](images/hour-fraction-browser.png)
 
-*Connection illustration: find elapsed fraction of an hour. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 In [this solved energy-calculation question](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/232),
 the expression is:
@@ -130,9 +130,9 @@ handling for minute zero; avoid dividing by a zero fraction.
 
 ## Schedule a message relative to now
 
-[![Start with numeric now; Add 90 * 60000 milliseconds; Format the result with date("shorttime"); Use the text in a message, not as a timer](images/relative-time.svg)](images/relative-time.svg)
+[![Better Logic Library Flow card example: Schedule a message relative to now](images/relative-time-browser.png)](images/relative-time-browser.png)
 
-*Connection illustration: format a time relative to now. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 The [90-minute notification solution](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/84)
 uses `date("shorttime", now + 90 * 60000)`. A task-start adaptation subtracts

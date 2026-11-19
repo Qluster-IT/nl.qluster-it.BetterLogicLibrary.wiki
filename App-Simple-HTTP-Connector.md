@@ -19,9 +19,9 @@ establish that `{[ ... ]}` is decoded in the connector's text fields.
 
 ## Poll a measurement into a variable
 
-[![GET a controlled JSON endpoint; Select numeric path $.temperature; Save into BLL Number ApiTemperature; Verify the actual value, not just success](images/http-reading.svg)](images/http-reading.svg)
+[![Better Logic Library Flow card example: Poll a measurement into a variable](images/http-reading-browser.png)](images/http-reading-browser.png)
 
-*Connection illustration: read a measurement from http. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 The [original app topic](https://community.homey.app/t/app-pro-http-request-flow-cards-http-request-triggers-conditions-and-actions-for-flows/1684/1)
 announces Better Logic variable actions, including number-variable support.
@@ -48,9 +48,9 @@ Verify the end result, not only the card's success indicator.
 
 ## Community example: an authenticated DSMR request
 
-[![Use your server hostname and API path; Configure its private header locally; Select a value from your actual response; Check the variable; never share the key](images/http-auth.svg)](images/http-auth.svg)
+[![Better Logic Library Flow card example: Community example: an authenticated DSMR request](images/http-auth-browser.png)](images/http-auth-browser.png)
 
-*Connection illustration: protect an authenticated request. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 The [DSMR Reader discussion](https://community.homey.app/t/app-pro-http-request-flow-cards-http-request-triggers-conditions-and-actions-for-flows/1684/3)
 provides HTTP options with an `X-AUTHKEY` header, and the
@@ -72,9 +72,9 @@ Never publish the real key in screenshots, exported Flows or logs.
 
 ## Receive JSON instead of polling
 
-[![Authenticate the incoming JSON request; Incoming POST supplies a JSON token; Extract $.temperature as a number; Save it into the selected BLL variable](images/http-incoming.svg)](images/http-incoming.svg)
+[![Better Logic Library Flow card example: Receive JSON instead of polling](images/http-incoming-browser.png)](images/http-incoming-browser.png)
 
-*Connection illustration: store an incoming measurement. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 The source documents **Incoming POST** (`T30`) exposing a JSON token, and
 **JSONpath Better Logic** (`A80`) extracting a value from it.

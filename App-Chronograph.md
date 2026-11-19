@@ -1,8 +1,8 @@
 # Chronograph
 
-[![Install BLL alongside Chronograph; Use a supported Duration: {[25]}; Choose minutes on the timer action; Start a 25-minute timer; check the result](images/chronograph-expression.svg)](images/chronograph-expression.svg)
+[![Better Logic Library Flow card example: Chronograph](images/chronograph-expression-browser.png)](images/chronograph-expression-browser.png)
 
-*Connection illustration: give a timer a dynamic duration. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 [Supported apps](Supported-Apps) · [BLL coding](BLL-Coding)
 

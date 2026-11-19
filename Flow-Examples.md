@@ -65,9 +65,9 @@ again. The app settings list and complete variable details are shown in
 
 ## Extract MQTT sensor readings into BLL variables
 
-[![Input JSON: {"CO2":913}; JSON Handler reads numeric path $.CO2; Number token goes to Set number variable; BLL Number variable CO2 becomes 913](images/json-handler-reading.svg)](images/json-handler-reading.svg)
+[![Better Logic Library Flow card example: Extract and store a reading](images/json-handler-reading-browser.png)](images/json-handler-reading-browser.png)
 
-*Connection illustration: save a selected json reading. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 In [this MQTT walkthrough](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/47),
 a JSON Handler card extracts several fields and BLL saves the numeric
@@ -97,9 +97,9 @@ you also want [freshness checks](BLL-Time-Recipes#check-whether-a-sensor-value-i
 
 ## Log the running state of many Chronograph timers
 
-[![Clear the report text once; Loop over timer names sequentially; Check state and append name plus result; After loop completion, log the short report](images/timer-status-report.svg)](images/timer-status-report.svg)
+[![Better Logic Library Flow card example: Log the running state of many Chronograph timers](images/timer-status-report-browser.png)](images/timer-status-report-browser.png)
 
-*Connection illustration: build one timer status report. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 [This timer-status example](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/237)
 combines JSON Handler's loop, Chronograph's running-state condition,
@@ -129,9 +129,9 @@ an error as a valid stopped state.
 
 ## Keep a formatted decimal intact in an HTTP request
 
-[![Start with the numeric value 24.5; Format it with two decimals; The result is text such as 24.50; Do not convert it back to a number](images/fixed-decimals.svg)](images/fixed-decimals.svg)
+[![Better Logic Library Flow card example: Fixed decimals for HTTP and spreadsheets](images/fixed-decimals-browser.png)](images/fixed-decimals-browser.png)
 
-*Connection illustration: keep trailing zeroes as text. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 A [heating-controller question](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/112)
 requires values such as `24.50`, including the trailing zero.
