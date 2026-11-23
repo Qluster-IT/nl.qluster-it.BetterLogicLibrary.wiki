@@ -20,7 +20,7 @@ the apps is not the same as JSON Handler evaluating BLL coding.
 
 ![Better Logic Library Flow card example: Extract and store a reading](images/json-handler-reading-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Extract and store a reading.*
 
 
 See [JSON Handler's BLL integration](https://github.com/Qluster-IT/nl.qluster-it.JsonHandler/wiki/App-Better-Logic-Library)

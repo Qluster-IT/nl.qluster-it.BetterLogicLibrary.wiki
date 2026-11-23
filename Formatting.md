@@ -2,7 +2,7 @@
 
 [![Better Logic Library Flow card example: Formatting dates, durations and numbers](images/format-kinds-browser.png)](images/format-kinds-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Formatting dates, durations and numbers.*
 
 [Home](Home) · [BLL coding](BLL-Coding) · [App settings](App-Settings)
 

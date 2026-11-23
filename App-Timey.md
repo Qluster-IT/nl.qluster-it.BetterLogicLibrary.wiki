@@ -23,7 +23,7 @@ automatically a valid Timey time. See
 
 [![Better Logic Library Flow card example: One editable time for several Flows](images/timey-shared-time-browser.png)](images/timey-shared-time-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: One editable time for several Flows.*
 
 The [Timey introduction](https://community.homey.app/t/app-pro-timey-make-your-time-flows-dynamic-with-variables/118139/1)
 shows using a text variable as the trigger time. Create a BLL text variable
@@ -41,7 +41,7 @@ trigger immediately.
 
 [![Better Logic Library Flow card example: Combine hour and minute pickers for Timey](images/timey-pickers-browser.png)](images/timey-pickers-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Combine hour and minute pickers for Timey.*
 
 In [this tested picker Flow](https://community.homey.app/t/request-custom-picker-for-advanced-virtual-devices-from-the-device-capabilities-app/79440/121),
 an AVD combines hour and minute picker values with the BLL calculation
@@ -57,7 +57,7 @@ and ensure minutes `00` through `09` retain their leading zero.
 
 [![Better Logic Library Flow card example: Community use case: calculate a heating start time](images/timey-start-time-browser.png)](images/timey-start-time-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Community use case: calculate a heating start time.*
 
 [This heating-schedule request](https://community.homey.app/t/app-pro-timey-make-your-time-flows-dynamic-with-variables/118139/10)
 describes calculating a start time from current temperature, target

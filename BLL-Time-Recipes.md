@@ -10,7 +10,7 @@ Use timestamps for arithmetic and format only the final result.
 
 [![Better Logic Library Flow card example: Record when an event happened](images/event-timestamp-browser.png)](images/event-timestamp-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Record when an event happened.*
 
 The [MQTT-to-spreadsheet discussion](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/201)
 recommends **Execute BLL-expression (as Tag)** with:
@@ -39,7 +39,7 @@ value is microseconds.
 
 [![Better Logic Library Flow card example: Community example: check sensor age](images/sensor-age-browser.png)](images/sensor-age-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Community example: check sensor age.*
 
 In [this temperature-freshness discussion](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/64),
 the goal is to omit readings that are too old from averages and other
@@ -88,7 +88,7 @@ particularly when the incoming value stays unchanged.
 
 [![Better Logic Library Flow card example: Measure the gap between two events](images/event-gap-browser.png)](images/event-gap-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Measure the gap between two events.*
 
 Capture a numeric `now` at each event, then subtract the start tick from
 the end tick. For example:
@@ -111,7 +111,7 @@ result; an extra `parseInt` is not needed for that conversion.
 
 [![Better Logic Library Flow card example: Find the fraction of the current hour](images/hour-fraction-browser.png)](images/hour-fraction-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Find the fraction of the current hour.*
 
 In [this solved energy-calculation question](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/232),
 the expression is:
@@ -132,7 +132,7 @@ handling for minute zero; avoid dividing by a zero fraction.
 
 [![Better Logic Library Flow card example: Schedule a message relative to now](images/relative-time-browser.png)](images/relative-time-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Schedule a message relative to now.*
 
 The [90-minute notification solution](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/84)
 uses `date("shorttime", now + 90 * 60000)`. A task-start adaptation subtracts

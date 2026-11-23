@@ -7,7 +7,7 @@ formatting, functions, file server and exports.
 
 Open Homey **Settings**, choose **Apps** > **Better Logic Library**, then
 select **Configure** to open the app settings. The current example below was
-captured in English on HP2023 with BLL v4.3.0 Development. It shows the
+captured in English on HP2023 with BLL v4.3.1 Development. It shows the
 Variables section with live example data used in the
 [variable and device Flow](Flow-Examples#live-bll-variables-devices-and-flow).
 
@@ -30,15 +30,15 @@ is `4` and `Wiki Example Status` is `The trigger button was pressed`. See
 
 ## Current settings examples
 
-These live screenshots were captured in English on HP2023 with BLL v4.3.0
+These live screenshots were captured in English on HP2023 with BLL v4.3.1
 Development. They show only the BLL settings content; labels and controls may
 vary in other versions.
 
 ### Coding
 
-![BLL Coding settings with a live English expression example](images/BLL-Wiki-Coding.png)
+![BLL Coding settings explaining expression syntax and listing built-in modules](images/BLL-Wiki-Coding.png)
 
-*The panel shows BLL expression syntax and an example evaluated in English.*
+*The panel explains where BLL expressions work and lists the built-in modules.*
 
 ### Locale / Timezone
 
@@ -49,10 +49,16 @@ timezone affect BLL coding.*
 
 ### Formats
 
-![BLL Formats settings showing the Date and Time defaults and their English preview values](images/BLL-Wiki-Formats.png)
+![BLL Formats Date and Time settings with shared defaults and English preview values](images/BLL-Wiki-Formats.png)
 
 *The live previews show how the shared date-and-time formats render the same
 moment. The full Formats page also lists separate Date and Time groups.*
+
+### Functions
+
+![BLL Functions settings panel with the function name field and Add function button](images/BLL-Wiki-Functions.png)
+
+*Enter a name to add a function entry, then edit it to define the JavaScript code.*
 
 Save changes where a **Save** button is shown. Shared functions and formats
 can affect multiple Flows or supporting apps, so test changes before relying
@@ -74,10 +80,6 @@ explain the behavior independently of a particular screen layout.
 
 *HP2023 in Light mode: the internal port and availability options are
 separate from the completed download link offered by an exporting app.*
-
-[![The actual BLL File Server settings, including automatic shutdown and download availability](images/temporary-download-browser.png)](images/temporary-download-browser.png)
-
-*The actual BLL File Server settings, including automatic shutdown and download availability. No settings were saved.*
 
 The file server can provide temporary downloads on the local network or
 through supported Homey download mechanisms. [Simple (Sys) LOG](https://homey.app/a/nl.nielsdeklerk.log/)

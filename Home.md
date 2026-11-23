@@ -1,8 +1,8 @@
 # Better Logic Library manual
 
-[![Better Logic Library Flow card example: Better Logic Library manual](images/bll-overview-browser.png)](images/bll-overview-browser.png)
+[![BLL Flow card that increments Wiki Example Count by 1](images/bll-overview-browser.png)](images/bll-overview-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*The card adds one to the example count when its Flow runs.*
 
 Better Logic Library (BLL) adds named variables, Flow cards, reusable expressions, formatting tools, and shared libraries to Homey. The app ID remains `net.i-dev.betterlogic`.
 

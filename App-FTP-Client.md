@@ -25,7 +25,7 @@ in filenames. See the [FTP Client BLL examples](https://community.homey.app/t/ap
 
 [![Better Logic Library Flow card example: Use a shared format in the filename](images/ftp-shared-format-browser.png)](images/ftp-shared-format-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Use a shared format in the filename.*
 
 The [FTP announcement](https://community.homey.app/t/app-pro-ftp-client-control-ftp-servers-through-a-directory-based-ui-in-the-homey-app-or-web-app/70876/106)
 uses `{[ date("shortdatetime") ]}.jpg`. Shared formats are
@@ -64,7 +64,7 @@ for destination fields and upload behavior.
 
 [![Better Logic Library Flow card example: Archive BLL variables](images/variable-archive-browser.png)](images/variable-archive-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Archive BLL variables.*
 
 The same announcement explicitly mentions BLL variables as another source.
 Use **Get all variables**, select **Excel (base64)** as its format, and pass

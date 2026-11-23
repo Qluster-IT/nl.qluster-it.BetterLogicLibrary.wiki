@@ -16,7 +16,7 @@ name typed into JavaScript does not automatically retrieve a BLL variable.
 
 [![Better Logic Library Flow card example: Initialize, append and read](images/list-initialize-browser.png)](images/list-initialize-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Initialize, append and read.*
 
 1. Create a text variable called `RainHistory` in settings.
 2. Set its text to `[]` once to initialize an empty list.
@@ -40,7 +40,7 @@ Use JSON-capable cards for data that cannot safely be inserted as code.
 
 [![Better Logic Library Flow card example: Read, total and select readings](images/list-total-browser.png)](images/list-total-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Read, total and select readings.*
 
 These adaptations extend the forum's rainfall use case:
 
@@ -63,7 +63,7 @@ handling; do not treat a partial history as a complete rainfall record.
 
 [![Better Logic Library Flow card example: Keep only the latest ten daily readings](images/rolling-history-browser.png)](images/rolling-history-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Keep only the latest ten daily readings.*
 
 The rainfall thread asks for a FIFO list with ten places. The following
 **adaptation** implements a bounded history instead of allowing an array
@@ -98,7 +98,7 @@ before comparing a recent total with your chosen threshold. See
 
 [![Better Logic Library Flow card example: Build JSON for another card](images/json-output-browser.png)](images/json-output-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Build JSON for another card.*
 
 Use `JSON.stringify` instead of manually concatenating JSON strings:
 

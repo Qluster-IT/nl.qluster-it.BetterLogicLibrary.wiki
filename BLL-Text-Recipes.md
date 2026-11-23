@@ -24,7 +24,7 @@ the original Flows and discussion.
 
 [![Better Logic Library Flow card example: Combine text and numeric tags without writing code](images/text-tags-browser.png)](images/text-tags-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Combine text and numeric tags without writing code.*
 
 A [forum discussion about combining two temperatures](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/250)
 clarifies the difference between the two tag-producing cards:
@@ -43,7 +43,7 @@ actually need to calculate or transform something.
 
 [![Better Logic Library Flow card example: Pick a random greeting](images/text-random-greeting-browser.png)](images/text-random-greeting-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Pick a random greeting.*
 
 [This Dutch forum solution](https://community.homey.app/t/script-dat-willekeurig-een-tekst-selecteert-en-dit-schrijft-naar-variabele/82474/2)
 uses Lodash's `_.sample` to choose a bedtime message. An English
@@ -66,7 +66,7 @@ Keep the candidate list non-empty.
 
 [![Better Logic Library Flow card example: Check whether text contains a word or phrase](images/text-contains-browser.png)](images/text-contains-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Check whether text contains a word or phrase.*
 
 The [contains discussion](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/207)
 gives this exact Lodash example:
@@ -93,7 +93,7 @@ method. The working forum alternatives are `indexOf` and `_.includes`.
 
 [![Better Logic Library Flow card example: Extract a person's first name](images/text-first-word-browser.png)](images/text-first-word-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Extract a person's first name.*
 
 In [this solved name-extraction example](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/211),
 Homey's person-name tag contains a full name. The expression uses
@@ -125,7 +125,7 @@ workflow rather than inserting arbitrary text into JavaScript source.
 
 [![Better Logic Library Flow card example: Split a pipe-separated message into fields](images/text-pipe-fields-browser.png)](images/text-pipe-fields-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Split a pipe-separated message into fields.*
 
 The [resolved JSON Handler discussion](https://community.homey.app/t/error-in-json-handler/87391/3)
 splits a message at `|` and returns named arrays. Save this as a custom
@@ -160,7 +160,7 @@ explicitly if a later calculation requires a number.
 
 [![Better Logic Library Flow card example: Reuse a central message-formatting Flow](images/central-message-browser.png)](images/central-message-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Reuse a central message-formatting Flow.*
 
 In [this shared message-formatting technique](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/100),
 several Flows send text containing BLL coding to one central Flow, which

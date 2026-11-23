@@ -67,7 +67,7 @@ again. The app settings list and complete variable details are shown in
 
 [![Better Logic Library Flow card example: Extract and store a reading](images/json-handler-reading-browser.png)](images/json-handler-reading-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Extract and store a reading.*
 
 In [this MQTT walkthrough](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/47),
 a JSON Handler card extracts several fields and BLL saves the numeric
@@ -99,7 +99,7 @@ you also want [freshness checks](BLL-Time-Recipes#check-whether-a-sensor-value-i
 
 [![Better Logic Library Flow card example: Log the running state of many Chronograph timers](images/timer-status-report-browser.png)](images/timer-status-report-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Log the running state of many Chronograph timers.*
 
 [This timer-status example](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/237)
 combines JSON Handler's loop, Chronograph's running-state condition,
@@ -131,7 +131,7 @@ an error as a valid stopped state.
 
 [![Better Logic Library Flow card example: Fixed decimals for HTTP and spreadsheets](images/fixed-decimals-browser.png)](images/fixed-decimals-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Fixed decimals for HTTP and spreadsheets.*
 
 A [heating-controller question](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/112)
 requires values such as `24.50`, including the trailing zero.

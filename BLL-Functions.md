@@ -11,10 +11,9 @@ or text transformation.
 1. Open BLL app settings, select **Functions**, enter `double` and add it.
 2. Edit the new entry.
 
-![Live BLL Functions create-function controls, including Function name, Add function, and Delete All](images/BLL-Wiki-Functions.png)
+![BLL Functions settings panel with the function name field and Add function button](images/BLL-Wiki-Functions.png)
 
-*Live form captured in English on HP2023 with BLL v4.3.0 Development. **Delete
-All** is destructive; this example does not change any function settings.*
+*Enter a name to add a function entry, then edit it to define the JavaScript code.*
 
 Save this function under the `double` entry:
 
@@ -39,7 +38,7 @@ Create each function under the name shown, then save its function definition.
 
 [![Better Logic Library Flow card example: Convert Celsius to Fahrenheit](images/function-temperature-browser.png)](images/function-temperature-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Convert Celsius to Fahrenheit.*
 
 Name: `toFahrenheit`
 
@@ -56,7 +55,7 @@ Name: `toFahrenheit`
 
 [![Better Logic Library Flow card example: Join non-empty names](images/function-names-browser.png)](images/function-names-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Join non-empty names.*
 
 Name: `joinNames`
 
@@ -73,7 +72,7 @@ This example expects an array of strings.
 
 [![Better Logic Library Flow card example: Split text into parts](images/function-split-browser.png)](images/function-split-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Split text into parts.*
 
 Name: `split3words`
 
@@ -93,7 +92,7 @@ from the [community example](https://community.homey.app/t/splitsen-tekstvelden/
 
 [![Better Logic Library Flow card example: Add to a list](images/function-append-browser.png)](images/function-append-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Add to a list.*
 
 Name: `appendItem`
 

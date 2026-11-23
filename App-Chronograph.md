@@ -1,8 +1,8 @@
 # Chronograph
 
-[![Better Logic Library Flow card example: Chronograph](images/chronograph-expression-browser.png)](images/chronograph-expression-browser.png)
+[![Chronograph timer Flow card with a BLL expression for its 25-minute duration](images/chronograph-expression-browser.png)](images/chronograph-expression-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*The duration field evaluates `{[25]}` before applying the minutes unit.*
 
 [Supported apps](Supported-Apps) · [BLL coding](BLL-Coding)
 

@@ -9,7 +9,7 @@ format codes and more examples by method, see the [method reference](BLL-Methods
 
 [![Better Logic Library Flow card example: Text containing BLL coding](images/dynamic-text-browser.png)](images/dynamic-text-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Text containing BLL coding.*
 
 In a text argument explicitly supported by BLL or another app, wrap each
 JavaScript expression in `{[ ... ]}`. The app decodes it and substitutes its

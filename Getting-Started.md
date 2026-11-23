@@ -4,9 +4,9 @@
 
 ## Create your first variable
 
-[![Better Logic Library Flow card example: Create your first variable](images/first-variable-browser.png)](images/first-variable-browser.png)
+[![BLL Variables settings form filled with the name DoorCount, Number type, and initial value 0](images/first-variable-browser.png)](images/first-variable-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Choose a variable name, type, and initial value before adding it.*
 
 1. Install [Better Logic Library](https://homey.app/a/net.i-dev.betterlogic/).
 2. Open its app settings in Homey and select **Variables**.
@@ -38,7 +38,7 @@ created in settings. Read [Variables](Variables) before removing cards.
 
 [![Better Logic Library Flow card example: Text containing BLL coding](images/dynamic-text-browser.png)](images/dynamic-text-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Text containing BLL coding.*
 
 In BLL's **Execute Text (as Tag)** action, enter:
 

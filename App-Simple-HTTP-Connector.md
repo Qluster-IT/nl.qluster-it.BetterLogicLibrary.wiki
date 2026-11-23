@@ -21,7 +21,7 @@ establish that `{[ ... ]}` is decoded in the connector's text fields.
 
 [![Better Logic Library Flow card example: Poll a measurement into a variable](images/http-reading-browser.png)](images/http-reading-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Poll a measurement into a variable.*
 
 The [original app topic](https://community.homey.app/t/app-pro-http-request-flow-cards-http-request-triggers-conditions-and-actions-for-flows/1684/1)
 announces Better Logic variable actions, including number-variable support.
@@ -50,7 +50,7 @@ Verify the end result, not only the card's success indicator.
 
 [![Better Logic Library Flow card example: Community example: an authenticated DSMR request](images/http-auth-browser.png)](images/http-auth-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Community example: an authenticated DSMR request.*
 
 The [DSMR Reader discussion](https://community.homey.app/t/app-pro-http-request-flow-cards-http-request-triggers-conditions-and-actions-for-flows/1684/3)
 provides HTTP options with an `X-AUTHKEY` header, and the
@@ -74,7 +74,7 @@ Never publish the real key in screenshots, exported Flows or logs.
 
 [![Better Logic Library Flow card example: Receive JSON instead of polling](images/http-incoming-browser.png)](images/http-incoming-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Receive JSON instead of polling.*
 
 The source documents **Incoming POST** (`T30`) exposing a JSON token, and
 **JSONpath Better Logic** (`A80`) extracting a value from it.

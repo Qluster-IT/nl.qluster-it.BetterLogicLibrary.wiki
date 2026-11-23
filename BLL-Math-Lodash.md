@@ -12,7 +12,7 @@ supported text field.
 
 [![Better Logic Library Flow card example: Math.js](images/math-lodash-browser.png)](images/math-lodash-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Math.js.*
 
 | Expression | Result | Use |
 | --- | --- | --- |

@@ -49,7 +49,7 @@ the post.
 
 [![Better Logic Library Flow card example: Show a date on an AVD](images/avd-date-browser.png)](images/avd-date-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Show a date on an AVD.*
 
 1. Install BLL and Device Capabilities, create an AVD and save a Text field.
 2. In a Flow, add the AVD's **Set Text** action and select that field.
@@ -90,7 +90,7 @@ Displaying the position and controlling the shutter are separate steps.
 
 [![Better Logic Library Flow card example: Display a lock state as readable text](images/avd-lock-state-browser.png)](images/avd-lock-state-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Display a lock state as readable text.*
 
 [This dashboard example](https://community.homey.app/t/homey-dashboards-megathread/116963/1271)
 uses a reflected boolean to select between locked and unlocked status text.
@@ -147,7 +147,7 @@ caveats.
 
 [![Better Logic Library Flow card example: Show stopwatch seconds and formatted text side by side](images/avd-stopwatch-fields-browser.png)](images/avd-stopwatch-fields-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Show stopwatch seconds and formatted text side by side.*
 
 The [stopwatch reflection walkthrough](https://community.homey.app/t/app-pro-advanced-virtual-device-device-capabilities-app-with-unique-text-status-indicator/68198/259)
 demonstrates two AVD fields reflecting the same Chronograph stopwatch:
@@ -177,7 +177,7 @@ the formatting for the text field.
 
 [![Better Logic Library Flow card example: Show days, hours and minutes](images/avd-duration-days-browser.png)](images/avd-duration-days-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Show days, hours and minutes.*
 
 [This AVD forum answer](https://community.homey.app/t/app-pro-advanced-virtual-device-device-capabilities-app-with-unique-text-status-indicator/68198/397)
 gives this expression for a reflected duration:
@@ -221,7 +221,7 @@ every reflection feature requires custom code.
 
 [![Better Logic Library Flow card example: Make a slider for a BLL variable](images/avd-variable-slider-browser.png)](images/avd-variable-slider-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Make a slider for a BLL variable.*
 
 The [BLL users discussion](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/120)
 recommends an AVD number field when a percentage slider is inconvenient
@@ -244,7 +244,7 @@ same value through a set trigger.
 
 [![Better Logic Library Flow card example: Simulate power values while testing Flows](images/avd-test-power-browser.png)](images/avd-test-power-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Simulate power values while testing Flows.*
 
 [This virtual power example](https://community.homey.app/t/virtual-power-meter-and-other-devices-for-flow-testing/128839/2)
 uses a BLL number variable called `test_power_value` and an AVD slider.
@@ -271,7 +271,7 @@ measurements, especially if your Flows control equipment or calculate costs.
 
 [![Better Logic Library Flow card example: Combine hour and minute pickers for Timey](images/timey-pickers-browser.png)](images/timey-pickers-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Combine hour and minute pickers for Timey.*
 
 In [this picker example](https://community.homey.app/t/request-custom-picker-for-advanced-virtual-devices-from-the-device-capabilities-app/79440/121),
 an AVD text field combines two reflected picker values using

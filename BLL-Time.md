@@ -62,7 +62,7 @@ These are bare expressions for an expression-only card. Wrap them in
 
 [![Better Logic Library Flow card example: From a date difference to a number tag](images/duration-output-browser.png)](images/duration-output-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: From a date difference to a number tag.*
 
 Enter this in **Execute BLL-expression (as Tag)**:
 

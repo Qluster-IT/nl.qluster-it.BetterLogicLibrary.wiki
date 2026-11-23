@@ -30,7 +30,7 @@ you choose; the spoken result varies with language and time zone.
 
 [![Better Logic Library Flow card example: Community example: speak the date in the voice's language](images/voice-date-locale-browser.png)](images/voice-date-locale-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Community example: speak the date in the voice's language.*
 
 The [BLL support announcement](https://community.homey.app/t/app-pro-google-services-app-for-translate-and-new-text-to-speech-for-any-device-with-url-input/43257/357)
 shows an Afrikaans voice and a Dutch voice reading a date from the same
@@ -51,7 +51,7 @@ Choose wording appropriate to the voice, and preview the result.
 
 [![Better Logic Library Flow card example: Community example: speak the full datetime](images/voice-full-datetime-browser.png)](images/voice-full-datetime-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Community example: speak the full datetime.*
 
 The third example in the same post uses:
 
@@ -69,7 +69,7 @@ use `date("HH:mm")` rather than the full datetime.
 
 [![Better Logic Library Flow card example: Adaptation: announce when an appliance will finish](images/spoken-finish-time-browser.png)](images/spoken-finish-time-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Adaptation: announce when an appliance will finish.*
 
 The [BLL 90-minute calculation](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/84)
 can be embedded directly in a supported Google Services speech field:
@@ -86,7 +86,7 @@ starts a timer nor guarantees the appliance's actual finish time.
 
 [![Better Logic Library Flow card example: Adaptation: vary a spoken greeting](images/spoken-greeting-browser.png)](images/spoken-greeting-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Adaptation: vary a spoken greeting.*
 
 The [community random-message example](https://community.homey.app/t/script-dat-willekeurig-een-tekst-selecteert-en-dit-schrijft-naar-variabele/82474/2)
 also works inside a supported speech field:

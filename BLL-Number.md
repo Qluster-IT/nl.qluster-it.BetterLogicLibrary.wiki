@@ -113,7 +113,7 @@ duration broken down into hours, minutes and seconds, use [time](BLL-Time).
 
 [![Better Logic Library Flow card example: Fixed decimals for HTTP and spreadsheets](images/fixed-decimals-browser.png)](images/fixed-decimals-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Fixed decimals for HTTP and spreadsheets.*
 
 In the [HTTP formatting discussion](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/113),
 the recipient requires a trailing zero, for example `24.50`. Store or pass

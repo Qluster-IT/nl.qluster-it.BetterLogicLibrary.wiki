@@ -25,7 +25,7 @@ custom functions and more examples, see [BLL coding](BLL-Coding).
 
 [![Better Logic Library Flow card example: Community example: generate a message without a variable](images/temporary-text-browser.png)](images/temporary-text-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Community example: generate a message without a variable.*
 
 In [post 250 of the users topic](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/250),
 the author recommends **Execute Text (as Tag)** when you want to combine
@@ -47,7 +47,7 @@ notification or logging card.
 
 [![Better Logic Library Flow card example: Community example: check sensor age](images/sensor-age-browser.png)](images/sensor-age-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Community example: check sensor age.*
 
 The [sensor-age example](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/64)
 retrieves a variable's properties and subtracts its numeric timestamp from

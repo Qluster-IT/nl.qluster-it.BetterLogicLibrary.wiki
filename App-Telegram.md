@@ -26,7 +26,7 @@ See the [Telegram topic](https://community.homey.app/t/app-pro-telegram/66622).
 
 [![Better Logic Library Flow card example: Send a timestamped status or calculation](images/telegram-message-browser.png)](images/telegram-message-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Send a timestamped status or calculation.*
 
 The [BLL supported-app list](https://community.homey.app/t/app-pro-better-logic-library-for-users/71876/4)
 names this Telegram app. The following are adaptations for a supported
@@ -51,7 +51,7 @@ replacement. Reselect the BLL tag rather than typing the variable's name.
 
 [![Better Logic Library Flow card example: Escape plain text for MarkdownV2](images/telegram-markdown-browser.png)](images/telegram-markdown-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Escape plain text for MarkdownV2.*
 
 The [Telegram FAQ](https://community.homey.app/t/app-pro-telegram/66622/2)
 recommends a BLL custom escaping function for parsing errors such as
@@ -92,7 +92,7 @@ segments, not the complete markup.
 
 [![Better Logic Library Flow card example: HTML alternative](images/telegram-html-browser.png)](images/telegram-html-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: HTML alternative.*
 
 The FAQ also suggests selecting HTML mode. HTML still requires escaping
 dynamic text containing `&`, `<` or `>`. An adaptation for a function
@@ -118,7 +118,7 @@ text helper for arbitrary HTML attributes.
 
 [![Better Logic Library Flow card example: Vary a notification](images/random-greeting-browser.png)](images/random-greeting-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Example: Vary a notification.*
 
 Adapt the [random greeting example](BLL-Text-Recipes#pick-a-random-greeting)
 in a supported message field:
